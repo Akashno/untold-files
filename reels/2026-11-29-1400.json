@@ -1,0 +1,176 @@
+{
+  "category": "war",
+  "title": "The old trip that saved Kyoto from the atomic bomb",
+  "hook": "An old trip to Japan saved Kyoto from the atomic bomb.",
+  "headline": {
+    "top": "AN OLD TRIP",
+    "bottom": "SAVED A CITY"
+  },
+  "summary": "Kyoto was a top atomic bomb target in 1945, but Secretary of War Henry Stimson, who knew the city, got it removed from the list.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Kyoto and Henry L. Stimson - Kyoto was on the Target Committee list; Stimson, who had visited the city, removed it, with Truman's support.",
+    "Wikipedia: Atomic bombings of Hiroshima and Nagasaki - Kyoto was replaced by Nagasaki on the target list in July 1945; Leslie Groves opposed removal."
+  ],
+  "lines": [
+    {
+      "text": "An old trip to Japan saved Kyoto from the atomic bomb.",
+      "caps": "An old *trip | saved *Kyoto | from the *bomb",
+      "image": {
+        "wiki": "Kyoto"
+      }
+    },
+    {
+      "text": "In nineteen forty-five, American planners listed it as a top target.",
+      "caps": "In *1945, | *planners listed it | as a top *target",
+      "image": {
+        "wiki": "Atomic bombings of Hiroshima and Nagasaki"
+      }
+    },
+    {
+      "text": "But Secretary of War Henry Stimson had visited Kyoto years earlier.",
+      "caps": "But *Stimson | had *visited Kyoto | years *earlier",
+      "image": {
+        "wiki": "Henry L. Stimson"
+      }
+    },
+    {
+      "text": "He argued that destroying the old capital would leave lasting bitterness.",
+      "caps": "He argued the *old capital | *would leave | lasting *bitterness",
+      "image": {
+        "wiki": "Kiyomizu-dera"
+      }
+    },
+    {
+      "text": "General Leslie Groves kept pushing back, so Stimson went to President Truman.",
+      "caps": "General *Groves | *pushed back, | so Stimson *went | to *Truman",
+      "image": {
+        "wiki": "Leslie Groves"
+      }
+    },
+    {
+      "text": "Truman agreed, and Kyoto came off the list.",
+      "caps": "*Truman agreed, | and *Kyoto | came *off the list",
+      "image": {
+        "wiki": "Harry S. Truman"
+      }
+    },
+    {
+      "text": "Nagasaki took its place on the list.",
+      "caps": "*Nagasaki | took its *place",
+      "image": {
+        "wiki": "Nagasaki"
+      }
+    },
+    {
+      "text": "Because of one man's memory, Kyoto's ancient temples still stand today.",
+      "caps": "One man's *memory | saved ancient *temples | that still *stand",
+      "image": {
+        "wiki": "Kyoto"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A single man's memory of a city changed the map of the war.\nDo you think one person should hold that much power?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Martin Falbisoner, CC BY-SA 4.0; George R. Caron / Charles Levy, public domain; Underwood &amp; Underwood, public domain; Jordy Meow, CC BY-SA 3.0; U.S. Army, public domain; National Archives and Records Administration. Office of Presidential Libraries. , public domain; Tomio344456, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#ww2",
+      "#kyoto",
+      "#japan"
+    ],
+    "youtubeTitle": "An old trip to Japan saved Kyoto from the atomic bomb #shorts",
+    "xText": "Kyoto was a top atomic bomb target in 1945. One man's memory of the city took it off the list."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Kyoto",
+      "title": "File:Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg/1280px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+      "width": 1280,
+      "height": 845,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Martin Falbisoner",
+      "description": "Kiyomizu-dera , Kyoto , Japan , part of UNESCO World Heritage Site Ref. Number 688 ."
+    },
+    {
+      "ask": "wiki:Atomic bombings of Hiroshima and Nagasaki",
+      "title": "File:Atomic bombing of Japan.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Atomic_bombing_of_Japan.jpg/1280px-Atomic_bombing_of_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Atomic_bombing_of_Japan.jpg",
+      "width": 1280,
+      "height": 759,
+      "licence": "Public domain",
+      "artist": "George R. Caron / Charles Levy",
+      "description": "Left picture : At the time this photo was made, smoke billowed 20,000 feet above Hiroshima while smoke from the burst of the first atomic bomb had spread over 10,000 feet on the target at the base of "
+    },
+    {
+      "ask": "wiki:Henry L. Stimson",
+      "title": "File:Henry Lewis Stimson cph.3b21803 (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Henry_Lewis_Stimson_cph.3b21803_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_Lewis_Stimson_cph.3b21803_(cropped).jpg",
+      "width": 1280,
+      "height": 1692,
+      "licence": "Public domain",
+      "artist": "Underwood &amp; Underwood",
+      "description": "Henry L. Stimson , U.S. Secretary of State"
+    },
+    {
+      "ask": "wiki:Kiyomizu-dera",
+      "title": "File:Kiyomizu.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/1280px-Kiyomizu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg",
+      "width": 1280,
+      "height": 854,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Jordy Meow",
+      "description": "Kiyomizu-dera."
+    },
+    {
+      "ask": "wiki:Leslie Groves",
+      "title": "File:LTG Leslie R. Groves (cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/LTG_Leslie_R._Groves_%28cropped%29.jpg/1280px-LTG_Leslie_R._Groves_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:LTG_Leslie_R._Groves_(cropped).jpg",
+      "width": 1280,
+      "height": 1627,
+      "licence": "Public domain",
+      "artist": "U.S. Army",
+      "description": "A portrait of LTG Leslie R. Groves as Chief, Armed Forces Special Weapons Project/Member, Military Liaison Committee, Atomic Energy Commission. Portrait obtained from Groves's Official Military Person"
+    },
+    {
+      "ask": "wiki:Harry S. Truman",
+      "title": "File:TRUMAN 58-766-06 (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg",
+      "width": 1280,
+      "height": 1728,
+      "licence": "Public domain",
+      "artist": "National Archives and Records Administration. Office of Presidential Libraries. ",
+      "description": "Portrait of President Harry S. Truman (ca. 1947)."
+    },
+    {
+      "ask": "wiki:Nagasaki",
+      "title": "File:Nagasaki City View from Glover Garden, Nagasaki 2014.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg/1280px-Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Nagasaki_City_View_from_Glover_Garden,_Nagasaki_2014.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Tomio344456",
+      "description": "グラバー園から望む長崎市街地（長崎市、2014年（平成26年）7月）"
+    },
+    {
+      "ask": "wiki:Kyoto",
+      "title": "File:Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg/1280px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+      "width": 1280,
+      "height": 845,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Martin Falbisoner",
+      "description": "Kiyomizu-dera , Kyoto , Japan , part of UNESCO World Heritage Site Ref. Number 688 ."
+    }
+  ]
+}
