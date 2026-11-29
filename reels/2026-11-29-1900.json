@@ -1,0 +1,176 @@
+{
+  "title": "The man who survived both atomic bombs",
+  "category": "unbelievable",
+  "hook": "One man survived both atomic bombs, three days apart.",
+  "headline": {
+    "top": "HIT BY 2 BOMBS",
+    "bottom": "3 DAYS APART"
+  },
+  "summary": "Engineer Tsutomu Yamaguchi survived Hiroshima, went home to Nagasaki, and survived the second atomic bomb too.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Tsutomu Yamaguchi. Mitsubishi engineer in Hiroshima on 6 August 1945, returned to Nagasaki, survived the 9 August bomb, recognized by Japan as a double survivor in 2009, died January 2010 aged 93.",
+    "Wikipedia: Atomic bombings of Hiroshima and Nagasaki. Dates 6 and 9 August 1945."
+  ],
+  "lines": [
+    {
+      "text": "One man survived both atomic bombs, three days apart.",
+      "caps": "One man *survived | both *atomic bombs, | three *days apart",
+      "image": {
+        "wiki": "Tsutomu Yamaguchi"
+      }
+    },
+    {
+      "text": "Engineer Tsutomu Yamaguchi was on a work trip to Hiroshima in nineteen forty-five.",
+      "caps": "An *engineer | on a *work trip | to *Hiroshima, | *1945",
+      "image": {
+        "wiki": "Hiroshima"
+      }
+    },
+    {
+      "text": "On August sixth the bomb fell, and he was badly hurt.",
+      "caps": "*August 6, | the *bomb fell, | he was badly *hurt",
+      "image": {
+        "wiki": "Atomic bombings of Hiroshima and Nagasaki"
+      }
+    },
+    {
+      "text": "He took a train home to Nagasaki.",
+      "caps": "A *train | *home | to *Nagasaki",
+      "image": {
+        "wiki": "Nagasaki"
+      }
+    },
+    {
+      "text": "On August ninth, he told his boss what he saw.",
+      "caps": "*August 9, | he told his *boss | what he *saw",
+      "image": {
+        "wiki": "Mitsubishi Heavy Industries"
+      }
+    },
+    {
+      "text": "His boss could not believe one bomb destroyed a city.",
+      "caps": "His boss *doubted | *one bomb | destroyed a *city",
+      "image": {
+        "wiki": "Fat Man"
+      }
+    },
+    {
+      "text": "Then the white flash came again. He lived through it too.",
+      "caps": "Then the *flash | came *again. | He *lived | through it *too",
+      "image": {
+        "wiki": "Nagasaki"
+      }
+    },
+    {
+      "text": "Japan officially named him a double survivor in two thousand nine.",
+      "caps": "Japan *named him | a *double survivor | in *2009",
+      "image": {
+        "wiki": "Tsutomu Yamaguchi"
+      }
+    }
+  ],
+  "post": {
+    "caption": "He was in the wrong place twice, and still lived to 93.\nWould you have believed his story if you were his boss?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (In the box, CC BY-SA 3.0; DXR, CC BY-SA 4.0; George R. Caron / Charles Levy, public domain; Tomio344456, CC BY-SA 4.0; Jakub Hałun, CC BY 4.0; U.S. Department of Defense, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#ww2",
+      "#japan",
+      "#unbelievable"
+    ],
+    "youtubeTitle": "The man who survived both atomic bombs #shorts",
+    "xText": "Tsutomu Yamaguchi survived Hiroshima, went home to Nagasaki, and survived the second bomb three days later."
+  },
+  "photos": [
+    {
+      "ask": "search:Tsutomu Yamaguchi",
+      "title": "File:Yamaguchi gubernatorial election, 2014.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Yamaguchi_gubernatorial_election%2C_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Yamaguchi_gubernatorial_election,_2014.png",
+      "width": 1280,
+      "height": 1024,
+      "licence": "CC BY-SA 3.0",
+      "artist": "In the box",
+      "description": "Expressed as a pie chart in the Yamaguchi gubernatorial election in 2014 , the number of votes for each candidate. explanatory notes ■ - Tsugumasa Muraoka ■ - Tsutomu Takamura ■ - Naoko Fujii"
+    },
+    {
+      "ask": "wiki:Hiroshima",
+      "title": "File:Atomic Bomb Dome and Motoyaso River, Hiroshima, Northwest view 20190417 1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Atomic_Bomb_Dome_and_Motoyaso_River%2C_Hiroshima%2C_Northwest_view_20190417_1.jpg/1280px-Atomic_Bomb_Dome_and_Motoyaso_River%2C_Hiroshima%2C_Northwest_view_20190417_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Atomic_Bomb_Dome_and_Motoyaso_River,_Hiroshima,_Northwest_view_20190417_1.jpg",
+      "width": 1280,
+      "height": 823,
+      "licence": "CC BY-SA 4.0",
+      "artist": "DXR",
+      "description": "A northwest view of the Atomic Bomb Dome and Motoyasu River, Hiroshima"
+    },
+    {
+      "ask": "wiki:Atomic bombings of Hiroshima and Nagasaki",
+      "title": "File:Atomic bombing of Japan.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Atomic_bombing_of_Japan.jpg/1280px-Atomic_bombing_of_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Atomic_bombing_of_Japan.jpg",
+      "width": 1280,
+      "height": 759,
+      "licence": "Public domain",
+      "artist": "George R. Caron / Charles Levy",
+      "description": "Left picture : At the time this photo was made, smoke billowed 20,000 feet above Hiroshima while smoke from the burst of the first atomic bomb had spread over 10,000 feet on the target at the base of "
+    },
+    {
+      "ask": "wiki:Nagasaki",
+      "title": "File:Nagasaki City View from Glover Garden, Nagasaki 2014.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg/1280px-Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Nagasaki_City_View_from_Glover_Garden,_Nagasaki_2014.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Tomio344456",
+      "description": "グラバー園から望む長崎市街地（長崎市、2014年（平成26年）7月）"
+    },
+    {
+      "ask": "search:Mitsubishi Heavy Industries",
+      "title": "File:Mitsubishi Heavy Industries Nagasaki Shipyard & Machinery Works, Nagasaki, 20240814 1550 3490.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Mitsubishi_Heavy_Industries_Nagasaki_Shipyard_%26_Machinery_Works%2C_Nagasaki%2C_20240814_1550_3490.jpg/1280px-Mitsubishi_Heavy_Industries_Nagasaki_Shipyard_%26_Machinery_Works%2C_Nagasaki%2C_20240814_1550_3490.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Heavy_Industries_Nagasaki_Shipyard_%26_Machinery_Works,_Nagasaki,_20240814_1550_3490.jpg",
+      "width": 1280,
+      "height": 639,
+      "licence": "CC BY 4.0",
+      "artist": "Jakub Hałun",
+      "description": "Mitsubishi Heavy Industries Nagasaki Shipyard in Nagasaki"
+    },
+    {
+      "ask": "wiki:Fat Man",
+      "title": "File:Fat Man (replica of nuclear bomb).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fat_Man_%28replica_of_nuclear_bomb%29.jpg/1280px-Fat_Man_%28replica_of_nuclear_bomb%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Fat_Man_(replica_of_nuclear_bomb).jpg",
+      "width": 1280,
+      "height": 819,
+      "licence": "Public domain",
+      "artist": "U.S. Department of Defense",
+      "description": "A mockup of the Fat Man nuclear device."
+    },
+    {
+      "ask": "wiki:Nagasaki",
+      "title": "File:Nagasaki City View from Glover Garden, Nagasaki 2014.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg/1280px-Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Nagasaki_City_View_from_Glover_Garden,_Nagasaki_2014.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Tomio344456",
+      "description": "グラバー園から望む長崎市街地（長崎市、2014年（平成26年）7月）"
+    },
+    {
+      "ask": "search:Tsutomu Yamaguchi",
+      "title": "File:Yamaguchi gubernatorial election, 2014.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Yamaguchi_gubernatorial_election%2C_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Yamaguchi_gubernatorial_election,_2014.png",
+      "width": 1280,
+      "height": 1024,
+      "licence": "CC BY-SA 3.0",
+      "artist": "In the box",
+      "description": "Expressed as a pie chart in the Yamaguchi gubernatorial election in 2014 , the number of votes for each candidate. explanatory notes ■ - Tsugumasa Muraoka ■ - Tsutomu Takamura ■ - Naoko Fujii"
+    }
+  ]
+}
