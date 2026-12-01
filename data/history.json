@@ -390,5 +390,12 @@
     "category": "india",
     "summary": "The Jacob Diamond, a 184-carat gem the Nizam of Hyderabad refused to buy after a court fight, reportedly held down papers on his son's desk until India bought it in 1995.",
     "status": "posted"
+  },
+  {
+    "date": "2026-12-01-1900",
+    "title": "The panel light that lied and nearly melted a reactor",
+    "category": "disaster",
+    "summary": "At Three Mile Island in 1979, a stuck valve and an indicator light that showed the command, not the real position, misled operators and led to a partial meltdown.",
+    "status": "rendered"
   }
 ]
