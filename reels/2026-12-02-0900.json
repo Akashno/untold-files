@@ -1,0 +1,153 @@
+{
+  "category": "invention",
+  "title": "The ship spring that fell off a shelf and became the Slinky",
+  "hook": "A navy spring fell off a shelf and walked, and became the Slinky.",
+  "headline": {
+    "top": "A SPRING FELL.",
+    "bottom": "THEN IT WALKED!"
+  },
+  "summary": "Navy engineer Richard James dropped a ship-stabilizing spring in 1943, watched it step down in coils, and his wife Betty turned it into the Slinky, a toy that sold out in 90 minutes.",
+  "music": "bed",
+  "sources": [
+    "Encyclopaedia Britannica, Slinky: invented by naval engineer Richard James in 1943 while working with tension springs for ship instruments; Betty James named it and the first batch sold out in Philadelphia in 1945.",
+    "Smithsonian / Strong National Museum of Play: Slinky history, Betty James ran James Industries after Richard left for Bolivia in 1960."
+  ],
+  "lines": [
+    {
+      "text": "A navy spring fell off a shelf and walked. It became the Slinky.",
+      "caps": "A navy *spring | fell and *walked. | It became the *Slinky.",
+      "image": {
+        "wiki": "Slinky"
+      }
+    },
+    {
+      "text": "In nineteen forty-three, engineer Richard James was testing springs for ships.",
+      "caps": "In *1943, | engineer *Richard James | tested *springs | for *ships.",
+      "image": {
+        "wiki": "Philadelphia Naval Shipyard"
+      }
+    },
+    {
+      "text": "Then one fell, and instead of landing, it stepped down in coils.",
+      "caps": "One *fell, | but *instead of landing, | it *stepped down.",
+      "image": {
+        "wiki": "Slinky"
+      }
+    },
+    {
+      "text": "He took it home, and his wife Betty named it Slinky.",
+      "caps": "His wife *Betty | named it *Slinky."
+    },
+    {
+      "text": "They borrowed money and made four hundred.",
+      "caps": "They *borrowed money | and made *400.",
+      "image": {
+        "search": "Slinky vintage toy 1940s box"
+      }
+    },
+    {
+      "text": "In a Philadelphia store, they sold every one in ninety minutes.",
+      "caps": "In a *Philadelphia store, | all sold in *90 minutes.",
+      "image": {
+        "wiki": "Gimbels"
+      }
+    },
+    {
+      "text": "Years later, Richard left for Bolivia, and Betty ran the company.",
+      "caps": "Richard left for *Bolivia, | *Betty | ran the *company.",
+      "image": {
+        "wiki": "Bolivia"
+      }
+    },
+    {
+      "text": "A failed ship part became a toy for millions.",
+      "caps": "A *failed ship part | became a *toy | for *millions.",
+      "image": {
+        "wiki": "Slinky"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A spring meant to steady ship instruments ended up in toy boxes around the world.\nWould you have spotted a toy in a falling spring?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Roger McLassus, CC BY-SA 3.0; Unknown author, public domain; Michael Barera, CC BY-SA 4.0; kallerna, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#inventions",
+      "#slinky",
+      "#didyouknow"
+    ],
+    "youtubeTitle": "A navy spring fell off a shelf and walked #shorts",
+    "xText": "A spring built for ships fell off a shelf, walked down, and became the Slinky."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Slinky",
+      "title": "File:2006-02-04 Metal spiral.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2006-02-04_Metal_spiral.jpg/1280px-2006-02-04_Metal_spiral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg",
+      "width": 1280,
+      "height": 1010,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Roger McLassus",
+      "description": "Metal slinky."
+    },
+    {
+      "ask": "wiki:Philadelphia Naval Shipyard",
+      "title": "File:Aerial view of the Philadelphia Naval Shipyard Reserve Basin on 19 May 1955 (80-G-668655).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Aerial_view_of_the_Philadelphia_Naval_Shipyard_Reserve_Basin_on_19_May_1955_%2880-G-668655%29.jpg/1280px-Aerial_view_of_the_Philadelphia_Naval_Shipyard_Reserve_Basin_on_19_May_1955_%2880-G-668655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Philadelphia_Naval_Shipyard_Reserve_Basin_on_19_May_1955_(80-G-668655).jpg",
+      "width": 1280,
+      "height": 1300,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Aerial view of the Reserve Basin of the U.S. Navy Philadelphia Naval Shipyard, Philadelphia, Pennsylvania (USA) on 19 May 1955 with numerous cruisers, escort carriers, and auxiliaries in reserve. The "
+    },
+    {
+      "ask": "wiki:Slinky",
+      "title": "File:2006-02-04 Metal spiral.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2006-02-04_Metal_spiral.jpg/1280px-2006-02-04_Metal_spiral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg",
+      "width": 1280,
+      "height": 1010,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Roger McLassus",
+      "description": "Metal slinky."
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:Gimbels",
+      "title": "File:Milwaukee July 2022 034 (Gimbels Building).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Milwaukee_July_2022_034_%28Gimbels_Building%29.jpg/1280px-Milwaukee_July_2022_034_%28Gimbels_Building%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_July_2022_034_(Gimbels_Building).jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Michael Barera",
+      "description": "The Gimbels Building in Milwaukee , Wisconsin ( United States )."
+    },
+    {
+      "ask": "search:Bolivia",
+      "title": "File:Lama glama Laguna Colorada 2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Lama_glama_Laguna_Colorada_2.jpg/1280px-Lama_glama_Laguna_Colorada_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Lama_glama_Laguna_Colorada_2.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "kallerna",
+      "description": "A female llama ( Lama glama ) with her cria at Laguna Colorada , Reserva Nacional de Fauna Andina Eduardo Avaroa, Bolivia."
+    },
+    {
+      "ask": "wiki:Slinky",
+      "title": "File:2006-02-04 Metal spiral.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2006-02-04_Metal_spiral.jpg/1280px-2006-02-04_Metal_spiral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg",
+      "width": 1280,
+      "height": 1010,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Roger McLassus",
+      "description": "Metal slinky."
+    }
+  ]
+}
