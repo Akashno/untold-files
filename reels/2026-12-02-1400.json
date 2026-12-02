@@ -1,0 +1,151 @@
+{
+  "category": "survival",
+  "title": "The flight attendant who fell ten kilometres and lived because of a name mix-up",
+  "hook": "A flight attendant fell ten kilometres from the sky and survived.",
+  "headline": {
+    "top": "10 KILOMETRES.",
+    "bottom": "SHE SURVIVED!"
+  },
+  "summary": "Vesna Vulović, put on a flight by a name mix-up, survived a fall of about 10,000 metres inside a broken airliner tail in 1972.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Vesna Vulović - JAT Flight 367 sole survivor, fall of 10,160 m, mix-up with another flight attendant named Vesna, 27 days in coma, Guinness record",
+    "Wikipedia: JAT Flight 367 - 26 January 1972, broke apart over Czechoslovakia, tail section landed on snowy wooded slope, found by Bruno Honke",
+    "Guinness World Records: highest fall survived without a parachute"
+  ],
+  "lines": [
+    {
+      "text": "A flight attendant fell ten kilometres from the sky and lived.",
+      "caps": "A *flight attendant | fell *ten kilometres | and *lived",
+      "image": {
+        "wiki": "McDonnell Douglas DC-9"
+      }
+    },
+    {
+      "text": "Vesna Vulović was never meant to be on that flight.",
+      "caps": "Vesna *Vulović | was *never meant | to be *there",
+      "image": {
+        "wiki": "Belgrade"
+      }
+    },
+    {
+      "text": "In nineteen seventy-two, the airline confused her with another Vesna.",
+      "caps": "In *1972, | the airline *confused her | with another *Vesna"
+    },
+    {
+      "text": "Her plane broke apart over Czechoslovakia, and she fell inside the tail.",
+      "caps": "The plane *broke apart | over *Czechoslovakia | she fell in the *tail",
+      "image": {
+        "wiki": "JAT Flight 367"
+      }
+    },
+    {
+      "text": "It slid into a snowy forest slope, which softened the landing.",
+      "caps": "A *snowy | forest *slope | softened the *landing",
+      "image": {
+        "wiki": "Srbská Kamenice"
+      }
+    },
+    {
+      "text": "A villager who had been a wartime medic found her alive.",
+      "caps": "A *villager | and former *medic | found her *alive"
+    },
+    {
+      "text": "She spent twenty-seven days in a coma, then learned to walk again.",
+      "caps": "*27 days | in a *coma | then she *walked",
+      "image": {
+        "wiki": "Prague"
+      }
+    },
+    {
+      "text": "That mix-up made her a world record holder.",
+      "caps": "That *mix-up | made her a *record holder",
+      "image": {
+        "wiki": "Guinness World Records"
+      }
+    }
+  ],
+  "post": {
+    "caption": "She was on the wrong flight because of a name mix-up, and it made her a world record holder.\nWould you have gotten back on a plane afterwards? (She did.)\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Wilfredor, public domain; Petar Milošević, CC BY-SA 4.0; Karel x, public domain; Vlach Pavel, CC BY-SA 4.0; Moyan Brenn from Italy, CC BY 2.0; Radhikakarthik, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#survival",
+      "#aviation",
+      "#miracle"
+    ],
+    "youtubeTitle": "A flight attendant fell ten kilometres and survived #shorts",
+    "xText": "She fell 10 km from the sky and walked again, all because an airline mixed up two women named Vesna."
+  },
+  "photos": [
+    {
+      "ask": "search:McDonnell Douglas DC-9",
+      "title": "File:YV505T Aeropostal McDonnell Douglas MD-82 (DC-9-82), in Santiago Mariño International Airport, Margarita Island, Venezuela.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/YV505T_Aeropostal_McDonnell_Douglas_MD-82_%28DC-9-82%29%2C_in_Santiago_Mari%C3%B1o_International_Airport%2C_Margarita_Island%2C_Venezuela.jpg/1280px-YV505T_Aeropostal_McDonnell_Douglas_MD-82_%28DC-9-82%29%2C_in_Santiago_Mari%C3%B1o_International_Airport%2C_Margarita_Island%2C_Venezuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:YV505T_Aeropostal_McDonnell_Douglas_MD-82_(DC-9-82),_in_Santiago_Mari%C3%B1o_International_Airport,_Margarita_Island,_Venezuela.jpg",
+      "width": 1280,
+      "height": 739,
+      "licence": "CC0",
+      "artist": "Wilfredor",
+      "description": "YV505T Aeropostal McDonnell Douglas MD-82 (DC-9-82), in Santiago Mariño International Airport, Margarita Island, Venezuela"
+    },
+    {
+      "ask": "search:Belgrade",
+      "title": "File:Church of Saint Sava (Belgrade, Serbia).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg/1280px-Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Petar Milošević",
+      "description": "Church of Saint Sava (Belgrade, Serbia) with the monument to Karađorđe, leader of first Serbian uprising against the Turks"
+    },
+    null,
+    {
+      "ask": "wiki:JAT Flight 367",
+      "title": "File:Flight JAT367.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Flight_JAT367.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Flight_JAT367.png",
+      "width": 1280,
+      "height": 924,
+      "licence": "Public domain",
+      "artist": "Karel x",
+      "description": "Map of flight JAT367"
+    },
+    {
+      "ask": "search:Srbská Kamenice",
+      "title": "File:Srbská Kamenice (4).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Srbsk%C3%A1_Kamenice_%284%29.jpg/1280px-Srbsk%C3%A1_Kamenice_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Srbsk%C3%A1_Kamenice_(4).jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Vlach Pavel",
+      "description": "Hřbitov"
+    },
+    null,
+    {
+      "ask": "wiki:Prague",
+      "title": "File:Prague (6365119737).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Prague_%286365119737%29.jpg/1280px-Prague_%286365119737%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Prague_(6365119737).jpg",
+      "width": 1280,
+      "height": 761,
+      "licence": "CC BY 2.0",
+      "artist": "Moyan Brenn from Italy",
+      "description": "Prague, panoramic view from Charles Bridge east tower"
+    },
+    {
+      "ask": "search:Guinness World Records",
+      "title": "File:Guinness World Records Certificate.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Guinness_World_Records_Certificate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Guinness_World_Records_Certificate.jpg",
+      "width": 1280,
+      "height": 1792,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Radhikakarthik",
+      "description": "Guinness World Record Certificate for most concerts in 24 hours (50 concerts)"
+    }
+  ]
+}
