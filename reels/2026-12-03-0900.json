@@ -1,0 +1,185 @@
+{
+  "category": "war",
+  "title": "The prisoners forced to forge millions of British pounds for Nazi Germany",
+  "hook": "Nazi Germany forced prisoners to forge British money in a secret factory.",
+  "headline": {
+    "top": "A SECRET FACTORY",
+    "bottom": "FORGING POUNDS"
+  },
+  "summary": "Nazi Germany forced camp prisoners to forge Bank of England notes in Operation Bernhard; the near-perfect fakes mostly paid for spies, then ended up in an Austrian lake.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Operation Bernhard - forgery at Sachsenhausen, about 140 prisoners, notes dumped in Lake Toplitz",
+    "Wikipedia: Elyesa Bazna (Cicero) - German spy in Ankara paid with forged pounds",
+    "Imperial War Museum and Bank of England accounts of Operation Bernhard and the withdrawal of large notes after the war"
+  ],
+  "lines": [
+    {
+      "text": "Nazi Germany forced prisoners to forge British money.",
+      "caps": "Nazi Germany *forced | prisoners to *forge | British *money",
+      "image": {
+        "wiki": "Operation Bernhard"
+      }
+    },
+    {
+      "text": "The secret factory stood inside Sachsenhausen camp, near Berlin.",
+      "caps": "A *secret factory | inside *Sachsenhausen | near *Berlin",
+      "image": {
+        "wiki": "Sachsenhausen concentration camp"
+      }
+    },
+    {
+      "text": "About one hundred and forty prisoners copied Bank of England notes.",
+      "caps": "About *140 | prisoners *copied | Bank of *England notes",
+      "image": {
+        "wiki": "Bank of England"
+      }
+    },
+    {
+      "text": "The plan: flood Britain with fakes and wreck its economy.",
+      "caps": "*Flood Britain | with *fakes",
+      "image": {
+        "wiki": "Pound sterling"
+      }
+    },
+    {
+      "text": "Even bank experts struggled to spot the fakes.",
+      "caps": "Even *experts | struggled to *spot them",
+      "image": {
+        "wiki": "Banknotes of the pound sterling"
+      }
+    },
+    {
+      "text": "But they never fell on Britain. Mostly they paid spies.",
+      "caps": "They never *fell | on *Britain. | They paid *spies",
+      "image": {
+        "wiki": "Elyesa Bazna"
+      }
+    },
+    {
+      "text": "In the end, crates were dumped in an Austrian lake.",
+      "caps": "*Dumped in | an Austrian *lake",
+      "image": {
+        "wiki": "Lake Toplitz"
+      }
+    },
+    {
+      "text": "Divers found them, and Britain later withdrew its large notes.",
+      "caps": "Divers *found them, | Britain *withdrew | large *notes",
+      "image": {
+        "search": "Lake Toplitz divers forged banknotes recovered"
+      }
+    },
+    {
+      "text": "Many of the forgers survived the war.",
+      "caps": "Many *forgers | *survived",
+      "image": {
+        "wiki": "Sachsenhausen concentration camp"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Prisoners were forced to make some of the best fake money in history, and much of it ended up at the bottom of a lake.\nWould you have trusted a note that looked this real?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Joyofmuseums, CC BY-SA 4.0; Unknown author, public domain; acediscovery, CC BY 4.0; Kangaroo Island, public domain; User:RaviC with components from TUBS , Carport , NordNordWest , Cnbrb, CC BY-SA 2.0; Too old, unknown, public domain; de:User:Blueangel, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#ww2",
+      "#truestory",
+      "#war",
+      "#operationbernhard"
+    ],
+    "youtubeTitle": "Nazis forced prisoners to forge British money #shorts",
+    "xText": "Nazi Germany forced prisoners to forge millions of British pounds. Then it dumped them in a lake."
+  },
+  "photos": [
+    {
+      "ask": "search:Operation Bernhard",
+      "title": "File:Forged British Bank Note from Operation Bernhard - www.joyofmuseums.com - International Spy Museum.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Forged_British_Bank_Note_from_Operation_Bernhard_-_www.joyofmuseums.com_-_International_Spy_Museum.jpg/1280px-Forged_British_Bank_Note_from_Operation_Bernhard_-_www.joyofmuseums.com_-_International_Spy_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Forged_British_Bank_Note_from_Operation_Bernhard_-_www.joyofmuseums.com_-_International_Spy_Museum.jpg",
+      "width": 1280,
+      "height": 793,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Joyofmuseums",
+      "description": "Forged British Bank Note from Operation Bernhard - www.joyofmuseums.com - International Spy Museum."
+    },
+    {
+      "ask": "wiki:Sachsenhausen concentration camp",
+      "title": "File:Prisoners in the concentration camp at Sachsenhausen, Germany, 12-19-1938 - NARA - 540175 (cleanup).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Prisoners_in_the_concentration_camp_at_Sachsenhausen%2C_Germany%2C_12-19-1938_-_NARA_-_540175_%28cleanup%29.jpg/1280px-Prisoners_in_the_concentration_camp_at_Sachsenhausen%2C_Germany%2C_12-19-1938_-_NARA_-_540175_%28cleanup%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Prisoners_in_the_concentration_camp_at_Sachsenhausen,_Germany,_12-19-1938_-_NARA_-_540175_(cleanup).jpg",
+      "width": 1280,
+      "height": 861,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Prisoners in the concentration camp at Sachsenhausen, Germany. According to VoloSachsenhausen , the camp numbers do not indicate these men were sent to the camp for being homosexual."
+    },
+    {
+      "ask": "wiki:Bank of England",
+      "title": "File:Bank-of-England.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bank-of-England.jpg/1280px-Bank-of-England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Bank-of-England.jpg",
+      "width": 1280,
+      "height": 1001,
+      "licence": "CC BY 4.0",
+      "artist": "acediscovery",
+      "description": "View of the Bank of England building in July 2022"
+    },
+    {
+      "ask": "search:Pound sterling",
+      "title": "File:1 Pound Sterling - Kingscote, Kangaroo Island (July 1st, 1836).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/1_Pound_Sterling_-_Kingscote%2C_Kangaroo_Island_%28July_1st%2C_1836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:1_Pound_Sterling_-_Kingscote,_Kangaroo_Island_(July_1st,_1836).jpg",
+      "width": 1280,
+      "height": 722,
+      "licence": "Public domain",
+      "artist": "Kangaroo Island",
+      "description": "A banknote issued to circulate on Kangaroo Island, Australia."
+    },
+    {
+      "ask": "wiki:Banknotes of the pound sterling",
+      "title": "File:Sterling area.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sterling_area.svg/1280px-Sterling_area.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Sterling_area.svg",
+      "width": 1280,
+      "height": 1890,
+      "licence": "CC BY-SA 2.0",
+      "artist": "User:RaviC with components from TUBS , Carport , NordNordWest , Cnbrb",
+      "description": "Zone for use of the pound sterling currency. Red: sterling zone, using banknotes from, or authorised by the w:Bank of England . Blue: Overseas territories using the pound sterling, or local currencies"
+    },
+    {
+      "ask": "wiki:Elyesa Bazna",
+      "title": "File:Elyesa Bazna.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Elyesa_Bazna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Elyesa_Bazna.jpg",
+      "width": 1280,
+      "height": 2127,
+      "licence": "Public domain",
+      "artist": "Too old, unknown",
+      "description": "Elyesa Bazna"
+    },
+    {
+      "ask": "search:Lake Toplitz",
+      "title": "File:Toplitzsee.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Toplitzsee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Toplitzsee.jpg",
+      "width": 1280,
+      "height": 824,
+      "licence": "Public domain",
+      "artist": "de:User:Blueangel",
+      "description": "Lake Toplitz seen from SSW."
+    },
+    null,
+    {
+      "ask": "wiki:Sachsenhausen concentration camp",
+      "title": "File:Prisoners in the concentration camp at Sachsenhausen, Germany, 12-19-1938 - NARA - 540175 (cleanup).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Prisoners_in_the_concentration_camp_at_Sachsenhausen%2C_Germany%2C_12-19-1938_-_NARA_-_540175_%28cleanup%29.jpg/1280px-Prisoners_in_the_concentration_camp_at_Sachsenhausen%2C_Germany%2C_12-19-1938_-_NARA_-_540175_%28cleanup%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Prisoners_in_the_concentration_camp_at_Sachsenhausen,_Germany,_12-19-1938_-_NARA_-_540175_(cleanup).jpg",
+      "width": 1280,
+      "height": 861,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Prisoners in the concentration camp at Sachsenhausen, Germany. According to VoloSachsenhausen , the camp numbers do not indicate these men were sent to the camp for being homosexual."
+    }
+  ]
+}
