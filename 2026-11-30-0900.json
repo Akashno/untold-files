@@ -1,0 +1,163 @@
+{
+  "category": "mystery",
+  "headline": {
+    "top": "25 PEOPLE GONE.",
+    "bottom": "THE SHIP FLOATED!"
+  },
+  "title": "The ship that floated on after all 25 people aboard disappeared",
+  "hook": "A ship was found drifting with all twenty-five people gone.",
+  "summary": "The motor vessel Joyita left Samoa in 1955 with 25 people and was found drifting weeks later, half flooded and empty; nobody was ever found.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: MV Joyita - left Apia 3 October 1955 with 25 aboard, found drifting 10 November 1955, no one ever found, hull lined with cork",
+    "Official New Zealand/Fijian inquiries into the Joyita, 1955-56: blamed captain and equipment failure, did not explain the disappearance"
+  ],
+  "lines": [
+    {
+      "text": "A ship was found drifting in the Pacific with all twenty-five people gone.",
+      "caps": "A *ship | *drifting, | *25 people | *gone",
+      "image": {
+        "wiki": "MV Joyita"
+      }
+    },
+    {
+      "text": "The Joyita left Samoa in nineteen fifty-five for a short trip.",
+      "caps": "The *Joyita | left *Samoa | in *1955",
+      "image": {
+        "wiki": "Apia"
+      }
+    },
+    {
+      "text": "It never arrived, and planes searched for weeks.",
+      "caps": "It *never | *arrived",
+      "image": {
+        "wiki": "Tokelau"
+      }
+    },
+    {
+      "text": "Then another ship found it, half flooded and tilted.",
+      "caps": "*Then | another *ship | *found it",
+      "image": {
+        "wiki": "Fiji"
+      }
+    },
+    {
+      "text": "The lifeboats were gone, and so was everyone aboard.",
+      "caps": "The *lifeboats | were *gone",
+      "image": {
+        "wiki": "Lifeboat (shipboard)"
+      }
+    },
+    {
+      "text": "It stayed afloat because its hull was lined with cork.",
+      "caps": "Its *hull | was *cork",
+      "image": {
+        "wiki": "Cork (material)"
+      }
+    },
+    {
+      "text": "Inquiries blamed the captain and engine trouble, but never explained where everyone went.",
+      "caps": "Nobody *knows | *where",
+      "image": {
+        "wiki": "Pacific Ocean"
+      }
+    },
+    {
+      "text": "The ship survived. The people were never found.",
+      "caps": "The *people | never *found"
+    }
+  ],
+  "post": {
+    "caption": "A ship stayed afloat, but all 25 people aboard vanished and were never found.\nWhat do you think happened to the Joyita?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Unknown photographer, public domain; Unknown, CC BY-SA 3.0; Aotearoa , translated by: MB, CC BY-SA 3.0; Nhobgood, CC BY-SA 3.0; Brosen, CC BY 2.5; Unknown, CC BY-SA 2.5; ISS Expedition 34 Crew Image Science &amp; Analysis Laboratory, NASA Johnson Spa, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#mystery",
+      "#history",
+      "#truestory",
+      "#unsolved",
+      "#ghostship"
+    ],
+    "youtubeTitle": "A ship was found drifting with all 25 people gone #shorts",
+    "xText": "In 1955 the Joyita was found drifting, half flooded, with all 25 people gone. They were never found."
+  },
+  "photos": [
+    {
+      "ask": "search:MV Joyita",
+      "title": "File:MV Joyita 1955 port.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/MV_Joyita_1955_port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:MV_Joyita_1955_port.jpg",
+      "width": 1280,
+      "height": 870,
+      "licence": "Public domain",
+      "artist": "Unknown photographer",
+      "description": "MV Joyita towed on shore after found drifted 1955 partially submerged and listing heavily to port side."
+    },
+    {
+      "ask": "search:Apia",
+      "title": "File:Samoa - Apia Govt buildings.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Samoa_-_Apia_Govt_buildings.jpg/1280px-Samoa_-_Apia_Govt_buildings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Samoa_-_Apia_Govt_buildings.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Unknown",
+      "description": ""
+    },
+    {
+      "ask": "search:Tokelau",
+      "title": "File:Tokelau Islands mk.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Tokelau_Islands_mk.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Tokelau_Islands_mk.png",
+      "width": 1280,
+      "height": 1459,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Aotearoa , translated by: MB",
+      "description": "Map of Tokelau Islands in Macedonian."
+    },
+    {
+      "ask": "search:Fiji",
+      "title": "File:Caesio teres in Fiji by Nick Hobgood.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Caesio_teres_in_Fiji_by_Nick_Hobgood.jpg/1280px-Caesio_teres_in_Fiji_by_Nick_Hobgood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Caesio_teres_in_Fiji_by_Nick_Hobgood.jpg",
+      "width": 1280,
+      "height": 884,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Nhobgood",
+      "description": "Caesio teres in Fiji"
+    },
+    {
+      "ask": "wiki:Lifeboat (shipboard)",
+      "title": "File:Brosen lifeboats scandinavia.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Brosen_lifeboats_scandinavia.jpg/1280px-Brosen_lifeboats_scandinavia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Brosen_lifeboats_scandinavia.jpg",
+      "width": 1280,
+      "height": 753,
+      "licence": "CC BY 2.5",
+      "artist": "Brosen",
+      "description": "Lifeboats of FS Scandinavia (Polferries)"
+    },
+    {
+      "ask": "wiki:Cork (material)",
+      "title": "File:Cork.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cork.jpg/1280px-Cork.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cork.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 2.5",
+      "artist": "Unknown",
+      "description": ""
+    },
+    {
+      "ask": "search:Pacific Ocean",
+      "title": "File:ISS034E016601 - Stratocumulus Clouds - Pacific Ocean.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg/1280px-ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg",
+      "width": 1280,
+      "height": 852,
+      "licence": "Public domain",
+      "artist": "ISS Expedition 34 Crew Image Science &amp; Analysis Laboratory, NASA Johnson Spa",
+      "description": "Stratocumulus clouds above the northwestern Pacific Ocean, about 460 miles east of northern Honshu, Japan. This is a descending pass with a panoramic view looking southeast in late afternoon light wit"
+    },
+    null
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "category": "survival",
+  "title": "The stewardess who survived Titanic and its sister ship sinking",
+  "hook": "One woman survived Titanic, then survived its sister ship sinking too.",
+  "headline": {
+    "top": "SHE SURVIVED",
+    "bottom": "THREE DISASTERS"
+  },
+  "summary": "Stewardess Violet Jessop lived through the Olympic collision, the Titanic sinking and the Britannic sinking, then kept working at sea.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia / Britannica: Violet Jessop (1887-1971), stewardess aboard Olympic, Titanic and Britannic",
+    "Wikipedia: RMS Olympic collided with HMS Hawke in September 1911; HMHS Britannic sank after striking a mine on 21 November 1916",
+    "Wikipedia: RMS Titanic sank April 1912; survivors in lifeboats rescued by Carpathia"
+  ],
+  "lines": [
+    {
+      "text": "She survived Titanic, then survived its sister ship sinking too.",
+      "caps": "She *survived | *Titanic, | then its *sister ship",
+      "image": {
+        "wiki": "Violet Jessop"
+      }
+    },
+    {
+      "text": "Violet Jessop was a stewardess on giant White Star liners.",
+      "caps": "A *stewardess | on giant *liners",
+      "image": {
+        "wiki": "RMS Olympic"
+      }
+    },
+    {
+      "text": "In nineteen eleven, her ship Olympic hit a warship, but stayed afloat.",
+      "caps": "In *1911, | Olympic *hit | a *warship",
+      "image": {
+        "wiki": "HMS Hawke (1891)"
+      }
+    },
+    {
+      "text": "A year later, she was aboard Titanic when it struck the iceberg.",
+      "caps": "A year *later, | the *iceberg",
+      "image": {
+        "wiki": "Titanic"
+      }
+    },
+    {
+      "text": "A lifeboat carried her to safety, and Carpathia rescued her.",
+      "caps": "A *lifeboat | and *Carpathia",
+      "image": {
+        "wiki": "RMS Carpathia"
+      }
+    },
+    {
+      "text": "In nineteen sixteen, her hospital ship Britannic hit a mine.",
+      "caps": "In *1916, | Britannic *hit | a *mine",
+      "image": {
+        "wiki": "HMHS Britannic"
+      }
+    },
+    {
+      "text": "It sank in under an hour, but she lived.",
+      "caps": "It *sank | but she *lived"
+    },
+    {
+      "text": "She kept working at sea for decades.",
+      "caps": "Back to *sea | for *decades",
+      "image": {
+        "wiki": "Violet Jessop"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Three ships, three disasters, one woman who lived through all of them.\nWould you ever have stepped aboard a ship again?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Anonymous Unknown author, public domain; Paul Thompson, public domain; Symonds &amp; Co, public domain; Francis Godolphin Osbourne Stuart, public domain; Unknown author, public domain; Allan C. Green, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#survival",
+      "#titanic"
+    ],
+    "youtubeTitle": "She survived Titanic and its sister ship sinking too #shorts",
+    "xText": "Violet Jessop survived the Olympic collision, Titanic and Britannic, then went back to sea."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Violet Jessop",
+      "title": "File:Violet Jessop in Voluntary Aid Detachment Uniform.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform.jpg",
+      "width": 1280,
+      "height": 2017,
+      "licence": "Public domain",
+      "artist": "Anonymous Unknown author",
+      "description": "Violet Jessop"
+    },
+    {
+      "ask": "wiki:RMS Olympic",
+      "title": "File:Olympic in New York cropped.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Olympic_in_New_York_cropped.jpg/1280px-Olympic_in_New_York_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Olympic_in_New_York_cropped.jpg",
+      "width": 1280,
+      "height": 876,
+      "licence": "Public domain",
+      "artist": "Paul Thompson",
+      "description": "Olympic first time in New-York"
+    },
+    {
+      "ask": "wiki:HMS Hawke (1891)",
+      "title": "File:HMS Hawke.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/HMS_Hawke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:HMS_Hawke.jpg",
+      "width": 1280,
+      "height": 947,
+      "licence": "Public domain",
+      "artist": "Symonds &amp; Co",
+      "description": "British Edgar class protected cruiser HMS HAWKE ."
+    },
+    {
+      "ask": "wiki:Titanic",
+      "title": "File:RMS Titanic 3 (cropped to ship).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/RMS_Titanic_3_%28cropped_to_ship%29.jpg/1280px-RMS_Titanic_3_%28cropped_to_ship%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg",
+      "width": 1280,
+      "height": 784,
+      "licence": "Public domain",
+      "artist": "Francis Godolphin Osbourne Stuart",
+      "description": "RMS Titanic departing Southampton on April 10, 1912."
+    },
+    {
+      "ask": "wiki:RMS Carpathia",
+      "title": "File:RMS-Carpathia.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/RMS-Carpathia.jpg/1280px-RMS-Carpathia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:RMS-Carpathia.jpg",
+      "width": 1280,
+      "height": 664,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "The Cunard Line's RMS Carpathia, which rescued the survivors of the RMS Titanic's sinking"
+    },
+    {
+      "ask": "wiki:HMHS Britannic",
+      "title": "File:HMHS Britannic.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/HMHS_Britannic.jpg/1280px-HMHS_Britannic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:HMHS_Britannic.jpg",
+      "width": 1280,
+      "height": 737,
+      "licence": "Public domain",
+      "artist": "Allan C. Green",
+      "description": "HMHS Britannic seen during World War I"
+    },
+    null,
+    {
+      "ask": "wiki:Violet Jessop",
+      "title": "File:Violet Jessop in Voluntary Aid Detachment Uniform.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform.jpg",
+      "width": 1280,
+      "height": 2017,
+      "licence": "Public domain",
+      "artist": "Anonymous Unknown author",
+      "description": "Violet Jessop"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "category": "disaster",
+  "title": "The panel light that lied and nearly melted a reactor",
+  "hook": "A single panel light lied, and a nuclear reactor began to melt.",
+  "headline": {
+    "top": "ONE LIGHT LIED.",
+    "bottom": "A CORE MELTED."
+  },
+  "summary": "At Three Mile Island in 1979, a stuck valve and an indicator light that showed the command, not the real position, misled operators and led to a partial meltdown.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Three Mile Island accident (March 28, 1979, stuck-open pilot-operated relief valve, indicator showed valve signal, partial meltdown of Unit 2)",
+    "U.S. Nuclear Regulatory Commission fact sheet on the 1979 Three Mile Island accident (small radiation release, changes to control rooms and training)"
+  ],
+  "lines": [
+    {
+      "text": "A single panel light lied, and a nuclear reactor began to melt.",
+      "caps": "A single *light | *lied, and a | *reactor began | to *melt.",
+      "image": {
+        "wiki": "Three Mile Island accident"
+      }
+    },
+    {
+      "text": "In March nineteen seventy-nine, a pump failed at Three Mile Island, Pennsylvania.",
+      "caps": "In *1979, | a *pump failed | at Three Mile *Island",
+      "image": {
+        "wiki": "Three Mile Island Nuclear Generating Station"
+      }
+    },
+    {
+      "text": "Pressure rose, so a relief valve opened, as designed.",
+      "caps": "*Pressure rose, | a relief *valve | opened, as *designed",
+      "image": {
+        "wiki": "Pressurizer"
+      }
+    },
+    {
+      "text": "But it never closed again, and cooling water kept escaping.",
+      "caps": "But it never *closed, | and *water | kept *escaping"
+    },
+    {
+      "text": "The light only showed that the valve was told to close.",
+      "caps": "The *light | only *showed it was | *told to close",
+      "image": {
+        "wiki": "Control room"
+      }
+    },
+    {
+      "text": "So operators thought it was shut, and misread the crisis for hours.",
+      "caps": "So operators *thought | it was *shut, | and misread the *crisis"
+    },
+    {
+      "text": "Part of the core melted, but the building held.",
+      "caps": "Part of the *core | *melted, but the | building *held",
+      "image": {
+        "wiki": "Nuclear meltdown"
+      }
+    },
+    {
+      "text": "Afterward, control rooms were redesigned to show what is really happening.",
+      "caps": "Afterward, *control rooms | were *redesigned | to show the *truth",
+      "image": {
+        "wiki": "Nuclear Regulatory Commission"
+      }
+    }
+  ],
+  "post": {
+    "caption": "One small light, one wrong belief, and America's worst nuclear accident.\nWould you have trusted the panel?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (United States Department of Energy, public domain; formulanone, CC BY-SA 2.0; Andrewa, CC BY-SA 4.0; Josef Schmid, CC BY-SA 4.0; Digital Globe, CC BY-SA 3.0; G. Edward Johnson, CC BY 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#disaster",
+      "#nuclear",
+      "#threemileisland"
+    ],
+    "youtubeTitle": "The panel light that lied and melted a reactor #shorts",
+    "xText": "In 1979 one indicator light showed a command, not reality. A reactor core began to melt."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Three Mile Island accident",
+      "title": "File:Three Mile Island (color)-2.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Three_Mile_Island_%28color%29-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Three_Mile_Island_(color)-2.jpg",
+      "width": 1280,
+      "height": 1004,
+      "licence": "Public domain",
+      "artist": "United States Department of Energy",
+      "description": "Color photograph of the Three Mile Island nuclear generating station, which suffered a partial meltdown in 1979. The reactors are in the smaller domes with rounded tops (the large smokestacks are just"
+    },
+    {
+      "ask": "wiki:Three Mile Island Nuclear Generating Station",
+      "title": "File:Three Mile Island Nuclear Generating Station (51142893665).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Three_Mile_Island_Nuclear_Generating_Station_%2851142893665%29.jpg/1280px-Three_Mile_Island_Nuclear_Generating_Station_%2851142893665%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Three_Mile_Island_Nuclear_Generating_Station_(51142893665).jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 2.0",
+      "artist": "formulanone",
+      "description": "Located approximately three miles from Middletown, Pennsylvania. Three Mile Island Nuclear Generating Station (51142893665).jpg"
+    },
+    {
+      "ask": "wiki:Pressurizer",
+      "title": "File:Pressure tank and square D.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Pressure_tank_and_square_D.jpg/1280px-Pressure_tank_and_square_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Pressure_tank_and_square_D.jpg",
+      "width": 1280,
+      "height": 1468,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Andrewa",
+      "description": "The pressure tank, pump and pressure switch on my rainwater system"
+    },
+    null,
+    {
+      "ask": "wiki:Control room",
+      "title": "File:Control room - Lucens reactor - 1968 - L17-0251-0105.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Control_room_-_Lucens_reactor_-_1968_-_L17-0251-0105.jpg/1280px-Control_room_-_Lucens_reactor_-_1968_-_L17-0251-0105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Control_room_-_Lucens_reactor_-_1968_-_L17-0251-0105.jpg",
+      "width": 1280,
+      "height": 789,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Josef Schmid",
+      "description": "Lucens, Versuchsatomkraftwerk"
+    },
+    null,
+    {
+      "ask": "wiki:Nuclear meltdown",
+      "title": "File:Fukushima I by Digital Globe.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Fukushima_I_by_Digital_Globe.jpg/1280px-Fukushima_I_by_Digital_Globe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukushima_I_by_Digital_Globe.jpg",
+      "width": 1280,
+      "height": 744,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Digital Globe",
+      "description": "The Fukushima I Nuclear Power Plant after the 2011 Tōhoku earthquake and tsunami . Reactor 1 to 4 from right to left."
+    },
+    {
+      "ask": "search:Nuclear Regulatory Commission",
+      "title": "File:Nuclear Regulatory Commission North Bethesda MD 2021-11-26 11-04-51 1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Nuclear_Regulatory_Commission_North_Bethesda_MD_2021-11-26_11-04-51_1.jpg/1280px-Nuclear_Regulatory_Commission_North_Bethesda_MD_2021-11-26_11-04-51_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Nuclear_Regulatory_Commission_North_Bethesda_MD_2021-11-26_11-04-51_1.jpg",
+      "width": 1280,
+      "height": 1686,
+      "licence": "CC BY 4.0",
+      "artist": "G. Edward Johnson",
+      "description": "The headquarters building of the Nuclear Regulatory Commission. Rockville Pike, North Bethesda, Maryland."
+    }
+  ]
+}

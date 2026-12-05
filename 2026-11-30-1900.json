@@ -1,0 +1,151 @@
+{
+  "title": "The floating palaces of Caligula that rose from a lake and burned",
+  "category": "ancient",
+  "hook": "Caligula's giant floating palaces stayed hidden in a lake for nineteen centuries.",
+  "headline": {
+    "top": "CALIGULA'S SHIPS",
+    "bottom": "HID IN A LAKE"
+  },
+  "summary": "Emperor Caligula built two giant luxury ships on Lake Nemi that lay underwater for about nineteen centuries, were raised by Mussolini's drainage project, then burned in 1944.",
+  "music": "bed",
+  "sources": [
+    "Wikipedia: Nemi ships - built under Caligula, c. AD 37-41; larger ship about 70 m long; raised 1928-1932 by draining the lake; museum; destroyed by fire in 1944",
+    "Museo delle Navi Romane di Nemi and Britannica entries on Lake Nemi and Caligula confirming the ships, marble and bronze fittings, and the 1944 fire with disputed cause"
+  ],
+  "lines": [
+    {
+      "text": "Caligula built floating palaces so huge that they stayed hidden in a lake for nineteen centuries.",
+      "caps": "*Caligula built | floating *palaces | *hidden for | *nineteen centuries",
+      "image": {
+        "wiki": "Nemi ships"
+      }
+    },
+    {
+      "text": "Near Rome, on Lake Nemi, one ship was about seventy metres long.",
+      "caps": "On Lake *Nemi, | a ship *seventy | metres *long",
+      "image": {
+        "wiki": "Lake Nemi"
+      }
+    },
+    {
+      "text": "It had marble floors and bronze fittings.",
+      "caps": "*Marble floors, | and *bronze | *fittings",
+      "image": {
+        "wiki": "Caligula"
+      }
+    },
+    {
+      "text": "In nineteen twenty-eight, Mussolini ordered the lake drained to reach them.",
+      "caps": "In *1928, | Mussolini *drained | the *lake",
+      "image": {
+        "wiki": "Benito Mussolini"
+      }
+    },
+    {
+      "text": "Pumps ran for years, and the huge hulls rose from the mud.",
+      "caps": "The *pumps ran, | the *hulls | rose from *mud"
+    },
+    {
+      "text": "A museum was built beside the lake.",
+      "caps": "A *museum | beside the *lake",
+      "image": {
+        "search": "Museo delle Navi Romane Nemi"
+      }
+    },
+    {
+      "text": "But in nineteen forty-four, war reached Nemi, and a fire destroyed both ships.",
+      "caps": "But in *1944, | *war reached Nemi, | a *fire destroyed both",
+      "image": {
+        "search": "Nemi ships museum fire 1944 ruins"
+      }
+    },
+    {
+      "text": "Who started it is still argued today.",
+      "caps": "Who *started it | is still *argued"
+    }
+  ],
+  "post": {
+    "caption": "Two floating palaces slept under a lake for nearly nineteen centuries, then burned in a single night.\nWho do you think started the fire?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Unknown author, public domain; Livioandronico2013, CC BY-SA 3.0; Sergey Sosnovskiy from Saint-Petersburg, Russia, CC BY-SA 2.0; Unknown, public domain; Blackcat, CC BY-SA 3.0 it)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#ancienthistory",
+      "#rome",
+      "#caligula",
+      "#truestory",
+      "#ww2"
+    ],
+    "youtubeTitle": "Caligula's floating palaces hid in a lake for 1,900 years #shorts",
+    "xText": "Caligula built two floating palaces. They lay in a lake for nineteen centuries, then burned in 1944."
+  },
+  "photos": [
+    {
+      "ask": "search:Nemi ships",
+      "title": "File:Nemi ship.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Nemi_ship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Nemi_ship.jpg",
+      "width": 1280,
+      "height": 959,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Nemi Ship"
+    },
+    {
+      "ask": "wiki:Lake Nemi",
+      "title": "File:Panoramica del Lago di Nemi.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Panoramica_del_Lago_di_Nemi.jpg/1280px-Panoramica_del_Lago_di_Nemi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Panoramica_del_Lago_di_Nemi.jpg",
+      "width": 1280,
+      "height": 611,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Livioandronico2013",
+      "description": "Panoramica del Lago di Nemi"
+    },
+    {
+      "ask": "wiki:Caligula",
+      "title": "File:Caligula.Carlsberg Glyptotek.(cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Caligula.Carlsberg_Glyptotek.%28cropped%29.jpg/1280px-Caligula.Carlsberg_Glyptotek.%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Caligula.Carlsberg_Glyptotek.(cropped).jpg",
+      "width": 1280,
+      "height": 1738,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Sergey Sosnovskiy from Saint-Petersburg, Russia",
+      "description": "37—41 CE. Inv. 1453."
+    },
+    {
+      "ask": "wiki:Benito Mussolini",
+      "title": "File:Mussolini mezzobusto.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg",
+      "width": 1280,
+      "height": 1733,
+      "licence": "Public domain",
+      "artist": "Unknown",
+      "description": "Portrait of Benito Mussolini from the second edition of Adolf Dresler 's Mussolini als Journalist (1939)."
+    },
+    null,
+    {
+      "ask": "search:Museo delle Navi Romane Nemi",
+      "title": "File:2007-08-31 Nemi museo navi romane - ingresso BW.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/2007-08-31_Nemi_museo_navi_romane_-_ingresso_BW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:2007-08-31_Nemi_museo_navi_romane_-_ingresso_BW.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 3.0 it",
+      "artist": "Blackcat",
+      "description": "The Museum of Nemi ships"
+    },
+    {
+      "ask": "search:nemi ships museum",
+      "title": "File:2007-08-31 Nemi museo navi romane - ingresso BW.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/2007-08-31_Nemi_museo_navi_romane_-_ingresso_BW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:2007-08-31_Nemi_museo_navi_romane_-_ingresso_BW.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 3.0 it",
+      "artist": "Blackcat",
+      "description": "The Museum of Nemi ships"
+    },
+    null
+  ]
+}

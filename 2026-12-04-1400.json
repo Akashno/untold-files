@@ -1,0 +1,164 @@
+{
+  "category": "ancient",
+  "headline": {
+    "top": "ROMANS USED",
+    "bottom": "NANOTECHNOLOGY"
+  },
+  "title": "The Roman cup that changes colour and used nanotechnology",
+  "hook": "Roman glassmakers used nanotechnology and never knew it.",
+  "summary": "The fourth-century Lycurgus Cup looks green in daylight and red with light behind it, because Roman glassmakers used gold and silver nanoparticles, which scientists identified only in 1990.",
+  "music": "bed",
+  "sources": [
+    "British Museum collection: Lycurgus Cup, Roman glass, 4th century AD, dichroic glass containing colloidal gold and silver",
+    "Wikipedia: Lycurgus Cup; analysis in 1990 showed gold and silver nanoparticles of about 50-100 nm",
+    "Wikipedia: Dichroic glass"
+  ],
+  "lines": [
+    {
+      "text": "Roman glassmakers used nanotechnology, and never knew it.",
+      "caps": "Roman *glassmakers | used *nanotechnology, | and never *knew it",
+      "image": {
+        "wiki": "Lycurgus Cup"
+      }
+    },
+    {
+      "text": "Their Lycurgus Cup, made in the fourth century, looks green in daylight.",
+      "caps": "Made in the *fourth century, | it looks *green | in *daylight",
+      "image": {
+        "search": "Lycurgus Cup green British Museum"
+      }
+    },
+    {
+      "text": "But put a light behind it, and the glass glows red.",
+      "caps": "But add *light behind, | and it glows *red"
+    },
+    {
+      "text": "Its glass holds specks of gold and silver, far too small to see.",
+      "caps": "Specks of *gold | and *silver, | too small to *see",
+      "image": {
+        "wiki": "Gold"
+      }
+    },
+    {
+      "text": "Scientists only discovered them in nineteen ninety, using a microscope.",
+      "caps": "Found only in *1990 | with a *microscope",
+      "image": {
+        "wiki": "Nanoparticle"
+      }
+    },
+    {
+      "text": "The Romans had no such tools, so luck may have helped.",
+      "caps": "No such *tools, | so *luck | may have *helped",
+      "image": {
+        "wiki": "Roman Empire"
+      }
+    },
+    {
+      "text": "Today engineers study the cup to design better sensors.",
+      "caps": "Engineers *study it | for better *sensors",
+      "image": {
+        "wiki": "British Museum"
+      }
+    },
+    {
+      "text": "A Roman cup is still teaching modern science.",
+      "caps": "A Roman *cup | still teaches *science",
+      "image": {
+        "wiki": "Lycurgus Cup"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A sixteen-hundred-year-old cup that behaves like modern science.\nWould you have guessed Roman glass could do this?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Chappsnet, CC BY 4.0; Vassil, public domain; Alchemist-hp ( talk ) www.pse-mendelejew.de, CC BY-SA 3.0 de; Nandiyanto, public domain; Tataryn, CC BY-SA 3.0; Ham, CC BY-SA 3.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#ancient",
+      "#rome",
+      "#truestory",
+      "#science"
+    ],
+    "youtubeTitle": "Roman glassmakers used nanotechnology and never knew it #shorts",
+    "xText": "Romans made nanotechnology glass 1,600 years ago. Scientists only found out in 1990."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Lycurgus Cup",
+      "title": "File:Front of 4th century CE Roman Lycurgus Cup, British Museum (1958,1202.1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Front_of_4th_century_CE_Roman_Lycurgus_Cup%2C_British_Museum_%281958%2C1202.1%29.jpg/1280px-Front_of_4th_century_CE_Roman_Lycurgus_Cup%2C_British_Museum_%281958%2C1202.1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Front_of_4th_century_CE_Roman_Lycurgus_Cup,_British_Museum_(1958,1202.1).jpg",
+      "width": 1280,
+      "height": 1717,
+      "licence": "CC BY 4.0",
+      "artist": "Chappsnet",
+      "description": "The most magnificent of all ancient #Roman ‘cage cups’ is the 4th c. CE Lycurgus Cup, made of dichroic glass. In normal light, the glass appears milky green, when backlit, it glows a ruby red. The eff"
+    },
+    {
+      "ask": "search:Lycurgus Cup green British Museum",
+      "title": "File:British Museum The Lycurgus Cup 03 15022019 4320.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/British_Museum_The_Lycurgus_Cup_03_15022019_4320.jpg/1280px-British_Museum_The_Lycurgus_Cup_03_15022019_4320.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:British_Museum_The_Lycurgus_Cup_03_15022019_4320.jpg",
+      "width": 1280,
+      "height": 1841,
+      "licence": "CC0",
+      "artist": "Vassil",
+      "description": "The Lycurgus Cup, a cage-cup ( diatreta ) made of dichroic glass, Late Roman Empire, 300s AD. Gilded silver rim and foot were probably added in the late 1700s. Information provided by the British Muse"
+    },
+    null,
+    {
+      "ask": "wiki:Gold",
+      "title": "File:Gold-crystals.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gold-crystals.jpg/1280px-Gold-crystals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg",
+      "width": 1280,
+      "height": 829,
+      "licence": "CC BY-SA 3.0 de",
+      "artist": "Alchemist-hp ( talk ) www.pse-mendelejew.de",
+      "description": "Synthetic made gold crystals by the chemical transport reaction in chlorine gas. Purity &gt;99.99%"
+    },
+    {
+      "ask": "wiki:Nanoparticle",
+      "title": "File:Mesoporous Silica Nanoparticle.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mesoporous_Silica_Nanoparticle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mesoporous_Silica_Nanoparticle.jpg",
+      "width": 1280,
+      "height": 1136,
+      "licence": "Public domain",
+      "artist": "Nandiyanto",
+      "description": "TEM (a, b, and c) images of prepared mesoporous silica nanoparticles with mean outer diameter: (a) 20nm, (b) 45nm; and (c) 80nm. SEM (d) image corresponding to (b). The insets are a high magnification"
+    },
+    {
+      "ask": "wiki:Roman Empire",
+      "title": "File:Roman Empire Trajan 117AD.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Roman_Empire_Trajan_117AD.png/1280px-Roman_Empire_Trajan_117AD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_Empire_Trajan_117AD.png",
+      "width": 1280,
+      "height": 815,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Tataryn",
+      "description": "The Roman Empire (red) and its clients (pink) in 117 AD during the reign of emperor Trajan."
+    },
+    {
+      "ask": "wiki:British Museum",
+      "title": "File:British Museum from NE 2.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/British_Museum_from_NE_2.JPG/1280px-British_Museum_from_NE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG",
+      "width": 1280,
+      "height": 918,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Ham",
+      "description": "Façade of the British Museum"
+    },
+    {
+      "ask": "wiki:Lycurgus Cup",
+      "title": "File:Front of 4th century CE Roman Lycurgus Cup, British Museum (1958,1202.1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Front_of_4th_century_CE_Roman_Lycurgus_Cup%2C_British_Museum_%281958%2C1202.1%29.jpg/1280px-Front_of_4th_century_CE_Roman_Lycurgus_Cup%2C_British_Museum_%281958%2C1202.1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Front_of_4th_century_CE_Roman_Lycurgus_Cup,_British_Museum_(1958,1202.1).jpg",
+      "width": 1280,
+      "height": 1717,
+      "licence": "CC BY 4.0",
+      "artist": "Chappsnet",
+      "description": "The most magnificent of all ancient #Roman ‘cage cups’ is the 4th c. CE Lycurgus Cup, made of dichroic glass. In normal light, the glass appears milky green, when backlit, it glows a ruby red. The eff"
+    }
+  ]
+}
