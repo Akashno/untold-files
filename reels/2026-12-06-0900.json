@@ -1,0 +1,177 @@
+{
+  "category": "war",
+  "title": "The starving scientists who guarded seeds and would not eat them",
+  "hook": "Starving scientists guarded a room of food and refused to eat it.",
+  "headline": {
+    "top": "STARVING, BUT",
+    "bottom": "THEY WOULD NOT EAT"
+  },
+  "summary": "During the siege of Leningrad, botanists at a seed institute starved rather than eat the rice, wheat and potatoes they protected for the future.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Siege of Leningrad (lasted about 872 days, 1941-1944)",
+    "Wikipedia: Nikolai Vavilov / N. I. Vavilov Research Institute of Plant Industry: staff protected the seed collection during the siege and several starved to death rather than eat it",
+    "Smithsonian Magazine and BBC reporting on the Leningrad seed bank scientists"
+  ],
+  "lines": [
+    {
+      "text": "Starving scientists guarded a room of food and refused to eat it.",
+      "caps": "*Starving | *scientists guarded | a room of *food | and refused to *eat it",
+      "image": {
+        "wiki": "Vavilov Institute of Plant Industry"
+      }
+    },
+    {
+      "text": "Leningrad was under siege for almost nine hundred days.",
+      "caps": "*Leningrad was | under *siege | for *almost | *900 days",
+      "image": {
+        "wiki": "Siege of Leningrad"
+      }
+    },
+    {
+      "text": "Inside an institute, botanists kept thousands of seed samples: rice, wheat, potatoes.",
+      "caps": "Inside an *institute, | *botanists kept | thousands of *seeds: | rice, wheat, *potatoes",
+      "image": {
+        "wiki": "Nikolai Vavilov"
+      }
+    },
+    {
+      "text": "As food ran out, the staff began to starve.",
+      "caps": "As *food ran out, | the *staff | began to *starve",
+      "image": {
+        "wiki": "Rice"
+      }
+    },
+    {
+      "text": "But they refused to eat the seeds, because that food was meant for the future.",
+      "caps": "But they *refused | to eat the *seeds, | *because it was | for the *future",
+      "image": {
+        "wiki": "Wheat"
+      }
+    },
+    {
+      "text": "Several died at their desks, surrounded by rice and grain.",
+      "caps": "Several *died | at *their desks, | *surrounded by | *rice and grain",
+      "image": {
+        "wiki": "Potato"
+      }
+    },
+    {
+      "text": "The collection survived, and it still helps breed crops today.",
+      "caps": "The collection *survived, | and it *still | helps breed *crops",
+      "image": {
+        "wiki": "Seed bank"
+      }
+    },
+    {
+      "text": "They chose the future over their own hunger.",
+      "caps": "They *chose | the *future | over *their | own *hunger",
+      "image": {
+        "wiki": "Siege of Leningrad"
+      }
+    }
+  ],
+  "post": {
+    "caption": "They were starving next to sacks of rice and grain, and still saved them for later.\nWould you have been able to do the same?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Dag Endresen, CC BY 3.0; Boris Kudoyarov, public domain; World Telegram staff photographer, public domain; China News Service, CC BY 3.0; kallerna, CC BY-SA 4.0; Scott Bauer, USDA ARS, public domain; Diliff, CC BY-SA 3.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#ww2",
+      "#leningrad",
+      "#warhistory"
+    ],
+    "youtubeTitle": "Starving scientists guarded food and refused to eat it #shorts",
+    "xText": "Scientists starved in besieged Leningrad rather than eat the seeds they were protecting for the future."
+  },
+  "photos": [
+    {
+      "ask": "search:Vavilov Institute of Plant Industry",
+      "title": "File:NI Vavilov Institute for Plant Industry (VIR) east building (April 2010) - panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/NI_Vavilov_Institute_for_Plant_Industry_%28VIR%29_east_building_%28April_2010%29_-_panoramio.jpg/1280px-NI_Vavilov_Institute_for_Plant_Industry_%28VIR%29_east_building_%28April_2010%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:NI_Vavilov_Institute_for_Plant_Industry_(VIR)_east_building_(April_2010)_-_panoramio.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY 3.0",
+      "artist": "Dag Endresen",
+      "description": "NI Vavilov Institute for Plant Industry (VIR) east building (April 2010)"
+    },
+    {
+      "ask": "wiki:Siege of Leningrad",
+      "title": "File:Anti aircraft Leningrad 1941.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Anti_aircraft_Leningrad_1941.JPG/1280px-Anti_aircraft_Leningrad_1941.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Anti_aircraft_Leningrad_1941.JPG",
+      "width": 1280,
+      "height": 938,
+      "licence": "Public domain",
+      "artist": "Boris Kudoyarov",
+      "description": "The fire of anti-aircraft guns deployed in the neighborhood of St. Isaac's cathedral during the defense of Leningrad (now called St. Petersburg, its pre-Soviet name) in 1941."
+    },
+    {
+      "ask": "wiki:Nikolai Vavilov",
+      "title": "File:Nikolai Vavilov NYWTS.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Nikolai_Vavilov_NYWTS.jpg/1280px-Nikolai_Vavilov_NYWTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Nikolai_Vavilov_NYWTS.jpg",
+      "width": 1280,
+      "height": 1706,
+      "licence": "Public domain",
+      "artist": "World Telegram staff photographer",
+      "description": "Nikolai Vavilov , Russian botanist and geneticist"
+    },
+    {
+      "ask": "wiki:Rice",
+      "title": "File:20201102.Hengnan.Hybrid rice Sanyou-1.6.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg",
+      "width": 1280,
+      "height": 720,
+      "licence": "CC BY 3.0",
+      "artist": "China News Service",
+      "description": "​2020年第三代 杂交水稻 “叁优一号” 衡南 双季晚稻试验示范基地现场测产与观摩会，项目由 袁隆平 主导。"
+    },
+    {
+      "ask": "wiki:Wheat",
+      "title": "File:Vehnäpelto 6.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Vehn%C3%A4pelto_6.jpg/1280px-Vehn%C3%A4pelto_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "kallerna",
+      "description": "Wheat field in Vampula, Finland."
+    },
+    {
+      "ask": "wiki:Potato",
+      "title": "File:Patates.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Patates.jpg/1280px-Patates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+      "width": 1280,
+      "height": 832,
+      "licence": "Public domain",
+      "artist": "Scott Bauer, USDA ARS",
+      "description": "Different potato varieties. – The potato is the vegetable of choice in the United States. On average, Americans devour about 65 kg of them per year. New potato releases by ARS scientists give us even "
+    },
+    {
+      "ask": "search:Seed bank",
+      "title": "File:Millennium Seed Bank Project, Wakehurst Place, UK - Diliff.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Millennium_Seed_Bank_Project%2C_Wakehurst_Place%2C_UK_-_Diliff.jpg/1280px-Millennium_Seed_Bank_Project%2C_Wakehurst_Place%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Millennium_Seed_Bank_Project,_Wakehurst_Place,_UK_-_Diliff.jpg",
+      "width": 1280,
+      "height": 576,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Diliff",
+      "description": "The Millennium Seed Bank Project buildings at Wakehurst Place, West Sussex, England."
+    },
+    {
+      "ask": "wiki:Siege of Leningrad",
+      "title": "File:Anti aircraft Leningrad 1941.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Anti_aircraft_Leningrad_1941.JPG/1280px-Anti_aircraft_Leningrad_1941.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Anti_aircraft_Leningrad_1941.JPG",
+      "width": 1280,
+      "height": 938,
+      "licence": "Public domain",
+      "artist": "Boris Kudoyarov",
+      "description": "The fire of anti-aircraft guns deployed in the neighborhood of St. Isaac's cathedral during the defense of Leningrad (now called St. Petersburg, its pre-Soviet name) in 1941."
+    }
+  ]
+}
