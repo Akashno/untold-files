@@ -1,0 +1,178 @@
+{
+  "category": "ancient",
+  "headline": {
+    "top": "PERSIA BEAT EGYPT",
+    "bottom": "WITH CATS?"
+  },
+  "title": "The Persian army that may have beaten Egypt by hiding behind cats",
+  "hook": "Persia may have beaten Egypt by hiding behind sacred cats.",
+  "summary": "At Pelusium in 525 BC, Persia defeated Egypt, and a later Greek writer says the Persians used sacred cats as shields, a tale historians doubt.",
+  "music": "bed",
+  "sources": [
+    "Wikipedia, Battle of Pelusium (525 BC): Persian victory under Cambyses II over Psamtik III; cat story told by Polyaenus, centuries later.",
+    "Encyclopaedia Britannica, Cambyses II: conquest of Egypt in 525 BC.",
+    "Wikipedia, Cats in ancient Egypt: cats were sacred and linked to the goddess Bastet."
+  ],
+  "lines": [
+    {
+      "text": "Persia may have beaten Egypt by hiding behind cats.",
+      "caps": "Persia beat *Egypt | by *hiding behind | *cats",
+      "image": {
+        "wiki": "Battle of Pelusium (525 BC)"
+      }
+    },
+    {
+      "text": "In five twenty-five BC, King Cambyses attacked the Egyptian fortress of Pelusium.",
+      "caps": "In *525 BC, | King *Cambyses | attacked *Pelusium",
+      "image": {
+        "wiki": "Cambyses II"
+      }
+    },
+    {
+      "text": "Egyptians held cats sacred, and harming one was a serious crime.",
+      "caps": "Cats were *sacred, | *harming one | was a *crime",
+      "image": {
+        "wiki": "Cats in ancient Egypt"
+      }
+    },
+    {
+      "text": "A Greek writer says the Persians painted cats on their shields.",
+      "caps": "Persians *painted | cats on *their | *shields",
+      "image": {
+        "wiki": "Polyaenus"
+      }
+    },
+    {
+      "text": "Some versions say they drove live animals ahead of the army.",
+      "caps": "Some say *live | *animals led | the *army",
+      "image": {
+        "wiki": "Bastet"
+      }
+    },
+    {
+      "text": "The Egyptian archers held their fire, afraid to hurt a sacred animal.",
+      "caps": "Archers *held fire, | afraid to *hurt | a sacred *animal",
+      "image": {
+        "search": "Egyptian archers ancient relief"
+      }
+    },
+    {
+      "text": "Persia won, and Egypt joined its empire.",
+      "caps": "Persia *won, | Egypt *joined | its *empire",
+      "image": {
+        "wiki": "Psamtik III"
+      }
+    },
+    {
+      "text": "Historians doubt the cats, but the victory is certain.",
+      "caps": "Historians *doubt | the *cats, | victory is *certain",
+      "image": {
+        "wiki": "Battle of Pelusium (525 BC)"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A king may have lost a kingdom because of cats. Historians doubt the tale, but not the defeat.\nWould the archers have held their fire?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Henry Charles Seppings Wright, public domain; Unknown author, public domain; Gary Todd from Xinzheng, China, public domain; Unknown, public domain; Eternal Space, public domain; Anonymous ( Egypt ) Unknown author, public domain; Juan R. Lazaro, CC BY 2.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#ancienthistory",
+      "#egypt",
+      "#persia",
+      "#truestory",
+      "#facts"
+    ],
+    "youtubeTitle": "Persia may have beaten Egypt by hiding behind cats #shorts",
+    "xText": "Persia may have beaten Egypt in 525 BC by painting sacred cats on shields."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Battle of Pelusium (525 BC)",
+      "title": "File:Henry Charles Seppings-Wrightː The Sea Fight at Pelusium (Hutchinson's History of the Nations, 1922).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Henry_Charles_Seppings-Wright%CB%90_The_Sea_Fight_at_Pelusium_%28Hutchinson%27s_History_of_the_Nations%2C_1922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_Charles_Seppings-Wright%CB%90_The_Sea_Fight_at_Pelusium_(Hutchinson%27s_History_of_the_Nations,_1922).jpg",
+      "width": 1280,
+      "height": 876,
+      "licence": "Public domain",
+      "artist": "Henry Charles Seppings Wright",
+      "description": "Henry Charles Seppings-Wrightː The Sea Fight at Pelusium (Hutchinson's History of the Nations, 1922)"
+    },
+    {
+      "ask": "search:Cambyses II",
+      "title": "File:Cambyses II murders his cupbearer out of arrogance in presence of Prexaspes.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cambyses_II_murders_his_cupbearer_out_of_arrogance_in_presence_of_Prexaspes.jpg/1280px-Cambyses_II_murders_his_cupbearer_out_of_arrogance_in_presence_of_Prexaspes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cambyses_II_murders_his_cupbearer_out_of_arrogance_in_presence_of_Prexaspes.jpg",
+      "width": 1280,
+      "height": 1300,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Cambyses II murders his cupbearer out of arrogance in presence of Prexaspes"
+    },
+    {
+      "ask": "search:Cats in ancient Egypt",
+      "title": "File:Ancient Egypt Cat Statues (28420747005).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ancient_Egypt_Cat_Statues_%2828420747005%29.jpg/1280px-Ancient_Egypt_Cat_Statues_%2828420747005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Cat_Statues_(28420747005).jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC0",
+      "artist": "Gary Todd from Xinzheng, China",
+      "description": "Ancient Egypt Gallery, Louvre Museum, Paris, France. Complete indexed photo collection at WorldHistoryPics.com."
+    },
+    {
+      "ask": "search:Polyaenus",
+      "title": "File:Polyaenus book in latin 1549.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Polyaenus_book_in_latin_1549.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Polyaenus_book_in_latin_1549.jpg",
+      "width": 1280,
+      "height": 1111,
+      "licence": "Public domain",
+      "artist": "Unknown",
+      "description": "Страницы первого печатного издания Полиена на латинском"
+    },
+    {
+      "ask": "search:Bastet",
+      "title": "File:Bastet (Goddess).png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Bastet_%28Goddess%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Bastet_(Goddess).png",
+      "width": 1280,
+      "height": 2504,
+      "licence": "CC0",
+      "artist": "Eternal Space",
+      "description": "A representation of the Egyptian Goddess Bastet as a woman with the head of a Cat, holding an Ankh and the Hathor Sistrum as she was depicted in the Tomb of Mentuherkhepeshef. This image contains some"
+    },
+    {
+      "ask": "search:Egyptian archers ancient relief",
+      "title": "File:Egyptian - Wall Fragment of Men with Bows - Walters 2298.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Egyptian_-_Wall_Fragment_of_Men_with_Bows_-_Walters_2298.jpg/1280px-Egyptian_-_Wall_Fragment_of_Men_with_Bows_-_Walters_2298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Egyptian_-_Wall_Fragment_of_Men_with_Bows_-_Walters_2298.jpg",
+      "width": 1280,
+      "height": 1153,
+      "licence": "Public domain",
+      "artist": "Anonymous ( Egypt ) Unknown author",
+      "description": "Walters 22.98 is a painted limestone fragment of wall relief from the Temple of Hatshepsut at Deir el Bahri. Three archers are at least partially visible. Of the rear figure, only his left arm, with h"
+    },
+    {
+      "ask": "search:Psamtik III",
+      "title": "File:Head of Osiris-E 10706 (Louvre Museum).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Head_of_Osiris-E_10706_%28Louvre_Museum%29.jpg/1280px-Head_of_Osiris-E_10706_%28Louvre_Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Head_of_Osiris-E_10706_(Louvre_Museum).jpg",
+      "width": 1280,
+      "height": 1614,
+      "licence": "CC BY 2.0",
+      "artist": "Juan R. Lazaro",
+      "description": "This is not actually a statue of Psamtik III, but an Osiride statue from a century prior, Louvre"
+    },
+    {
+      "ask": "wiki:Battle of Pelusium (525 BC)",
+      "title": "File:Henry Charles Seppings-Wrightː The Sea Fight at Pelusium (Hutchinson's History of the Nations, 1922).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Henry_Charles_Seppings-Wright%CB%90_The_Sea_Fight_at_Pelusium_%28Hutchinson%27s_History_of_the_Nations%2C_1922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_Charles_Seppings-Wright%CB%90_The_Sea_Fight_at_Pelusium_(Hutchinson%27s_History_of_the_Nations,_1922).jpg",
+      "width": 1280,
+      "height": 876,
+      "licence": "Public domain",
+      "artist": "Henry Charles Seppings Wright",
+      "description": "Henry Charles Seppings-Wrightː The Sea Fight at Pelusium (Hutchinson's History of the Nations, 1922)"
+    }
+  ]
+}
