@@ -509,5 +509,12 @@
     "category": "disaster",
     "summary": "Hubble's mirror was ground slightly wrong because a test device had a lens about 1.3 mm out of place, so astronauts fixed it with \"glasses\" in 1993.",
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-08-1400",
+    "title": "The failed malaria cure that turned the world purple",
+    "category": "invention",
+    "summary": "Eighteen-year-old William Perkin failed to make quinine in 1856, but his sludge became mauveine, the first synthetic dye, and started a fashion craze.",
+    "status": "rendered"
   }
 ]
