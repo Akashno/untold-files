@@ -1,0 +1,150 @@
+{
+  "title": "The man who walked alone across Antarctica to save his officer",
+  "category": "survival",
+  "hook": "One man walked alone across Antarctica to save his officer's life.",
+  "headline": {
+    "top": "WALKED 56 KM",
+    "bottom": "TO SAVE HIS BOSS"
+  },
+  "summary": "In 1912 Tom Crean walked about 35 miles alone across Antarctic ice with almost no food to get help for the collapsing Lieutenant Edward Evans, who survived.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Tom Crean (explorer): in Feb 1912 Crean walked about 35 miles alone to Hut Point to save Lt Edward Evans, with only biscuits and chocolate; awarded Albert Medal; later ran the South Pole Inn in Annascaul.",
+    "Wikipedia: Terra Nova Expedition and Edward Evans, 1st Baron Mountevans: Evans collapsed with scurvy on return from the Pole; Crean and William Lashly dragged him, then Crean went for help."
+  ],
+  "lines": [
+    {
+      "text": "One man walked alone across Antarctica to save his officer's life.",
+      "caps": "One man *walked | alone across *Antarctica | to save his *officer",
+      "image": {
+        "wiki": "Tom Crean (explorer)"
+      }
+    },
+    {
+      "text": "In nineteen twelve, Tom Crean was heading home from the South Pole.",
+      "caps": "In *1912, | Tom *Crean | was heading *home",
+      "image": {
+        "wiki": "Terra Nova Expedition"
+      }
+    },
+    {
+      "text": "But Lieutenant Edward Evans collapsed with scurvy and could not walk.",
+      "caps": "But *Evans | collapsed with *scurvy | and could not *walk",
+      "image": {
+        "wiki": "Edward Evans, 1st Baron Mountevans"
+      }
+    },
+    {
+      "text": "Crean and William Lashly dragged him on a sledge for days.",
+      "caps": "They *dragged him | on a *sledge | for *days",
+      "image": {
+        "wiki": "Ross Ice Shelf"
+      }
+    },
+    {
+      "text": "Evans worsened, so Lashly stayed, and Crean set off alone with biscuits.",
+      "caps": "Evans *worsened, | Crean set off *alone | with *biscuits"
+    },
+    {
+      "text": "He walked thirty-five miles and reached the hut.",
+      "caps": "He walked *35 miles | and reached the *hut",
+      "image": {
+        "wiki": "Hut Point"
+      }
+    },
+    {
+      "text": "A rescue team went out, and Evans lived.",
+      "caps": "A *rescue team | and Evans *lived",
+      "image": {
+        "wiki": "Albert Medal (lifesaving)"
+      }
+    },
+    {
+      "text": "Back in Ireland, he opened the South Pole Inn.",
+      "caps": "Back in *Ireland, | the *South Pole Inn"
+    }
+  ],
+  "post": {
+    "caption": "He had almost no food and thirty-five miles of ice ahead, and he still went.\nWould you have walked out alone?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Herbert G. Ponting (1870-1935), public domain; Henry Bowers (1883–1912), public domain; Richard Arthur Norton (1958- ) at en.wikipedia, public domain; Michael Van Woert, NOAA NESDIS, ORA., public domain; Mike Martoccia, CC BY-SA 2.0; Ojsyork, CC BY 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#survival",
+      "#antarctica",
+      "#explorers"
+    ],
+    "youtubeTitle": "He walked alone across Antarctica to save his officer #shorts",
+    "xText": "In 1912 Tom Crean walked 35 miles alone across Antarctic ice with biscuits to save a dying officer."
+  },
+  "photos": [
+    {
+      "ask": "search:Tom Crean (explorer)",
+      "title": "File:Tom Crean, Scott's Antarctic Expedition, c1911.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Tom_Crean%2C_Scott%27s_Antarctic_Expedition%2C_c1911.jpg/1280px-Tom_Crean%2C_Scott%27s_Antarctic_Expedition%2C_c1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Tom_Crean,_Scott%27s_Antarctic_Expedition,_c1911.jpg",
+      "width": 1280,
+      "height": 1748,
+      "licence": "Public domain",
+      "artist": "Herbert G. Ponting (1870-1935)",
+      "description": "Petty Officer Crean, Scott's Antarctic Expedition, c. 1911, gelatin silver print"
+    },
+    {
+      "ask": "wiki:Terra Nova Expedition",
+      "title": "File:Scottgroup.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Scottgroup.jpg/1280px-Scottgroup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Scottgroup.jpg",
+      "width": 1280,
+      "height": 819,
+      "licence": "Public domain",
+      "artist": "Henry Bowers (1883–1912)",
+      "description": "Last expedition of Robert Falcon Scott . The image shows Wilson , Scott and Oates (standing); and Bowers and Evans (sitting)."
+    },
+    {
+      "ask": "wiki:Edward Evans, 1st Baron Mountevans",
+      "title": "File:Commander Evans 5126121136 99388b2868 o.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Commander_Evans_5126121136_99388b2868_o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Commander_Evans_5126121136_99388b2868_o.jpg",
+      "width": 1280,
+      "height": 1823,
+      "licence": "Public domain",
+      "artist": "Richard Arthur Norton (1958- ) at en.wikipedia",
+      "description": "Bain News Service, publisher. Commander Evans, Edward Evans, 1st Baron Mountevans in 1914 [between ca. 1910 and ca. 1915] 1 negative : glass ; 5 x 7 in. or smaller. Notes: Title from unverified data p"
+    },
+    {
+      "ask": "wiki:Ross Ice Shelf",
+      "title": "File:Corp2401 - Flickr - NOAA Photo Library.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Corp2401_-_Flickr_-_NOAA_Photo_Library.jpg/1280px-Corp2401_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Corp2401_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "width": 1280,
+      "height": 844,
+      "licence": "Public domain",
+      "artist": "Michael Van Woert, NOAA NESDIS, ORA.",
+      "description": "The Ross Ice Shelf at the Bay of Whales - the point where Amundsen staged his successful assault on the South Pole. 78 30 S Latitude 164 20W Longitude. Antarctica."
+    },
+    null,
+    {
+      "ask": "search:Hut Point",
+      "title": "File:Hut Point Aerial, Antarctica.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hut_Point_Aerial%2C_Antarctica.jpg/1280px-Hut_Point_Aerial%2C_Antarctica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Hut_Point_Aerial,_Antarctica.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Mike Martoccia",
+      "description": "Aerial view of Hut Point, near McMurdo Station, Antarctica"
+    },
+    {
+      "ask": "search:Albert Medal (lifesaving)",
+      "title": "File:Henry Hood Albert Medal Seaton Carew RNLI lifeboat.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Henry_Hood_Albert_Medal_Seaton_Carew_RNLI_lifeboat.jpg/1280px-Henry_Hood_Albert_Medal_Seaton_Carew_RNLI_lifeboat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_Hood_Albert_Medal_Seaton_Carew_RNLI_lifeboat.jpg",
+      "width": 1280,
+      "height": 2025,
+      "licence": "CC BY 4.0",
+      "artist": "Ojsyork",
+      "description": "Albert Medal second class awarded to Seaton Carew lifeboat coxswain Henry Hood in 1883. The medal is on display at Hartlepool Museum."
+    },
+    null
+  ]
+}
