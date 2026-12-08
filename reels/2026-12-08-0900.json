@@ -1,0 +1,146 @@
+{
+  "category": "disaster",
+  "title": "The tiny error that launched the Hubble telescope half blind",
+  "hook": "Hubble launched half blind because its mirror was a hair too flat.",
+  "headline": {
+    "top": "A MIRROR OFF BY",
+    "bottom": "1/50 OF A HAIR"
+  },
+  "summary": "Hubble's mirror was ground slightly wrong because a test device had a lens about 1.3 mm out of place, so astronauts fixed it with \"glasses\" in 1993.",
+  "music": "bed",
+  "sources": [
+    "Wikipedia, Hubble Space Telescope: launched 1990, spherical aberration, mirror edge about 2.2 micrometres too flat, fixed by COSTAR in December 1993",
+    "NASA Hubble history and the Allen Report (1990): null corrector field lens misplaced by about 1.3 mm; other test results were disregarded"
+  ],
+  "lines": [
+    {
+      "text": "Hubble launched half blind, because its mirror was a hair too flat.",
+      "caps": "*Hubble launched | half *blind, | its *mirror | too *flat",
+      "image": {
+        "wiki": "Hubble Space Telescope"
+      }
+    },
+    {
+      "text": "In nineteen ninety, its first pictures came back blurry.",
+      "caps": "In *1990, | its first *pictures | came back *blurry",
+      "image": {
+        "wiki": "Space Shuttle Discovery"
+      }
+    },
+    {
+      "text": "The mirror's edge was off by about one fiftieth of a hair.",
+      "caps": "*Off by | one *fiftieth | of a *hair",
+      "image": {
+        "wiki": "Spherical aberration"
+      }
+    },
+    {
+      "text": "The cause was a testing device with a lens one millimetre out of place.",
+      "caps": "A *testing device, | a *lens | one *millimetre off",
+      "image": {
+        "wiki": "Perkin-Elmer"
+      }
+    },
+    {
+      "text": "Warning signs in other tests were ignored, so nobody caught it before launch.",
+      "caps": "*Warning signs | were *ignored, | nobody *caught it"
+    },
+    {
+      "text": "In December nineteen ninety-three, astronauts fitted corrective optics, like glasses for the telescope.",
+      "caps": "In *1993, | *astronauts fitted | *glasses | for the *telescope",
+      "image": {
+        "wiki": "STS-61"
+      }
+    },
+    {
+      "text": "It worked, and the sharp pictures have kept coming ever since.",
+      "caps": "It *worked, | sharp *pictures | ever *since",
+      "image": {
+        "wiki": "Pillars of Creation"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A flaw thinner than a hair nearly ruined a billion-dollar telescope.\nWould you have trusted the test that nobody questioned?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (NASA, public domain; NASA, public domain; Mdf at English Wikipedia, public domain; Drahtlos, CC BY-SA 4.0; NASA, public domain; Credit: NASA, Jeff Hester, and Paul Scowen (Arizona State University), public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#space",
+      "#nasa",
+      "#hubble",
+      "#science"
+    ],
+    "youtubeTitle": "Hubble launched half blind because of a tiny error #shorts",
+    "xText": "Hubble launched blurry because its mirror was off by one fiftieth of a hair. Astronauts fixed it with glasses."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Hubble Space Telescope",
+      "title": "File:Hubble 2009 close-up 2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hubble_2009_close-up_2.jpg/1280px-Hubble_2009_close-up_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg",
+      "width": 1280,
+      "height": 850,
+      "licence": "Public domain",
+      "artist": "NASA",
+      "description": "An STS-125 crewmember aboard the Space Shuttle Atlantis captured this still image of the Hubble Space Telescope as the two spacecraft continue their relative separation on May 19, after having been li"
+    },
+    {
+      "ask": "wiki:Space Shuttle Discovery",
+      "title": "File:STS-133 Space Shuttle Discovery after undocking 3 (cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/STS-133_Space_Shuttle_Discovery_after_undocking_3_%28cropped%29.jpg/1280px-STS-133_Space_Shuttle_Discovery_after_undocking_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:STS-133_Space_Shuttle_Discovery_after_undocking_3_(cropped).jpg",
+      "width": 1280,
+      "height": 962,
+      "licence": "Public domain",
+      "artist": "NASA",
+      "description": "Backdropped against the blackness of space, Discovery is seen from the International Space Station as the two orbital spacecraft accomplish their relative separation on March 7 after an aggregate of 1"
+    },
+    {
+      "ask": "search:Spherical aberration",
+      "title": "File:Spherical-aberration-slice.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Spherical-aberration-slice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Spherical-aberration-slice.jpg",
+      "width": 1280,
+      "height": 1928,
+      "licence": "Public domain",
+      "artist": "Mdf at English Wikipedia",
+      "description": "A simulation of spherical aberration in an optical system with a circular, unobstructed aperture admitting a monochromatic point source. These are longitudinal sections through the focus, and scaled t"
+    },
+    {
+      "ask": "search:Perkin-Elmer",
+      "title": "File:Perkin Elmer VTL2C1 cm.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Perkin_Elmer_VTL2C1_cm.jpg/1280px-Perkin_Elmer_VTL2C1_cm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Perkin_Elmer_VTL2C1_cm.jpg",
+      "width": 1280,
+      "height": 504,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Drahtlos",
+      "description": "Opto-isolator with LED input and photo-resistor output, TO-33 package (similar to TO-5 but with 4 leads); scale in centimeters; operating temperature -40...+75 °C"
+    },
+    null,
+    {
+      "ask": "search:STS-61",
+      "title": "File:STS-61-A crew.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/STS-61-A_crew.jpg/1280px-STS-61-A_crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:STS-61-A_crew.jpg",
+      "width": 1280,
+      "height": 1024,
+      "licence": "Public domain",
+      "artist": "NASA",
+      "description": "The crew assigned to the STS-61A mission included (front row left to right) Reinhard Furrer, German payload specialist; Bonnie J. Dunbar, mission specialist; James F. Buchli, mission specialist; and H"
+    },
+    {
+      "ask": "wiki:Pillars of Creation",
+      "title": "File:Eagle nebula pillars.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Eagle_nebula_pillars.jpg/1280px-Eagle_nebula_pillars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Eagle_nebula_pillars.jpg",
+      "width": 1280,
+      "height": 1262,
+      "licence": "Public domain",
+      "artist": "Credit: NASA, Jeff Hester, and Paul Scowen (Arizona State University)",
+      "description": "Star forming pillars in the Eagle Nebula, as seen by the Hubble Space Telescope 's WFPC2 . The picture is composed of 32 different images from four separate cameras in this instrument. The photograph "
+    }
+  ]
+}
