@@ -1,0 +1,130 @@
+{
+  "title": "The ghost army of artists that fooled Hitler with rubber tanks",
+  "category": "war",
+  "hook": "A ghost army of artists fooled Hitler's soldiers with rubber tanks.",
+  "headline": {
+    "top": "AN ARMY OF",
+    "bottom": "RUBBER TANKS"
+  },
+  "summary": "In 1944-45 a US unit of about 1,100 artists and designers used inflatable tanks and fake sounds to make the Germans think whole divisions were elsewhere, and it stayed secret until 1996.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Ghost Army - 23rd Headquarters Special Troops, about 1,100 men, inflatable tanks, sound trucks, declassified 1996",
+    "National WWII Museum / US Army history: Ghost Army deceptions, artists including Bill Blass and Ellsworth Kelly, simulated two divisions in the Rhine crossing"
+  ],
+  "lines": [
+    {
+      "text": "A ghost army of artists fooled Hitler's soldiers with rubber tanks.",
+      "caps": "A *ghost army | of *artists | fooled *Hitler's soldiers",
+      "image": {
+        "wiki": "Ghost Army"
+      }
+    },
+    {
+      "text": "In nineteen forty-four, America sent about eleven hundred artists and designers to Europe.",
+      "caps": "In *1944, | *America sent | *1,100 artists | to *Europe",
+      "image": {
+        "wiki": "23rd Headquarters Special Troops"
+      }
+    },
+    {
+      "text": "Future fashion designer Bill Blass was one of them.",
+      "caps": "*Designer | *Bill Blass | was *one of them",
+      "image": {
+        "wiki": "Bill Blass"
+      }
+    },
+    {
+      "text": "They inflated fake tanks and trucks that looked real from the air.",
+      "caps": "They *inflated | fake *tanks | that looked *real",
+      "image": {
+        "search": "Ghost Army inflatable tank World War II"
+      }
+    },
+    {
+      "text": "Sound trucks played recorded engines and marching men through the night.",
+      "caps": "*Sound trucks | played *engines | and *marching men"
+    },
+    {
+      "text": "Together, this tiny unit pretended to be two whole divisions.",
+      "caps": "A *tiny unit | *pretended to be | *two divisions",
+      "image": {
+        "wiki": "Rhine"
+      }
+    },
+    {
+      "text": "Real troops moved elsewhere while the enemy watched the fakes.",
+      "caps": "*Real troops | moved *elsewhere | the *enemy | watched *fakes",
+      "image": {
+        "wiki": "Operation Plunder"
+      }
+    },
+    {
+      "text": "The secret stayed classified until nineteen ninety-six.",
+      "caps": "The *secret | stayed *classified | until *1996"
+    }
+  ],
+  "post": {
+    "caption": "Their weapons were paint, rubber and sound. Would you have believed the fake army?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Zinneke, CC BY-SA 4.0; U.S. Army 4th Psychological Operations Group, public domain; Markviman, CC BY-SA 3.0; Lucazzitto, CC BY-SA 3.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#ww2",
+      "#truestory",
+      "#ghostarmy",
+      "#warhistory"
+    ],
+    "youtubeTitle": "The ghost army of artists that fooled Hitler with rubber tanks #shorts",
+    "xText": "A secret army of artists used rubber tanks and fake sounds to fool Hitler's soldiers. Classified until 1996."
+  },
+  "photos": [
+    {
+      "ask": "search:Ghost Army",
+      "title": "File:Commemorative plate Ghost Army Bettembourg 2024-05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Commemorative_plate_Ghost_Army_Bettembourg_2024-05.jpg/1280px-Commemorative_plate_Ghost_Army_Bettembourg_2024-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Commemorative_plate_Ghost_Army_Bettembourg_2024-05.jpg",
+      "width": 1280,
+      "height": 720,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Zinneke",
+      "description": "Commemorative plate Ghost Army in Bettembourg, Luxembourg-"
+    },
+    {
+      "ask": "search:23rd Headquarters Special Troops",
+      "title": "File:4pog-ghost-patch.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/4pog-ghost-patch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:4pog-ghost-patch.jpg",
+      "width": 1280,
+      "height": 1194,
+      "licence": "Public domain",
+      "artist": "U.S. Army 4th Psychological Operations Group",
+      "description": "Screen shot of 4th Psychological Operations Group recruiting video showing the informal “ghost” patch of the 23rd Headquarters Special Troops unit of World War 2."
+    },
+    {
+      "ask": "search:Bill Blass",
+      "title": "File:1980 Bill Blass Mark VI.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/1980_Bill_Blass_Mark_VI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:1980_Bill_Blass_Mark_VI.jpg",
+      "width": 1280,
+      "height": 422,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Markviman",
+      "description": "1980 Lincoln Mark VI Bill Blass edition"
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:Rhine",
+      "title": "File:Middle Bridge, Basel, Switzerland.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Middle_Bridge%2C_Basel%2C_Switzerland.JPG/1280px-Middle_Bridge%2C_Basel%2C_Switzerland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Middle_Bridge,_Basel,_Switzerland.JPG",
+      "width": 1280,
+      "height": 857,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Lucazzitto",
+      "description": "In 1225–1226 the Middle Bridge over the Rhine was constructed by Bishop Heinrich von Thun and lesser Basel (Kleinbasel) founded as a beachhead to protect the bridge. The bridge was largely funded by B"
+    },
+    null,
+    null
+  ]
+}
