@@ -1,0 +1,168 @@
+{
+  "category": "unbelievable",
+  "title": "The railroad that crashed two trains on purpose and sold tickets",
+  "hook": "A railroad crashed two trains on purpose and sold tickets to watch.",
+  "headline": {
+    "top": "TWO TRAINS.",
+    "bottom": "CRASHED ON PURPOSE"
+  },
+  "summary": "In 1896 a Texas railroad staged a head-on train crash as a ticketed show for 40,000 people, but the boilers exploded and the debris killed two.",
+  "music": "bed",
+  "sources": [
+    "Wikipedia, 'Crush, Texas': September 15, 1896, staged collision organised by William George Crush of the Missouri-Kansas-Texas Railroad, about 40,000 spectators, boilers exploded, two killed.",
+    "Handbook of Texas Online (TSHA), 'Crush, Texas': Crush was fired then rehired; Scott Joplin wrote the 'Great Crush Collision March'."
+  ],
+  "lines": [
+    {
+      "text": "A railroad crashed two trains on purpose, and sold tickets.",
+      "caps": "A *railroad | *crashed two trains | on *purpose",
+      "image": {
+        "wiki": "Crush, Texas"
+      }
+    },
+    {
+      "text": "In eighteen ninety-six, a Texas manager named William Crush planned the show.",
+      "caps": "In *1896, | a Texas *manager | named *Crush | *planned it",
+      "image": {
+        "wiki": "William George Crush"
+      }
+    },
+    {
+      "text": "Forty thousand people arrived to watch.",
+      "caps": "*40,000 | people *arrived | to *watch",
+      "image": {
+        "wiki": "Missouri–Kansas–Texas Railroad"
+      }
+    },
+    {
+      "text": "Two engines, one red, one green, raced toward each other.",
+      "caps": "Two *engines, | *one red, | one *green",
+      "image": {
+        "wiki": "Steam locomotive"
+      }
+    },
+    {
+      "text": "Crush expected a clean crash, but both boilers exploded.",
+      "caps": "A clean *crash? | No. *Both | *boilers | *exploded",
+      "image": {
+        "wiki": "Boiler explosion"
+      }
+    },
+    {
+      "text": "Flying metal killed two people and hurt many more.",
+      "caps": "Flying *metal | killed *two | and *hurt more"
+    },
+    {
+      "text": "Crush was fired that night, then rehired the next day.",
+      "caps": "Crush was *fired, | then *rehired | *next day",
+      "image": {
+        "wiki": "William George Crush"
+      }
+    },
+    {
+      "text": "Scott Joplin even wrote a march about it.",
+      "caps": "*Scott Joplin | wrote a *march | *about it",
+      "image": {
+        "wiki": "Scott Joplin"
+      }
+    },
+    {
+      "text": "An advertising stunt that went wrong.",
+      "caps": "A *stunt | that went *wrong"
+    }
+  ],
+  "post": {
+    "caption": "In 1896, a Texas railroad built a town just to crash two trains. 40,000 people came.\nWould you have bought a ticket?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Jervis C. Deane (b. 1860), public domain; No machine-readable author provided. NE2 assumed (based on copyright claims)., public domain; PTG Dudva, CC BY-SA 3.0; Unknown author, public domain; Unknown author, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#unbelievable",
+      "#texas",
+      "#trains"
+    ],
+    "youtubeTitle": "A railroad crashed two trains on purpose and sold tickets #shorts",
+    "xText": "In 1896, Texas sold tickets to watch two locomotives crash head-on. The boilers exploded."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Crush, Texas",
+      "title": "File:The Explosion, Views of the Head End Collision at Crush, Texas (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/The_Explosion%2C_Views_of_the_Head_End_Collision_at_Crush%2C_Texas_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Explosion,_Views_of_the_Head_End_Collision_at_Crush,_Texas_(cropped).jpg",
+      "width": 1280,
+      "height": 952,
+      "licence": "Public domain",
+      "artist": "Jervis C. Deane (b. 1860)",
+      "description": "Photograph by Jervis C. Deane of two locomotives as their boilers explode during a head-on collision as part of a publicity stunt in 1896 at Crush, Texas, USA. Deane lost an eye from the boilers explo"
+    },
+    {
+      "ask": "wiki:William George Crush",
+      "title": "File:The Explosion, Views of the Head End Collision at Crush, Texas (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/The_Explosion%2C_Views_of_the_Head_End_Collision_at_Crush%2C_Texas_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Explosion,_Views_of_the_Head_End_Collision_at_Crush,_Texas_(cropped).jpg",
+      "width": 1280,
+      "height": 952,
+      "licence": "Public domain",
+      "artist": "Jervis C. Deane (b. 1860)",
+      "description": "Photograph by Jervis C. Deane of two locomotives as their boilers explode during a head-on collision as part of a publicity stunt in 1896 at Crush, Texas, USA. Deane lost an eye from the boilers explo"
+    },
+    {
+      "ask": "wiki:Missouri–Kansas–Texas Railroad",
+      "title": "File:Missouri, Kansas and Texas Railway system map (1918).svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Missouri%2C_Kansas_and_Texas_Railway_system_map_%281918%29.svg/1280px-Missouri%2C_Kansas_and_Texas_Railway_system_map_%281918%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Missouri,_Kansas_and_Texas_Railway_system_map_(1918).svg",
+      "width": 1280,
+      "height": 731,
+      "licence": "Public domain",
+      "artist": "No machine-readable author provided. NE2 assumed (based on copyright claims).",
+      "description": "This is a map of the Missouri, Kansas and Texas Railway (Katy) as of 1918, with trackage rights in purple and then-proposed lines dotted. Email me if you would like a copy of the GIS data I created (m"
+    },
+    {
+      "ask": "wiki:Steam locomotive",
+      "title": "File:Number 4468 Mallard in York.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Number_4468_Mallard_in_York.jpg/1280px-Number_4468_Mallard_in_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 3.0",
+      "artist": "PTG Dudva",
+      "description": "The famous speed record holding steam locomotive No. 4468 Mallard at the National Railway Museum in York. Having been a long term static exhibit here a few yards away inside the Great Hall, she is pic"
+    },
+    {
+      "ask": "search:Boiler explosion",
+      "title": "File:Boiler explosion 1850.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Boiler_explosion_1850.jpg/1280px-Boiler_explosion_1850.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Boiler_explosion_1850.jpg",
+      "width": 1280,
+      "height": 896,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Accident at Darlington on 2nd February 1850 . Steam locomotive boiler explosion, York Newcastle &amp; Berwick Railway, Darlington, 2nd February 1850, three people died. Appears to be a Kitson long-boi"
+    },
+    null,
+    {
+      "ask": "wiki:William George Crush",
+      "title": "File:The Explosion, Views of the Head End Collision at Crush, Texas (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/The_Explosion%2C_Views_of_the_Head_End_Collision_at_Crush%2C_Texas_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Explosion,_Views_of_the_Head_End_Collision_at_Crush,_Texas_(cropped).jpg",
+      "width": 1280,
+      "height": 952,
+      "licence": "Public domain",
+      "artist": "Jervis C. Deane (b. 1860)",
+      "description": "Photograph by Jervis C. Deane of two locomotives as their boilers explode during a head-on collision as part of a publicity stunt in 1896 at Crush, Texas, USA. Deane lost an eye from the boilers explo"
+    },
+    {
+      "ask": "wiki:Scott Joplin",
+      "title": "File:Scott Joplin in 1912.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Scott_Joplin_in_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Scott_Joplin_in_1912.jpg",
+      "width": 1280,
+      "height": 1652,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Ragtime composer Scott Joplin in 1912"
+    },
+    null
+  ]
+}
