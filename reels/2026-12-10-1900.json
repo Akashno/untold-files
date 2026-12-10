@@ -1,0 +1,195 @@
+{
+  "category": "ancient",
+  "headline": {
+    "top": "TEMPLE DOORS",
+    "bottom": "OPENED BY FIRE"
+  },
+  "title": "The ancient engineer whose steam engine was treated as a toy",
+  "hook": "Temple doors opened by themselves when a fire was lit",
+  "summary": "Hero of Alexandria described fire-powered temple doors and a working steam engine about 2,000 years ago, but his steam device was treated as a toy for centuries.",
+  "music": "bed",
+  "sources": [
+    "Encyclopaedia Britannica, Hero of Alexandria: Greek engineer in Roman Egypt, first century AD, wrote Pneumatica describing the aeolipile and automatic temple doors.",
+    "Wikipedia, Aeolipile and Hero of Alexandria: steam-jet spinning sphere described by Hero; no practical use at the time; the altar-fire automatic door device is described in Pneumatica."
+  ],
+  "lines": [
+    {
+      "text": "Temple doors once opened by themselves when a fire was lit.",
+      "caps": "Temple *doors | opened by *themselves | when a *fire | *was lit",
+      "image": {
+        "wiki": "Hero of Alexandria"
+      }
+    },
+    {
+      "text": "Hero, an engineer in Roman Egypt, built them.",
+      "caps": "An *engineer | in Roman *Egypt",
+      "image": {
+        "wiki": "Alexandria"
+      }
+    },
+    {
+      "text": "Fire heated air under the altar, pushing water into a bucket.",
+      "caps": "Fire heated *air | pushing *water | into a *bucket",
+      "image": {
+        "wiki": "Pneumatica (Hero)"
+      }
+    },
+    {
+      "text": "The heavy bucket pulled ropes and the doors swung open.",
+      "caps": "The heavy *bucket | pulled *ropes | doors *opened",
+      "image": {
+        "search": "Hero of Alexandria automatic temple doors diagram"
+      }
+    },
+    {
+      "text": "Worshippers believed the gods had answered.",
+      "caps": "Worshippers *believed | the *gods answered",
+      "image": {
+        "wiki": "Ancient Egyptian temple"
+      }
+    },
+    {
+      "text": "Hero also made a ball that spun on steam.",
+      "caps": "A *ball | that spun on *steam",
+      "image": {
+        "wiki": "Aeolipile"
+      }
+    },
+    {
+      "text": "It was a steam engine, but nobody put it to work.",
+      "caps": "A *steam engine | nobody *used it",
+      "image": {
+        "wiki": "Aeolipile"
+      }
+    },
+    {
+      "text": "It stayed a toy for sixteen hundred years.",
+      "caps": "A *toy | for *1,600 years",
+      "image": {
+        "wiki": "Steam engine"
+      }
+    },
+    {
+      "text": "The industrial age sat in a book all along.",
+      "caps": "The *industrial age | in a *book",
+      "image": {
+        "wiki": "Industrial Revolution"
+      }
+    }
+  ],
+  "post": {
+    "caption": "An engineer in Roman Egypt designed fire-powered doors and a steam engine, and the world treated them as tricks.\nWhat other ideas do you think were ignored for too long?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Unknown author, public domain; Vyacheslav Argenberg, CC BY 4.0; Hero : Alexandrinus, public domain; Unknown author, public domain; Marc Ryckaert, CC BY 3.0; Unknown author, public domain; Petar Milošević, CC BY-SA 4.0; Dr. Johannes Vrana, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#ancienthistory",
+      "#rome",
+      "#engineering",
+      "#steamengine"
+    ],
+    "youtubeTitle": "Temple doors opened by fire 2,000 years ago #shorts",
+    "xText": "2,000 years ago, an engineer made temple doors open by fire, and built a steam engine nobody used for 1,600 years."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Hero of Alexandria",
+      "title": "File:Heron Alexandrie.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Heron_Alexandrie.jpg/1280px-Heron_Alexandrie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Heron_Alexandrie.jpg",
+      "width": 1280,
+      "height": 910,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Hero of Alexandria . Codex of Saint Gregory Nazianzenos. Greek manuscript of the ninth century."
+    },
+    {
+      "ask": "search:Alexandria",
+      "title": "File:Egypt, Alexandria.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Egypt%2C_Alexandria.jpg/1280px-Egypt%2C_Alexandria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY 4.0",
+      "artist": "Vyacheslav Argenberg",
+      "description": "Alexandria residents and taxi cars in downtown Alexandria. Alexandria is the second-largest city in Egypt and a major economic centre. Alexandria, Egypt."
+    },
+    {
+      "ask": "search:Pneumatica (Hero)",
+      "title": "File:Hero - Pneumatica, 1592 - 1434011 F.jpeg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Hero_-_Pneumatica%2C_1592_-_1434011_F.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Hero_-_Pneumatica,_1592_-_1434011_F.jpeg",
+      "width": 1280,
+      "height": 1883,
+      "licence": "Public domain",
+      "artist": "Hero : Alexandrinus",
+      "description": "Spiritali di Herone Alessandrino ridotti in lingua volgare da Alessandro Giorgi da Vrbino. - In Vrbino : appresso Bartholomeo, e Simone Ragusij fratelli, 1592. - [4], 82 c. : ill. ; 4º ."
+    },
+    {
+      "ask": "search:hero alexandria automatic",
+      "title": "File:Heron - automatische Tempeltür.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Heron_-_automatische_Tempelt%C3%BCr.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Heron_-_automatische_Tempelt%C3%BCr.png",
+      "width": 1280,
+      "height": 1433,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "“Automatic temple doors” as described by Heron of Alexandria (1 st century)."
+    },
+    {
+      "ask": "wiki:Ancient Egyptian temple",
+      "title": "File:Philae Temple R03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Philae_Temple_R03.jpg/1280px-Philae_Temple_R03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Philae_Temple_R03.jpg",
+      "width": 1280,
+      "height": 668,
+      "licence": "CC BY 3.0",
+      "artist": "Marc Ryckaert",
+      "description": "Aswan (Egypt): Philae Temple"
+    },
+    {
+      "ask": "wiki:Aeolipile",
+      "title": "File:Aeolipile illustration alternate scan.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Aeolipile_illustration_alternate_scan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Aeolipile_illustration_alternate_scan.png",
+      "width": 1280,
+      "height": 1901,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Hero's aeolipile"
+    },
+    {
+      "ask": "wiki:Aeolipile",
+      "title": "File:Aeolipile illustration alternate scan.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Aeolipile_illustration_alternate_scan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Aeolipile_illustration_alternate_scan.png",
+      "width": 1280,
+      "height": 1901,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Hero's aeolipile"
+    },
+    {
+      "ask": "wiki:Steam engine",
+      "title": "File:Steam locomotive gear (JŽ 06-018; Slovenia).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Steam_locomotive_gear_%28J%C5%BD_06-018%3B_Slovenia%29.jpg/1280px-Steam_locomotive_gear_%28J%C5%BD_06-018%3B_Slovenia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_gear_(J%C5%BD_06-018;_Slovenia).jpg",
+      "width": 1280,
+      "height": 874,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Petar Milošević",
+      "description": "JŽ 06-018 steam locomotive gear, museum steam locomotive, Central station Ljubljana, Slovenia"
+    },
+    {
+      "ask": "search:Industrial Revolution",
+      "title": "File:The four industrial and NDE revolutions.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/The_four_industrial_and_NDE_revolutions.svg/1280px-The_four_industrial_and_NDE_revolutions.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:The_four_industrial_and_NDE_revolutions.svg",
+      "width": 1280,
+      "height": 523,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Dr. Johannes Vrana",
+      "description": "Visualization of the four industrial and NDE revolutions. For the definition of the four NDE revolutions, it was chosen to define them as independent from Industry by the revolutionary changes within "
+    }
+  ]
+}

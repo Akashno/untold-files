@@ -544,5 +544,12 @@
     "category": "mystery",
     "summary": "In November 1987 a masked person overrode two Chicago TV broadcasts on the same night; the FCC and FBI investigated, and no one was ever identified.",
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-10-1900",
+    "title": "The ancient engineer whose steam engine was treated as a toy",
+    "category": "ancient",
+    "summary": "Hero of Alexandria described fire-powered temple doors and a working steam engine about 2,000 years ago, but his steam device was treated as a toy for centuries.",
+    "status": "rendered"
   }
 ]
