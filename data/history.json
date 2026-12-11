@@ -565,5 +565,12 @@
     "category": "disaster",
     "summary": "In 1919 a badly built tank burst and sent a wave of molasses through Boston's North End, and the court case that followed changed building rules.",
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-12-0900",
+    "title": "The chemist who forgot to wash his hands and found artificial sugar",
+    "category": "invention",
+    "summary": "In 1879 chemist Constantin Fahlberg tasted sweetness on his unwashed hands, discovering saccharin, then patented it without his professor and got rich.",
+    "status": "rendered"
   }
 ]
