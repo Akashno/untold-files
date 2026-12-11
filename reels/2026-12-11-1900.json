@@ -1,0 +1,158 @@
+{
+  "category": "disaster",
+  "title": "The tank painted brown to hide its leaks that flooded Boston with molasses",
+  "hook": "A wave of molasses, eight meters high, raced through Boston.",
+  "headline": {
+    "top": "A WAVE OF SYRUP",
+    "bottom": "HIT BOSTON"
+  },
+  "summary": "In 1919 a badly built tank burst and sent a wave of molasses through Boston's North End, and the court case that followed changed building rules.",
+  "music": "tension",
+  "sources": [
+    "Encyclopaedia Britannica / Wikipedia 'Great Molasses Flood': 15 January 1919, North End Boston, about 2.3 million gallons, wave about 25 feet (8 m), 21 killed, about 150 injured",
+    "Smithsonian Magazine and Massachusetts court record: tank leaked and was painted brown; auditor Hugh Ogden's 1925 finding that the tank was poorly designed, company liable; case seen as spur for engineer-approved plans"
+  ],
+  "lines": [
+    {
+      "text": "A wave of molasses, eight meters high, raced through Boston.",
+      "caps": "A *wave | of *molasses, | eight *meters | *high",
+      "image": {
+        "wiki": "Great Molasses Flood"
+      }
+    },
+    {
+      "text": "In January nineteen nineteen, a huge tank burst in the North End.",
+      "caps": "In *1919, | a huge *tank | *burst",
+      "image": {
+        "wiki": "North End, Boston"
+      }
+    },
+    {
+      "text": "The steel was too thin, and it leaked, so the company painted it brown.",
+      "caps": "The steel was *thin, | it *leaked, | so they *painted | it *brown",
+      "image": {
+        "search": "Great Molasses Flood tank Boston 1919"
+      }
+    },
+    {
+      "text": "Then the tank split open, and the wave moved faster than anyone could run.",
+      "caps": "The tank *split, | the wave was *faster | than anyone could *run",
+      "image": {
+        "search": "Great Molasses Flood Boston 1919 wreckage"
+      }
+    },
+    {
+      "text": "Twenty-one people died, and buildings were knocked off their foundations.",
+      "caps": "*Twenty-one | people *died, | buildings *fell",
+      "image": {
+        "search": "Boston molasses flood cleanup 1919"
+      }
+    },
+    {
+      "text": "The company blamed anarchists, but a court found the tank was badly built.",
+      "caps": "They blamed *anarchists, | but the *court | found it *badly built",
+      "image": {
+        "search": "United States Industrial Alcohol molasses tank Boston trial"
+      }
+    },
+    {
+      "text": "That case helped lead to rules requiring engineers to approve building plans.",
+      "caps": "New *rules | made *engineers | approve *plans",
+      "image": {
+        "wiki": "Boston"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A tank painted brown to hide its leaks became one of the strangest disasters in history.\nWould you have trusted that tank?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (BPL, public domain; Ajay Suresh from New York, NY, USA, CC BY 2.0; MLHalsey, CC BY-SA 3.0; Unknown author, public domain; Unknown, public domain; Ajay Suresh from New York, NY, USA, CC BY 2.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#disaster",
+      "#boston",
+      "#didyouknow"
+    ],
+    "youtubeTitle": "A wave of molasses raced through Boston #shorts",
+    "xText": "In 1919, a wave of molasses eight meters high raced through Boston. The tank had been painted brown to hide its leaks."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Great Molasses Flood",
+      "title": "File:BostonMolassesDisaster.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/BostonMolassesDisaster.jpg/1280px-BostonMolassesDisaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg",
+      "width": 1280,
+      "height": 1019,
+      "licence": "Public domain",
+      "artist": "BPL",
+      "description": "Twenty one people were killed on Commercial Street in the North End when a tank of molasses ruptured and exploded. An eight foot wave of the syrupy brown liquid moved down Commercial Street at a speed"
+    },
+    {
+      "ask": "wiki:North End, Boston",
+      "title": "File:Boston - North End (48718567143).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Boston_-_North_End_%2848718567143%29.jpg/1280px-Boston_-_North_End_%2848718567143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Boston_-_North_End_(48718567143).jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY 2.0",
+      "artist": "Ajay Suresh from New York, NY, USA",
+      "description": "Boston, MA"
+    },
+    {
+      "ask": "search:Great Molasses Flood tank Boston 1919",
+      "title": "File:Molasses Flood Historical Marker.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Molasses_Flood_Historical_Marker.jpg/1280px-Molasses_Flood_Historical_Marker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Molasses_Flood_Historical_Marker.jpg",
+      "width": 1280,
+      "height": 1146,
+      "licence": "CC BY-SA 3.0",
+      "artist": "MLHalsey",
+      "description": "Erected by the Bostonian Society near the site of the Great Molasses Flood of 1919. It reads, \"On January 15, 1919, a molasses tank at 529 Commercial Street exploded under pressure, killing 21 people."
+    },
+    {
+      "ask": "search:Great Molasses Flood Boston 1919 wreckage",
+      "title": "File:GreatMolassesFlood 1919-Wreckage under the elevated tracks.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/GreatMolassesFlood_1919-Wreckage_under_the_elevated_tracks.jpg/1280px-GreatMolassesFlood_1919-Wreckage_under_the_elevated_tracks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:GreatMolassesFlood_1919-Wreckage_under_the_elevated_tracks.jpg",
+      "width": 1280,
+      "height": 796,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "The Boston Molasses Disaster, also known as the Great Molasses Flood and the Great Boston Molasses Tragedy, occurred on January 15, 1919, in the North End neighborhood of Boston, Massachusetts in the "
+    },
+    {
+      "ask": "search:boston molasses flood",
+      "title": "File:Molasses Flood Historical Marker.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Molasses_Flood_Historical_Marker.jpg/1280px-Molasses_Flood_Historical_Marker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Molasses_Flood_Historical_Marker.jpg",
+      "width": 1280,
+      "height": 1146,
+      "licence": "CC BY-SA 3.0",
+      "artist": "MLHalsey",
+      "description": "Erected by the Bostonian Society near the site of the Great Molasses Flood of 1919. It reads, \"On January 15, 1919, a molasses tank at 529 Commercial Street exploded under pressure, killing 21 people."
+    },
+    {
+      "ask": "search:united states industrial",
+      "title": "File:Cover page, The Industrial History of the Negro Race of the United States.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Cover_page%2C_The_Industrial_History_of_the_Negro_Race_of_the_United_States.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Cover_page,_The_Industrial_History_of_the_Negro_Race_of_the_United_States.png",
+      "width": 1280,
+      "height": 2236,
+      "licence": "Public domain",
+      "artist": "Unknown",
+      "description": "Cover page, The Industrial History of the Negro Race of the United States"
+    },
+    {
+      "ask": "wiki:Boston",
+      "title": "File:Boston -Massachusetts State House (48718911666).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Boston_-Massachusetts_State_House_%2848718911666%29.jpg/1280px-Boston_-Massachusetts_State_House_%2848718911666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Boston_-Massachusetts_State_House_(48718911666).jpg",
+      "width": 1280,
+      "height": 800,
+      "licence": "CC BY 2.0",
+      "artist": "Ajay Suresh from New York, NY, USA",
+      "description": "Massachusetts State House"
+    }
+  ]
+}
