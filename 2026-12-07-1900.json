@@ -1,0 +1,153 @@
+{
+  "category": "india",
+  "headline": {
+    "top": "HE MAPPED TIBET",
+    "bottom": "WITH PRAYER BEADS"
+  },
+  "hook": "An Indian teacher secretly mapped forbidden Tibet by counting prayer beads.",
+  "lines": [
+    {
+      "text": "An Indian teacher mapped forbidden Tibet by counting prayer beads.",
+      "caps": "An *Indian teacher | mapped *forbidden Tibet | with *prayer beads",
+      "image": {
+        "wiki": "Nain Singh Rawat"
+      }
+    },
+    {
+      "text": "Nain Singh Rawat came from the Himalayas, and Tibet was closed to outsiders.",
+      "caps": "Tibet was *closed | to *outsiders",
+      "image": {
+        "wiki": "Kumaon division"
+      }
+    },
+    {
+      "text": "So British surveyors trained him to walk in perfectly equal steps.",
+      "caps": "*Trained | to walk in *equal steps",
+      "image": {
+        "wiki": "Great Trigonometrical Survey"
+      }
+    },
+    {
+      "text": "His prayer beads numbered one hundred, not one hundred eight, to count paces.",
+      "caps": "*100 beads, | not *108, | to count *paces",
+      "image": {
+        "wiki": "Mala (Hindu iconography)"
+      }
+    },
+    {
+      "text": "Disguised as a pilgrim, he hid his notes inside a prayer wheel.",
+      "caps": "Disguised as a *pilgrim, | notes in a *prayer wheel",
+      "image": {
+        "wiki": "Prayer wheel"
+      }
+    },
+    {
+      "text": "In eighteen sixty-six he reached Lhasa and measured its height and position.",
+      "caps": "In *1866 | he reached *Lhasa",
+      "image": {
+        "wiki": "Lhasa"
+      }
+    },
+    {
+      "text": "He later won a gold medal in London.",
+      "caps": "A *gold medal | in *London",
+      "image": {
+        "wiki": "Royal Geographical Society"
+      }
+    },
+    {
+      "text": "A secret map, made one bead at a time.",
+      "caps": "A *secret map, | one *bead at a time"
+    }
+  ],
+  "music": "bed",
+  "post": {
+    "caption": "He turned a rosary into a measuring tool and mapped a land closed to the world.\nWould you have dared the walk?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (DesiBoy101, CC BY 4.0; User:GDibyendu (Original Work), public domain; Survey of India, Government of India, public domain; Yohannvt, CC BY-SA 4.0; Pavel Špindler, CC BY 3.0; Shadowssettle, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#indianhistory",
+      "#history",
+      "#truestory",
+      "#tibet",
+      "#explorer"
+    ],
+    "youtubeTitle": "The Indian spy who mapped Tibet with prayer beads #shorts",
+    "xText": "Nain Singh Rawat mapped forbidden Tibet by counting steps on a rosary with 100 beads."
+  },
+  "sources": [
+    "Wikipedia: Nain Singh Rawat (Pundit explorer, rosary of 100 beads, Lhasa 1866, RGS gold medal 1877)",
+    "Encyclopaedia Britannica: Nain Singh, Indian surveyor-explorer of Tibet"
+  ],
+  "summary": "Nain Singh Rawat, an Indian teacher, secretly mapped closed Tibet for the British by counting his steps on a modified prayer rosary.",
+  "title": "The Indian teacher who mapped Tibet with prayer beads",
+  "photos": [
+    {
+      "ask": "search:Nain Singh Rawat",
+      "title": "File:Relief and information about Nain Singh Rawat near Pune Zero Stone.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Relief_and_information_about_Nain_Singh_Rawat_near_Pune_Zero_Stone.jpg/1280px-Relief_and_information_about_Nain_Singh_Rawat_near_Pune_Zero_Stone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Relief_and_information_about_Nain_Singh_Rawat_near_Pune_Zero_Stone.jpg",
+      "width": 1280,
+      "height": 1707,
+      "licence": "CC BY 4.0",
+      "artist": "DesiBoy101",
+      "description": "Relief and information about Nain Singh Rawat near Pune Zero Stone"
+    },
+    {
+      "ask": "search:Kumaon division",
+      "title": "File:Kumaon Garhwal.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kumaon_Garhwal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumaon_Garhwal.jpg",
+      "width": 1280,
+      "height": 1126,
+      "licence": "Public domain",
+      "artist": "User:GDibyendu (Original Work)",
+      "description": "Kumaon and Garhwal Division"
+    },
+    {
+      "ask": "wiki:Great Trigonometrical Survey",
+      "title": "File:1922 Index of Great Trigonometrical Survey of India.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/1922_Index_of_Great_Trigonometrical_Survey_of_India.jpg/1280px-1922_Index_of_Great_Trigonometrical_Survey_of_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:1922_Index_of_Great_Trigonometrical_Survey_of_India.jpg",
+      "width": 1280,
+      "height": 1024,
+      "licence": "Public domain",
+      "artist": "Survey of India, Government of India",
+      "description": "Index to the Great Trigonometrical Survey of India (1922). India is shown on a 1-degree grid of green lines. The blue triangles indicate the Great Trigonometrical w:triangulation measurements. Triangu"
+    },
+    null,
+    {
+      "ask": "wiki:Prayer wheel",
+      "title": "File:Tibetan monastery Prayer Wheel.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Tibetan_monastery_Prayer_Wheel.jpg/1280px-Tibetan_monastery_Prayer_Wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Tibetan_monastery_Prayer_Wheel.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Yohannvt",
+      "description": "This is a Tibetan monastery Prayer wheel in Mussorrie,Uttarakhand, India"
+    },
+    {
+      "ask": "wiki:Lhasa",
+      "title": "File:Lhasa - Potála - panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lhasa_-_Pot%C3%A1la_-_panoramio.jpg/1280px-Lhasa_-_Pot%C3%A1la_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Lhasa_-_Pot%C3%A1la_-_panoramio.jpg",
+      "width": 1280,
+      "height": 849,
+      "licence": "CC BY 3.0",
+      "artist": "Pavel Špindler",
+      "description": "Lhasa - Potála"
+    },
+    {
+      "ask": "wiki:Royal Geographical Society",
+      "title": "File:Royal Geographical Society, Exhibition Road.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Royal_Geographical_Society%2C_Exhibition_Road.jpg/1280px-Royal_Geographical_Society%2C_Exhibition_Road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Royal_Geographical_Society,_Exhibition_Road.jpg",
+      "width": 1280,
+      "height": 868,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Shadowssettle",
+      "description": "The Royal Geographical Society entrance from Exhibition Road."
+    },
+    null
+  ]
+}

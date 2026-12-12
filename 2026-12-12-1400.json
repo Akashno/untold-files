@@ -1,0 +1,140 @@
+{
+  "category": "survival",
+  "title": "The commando who cut off his own toes and escaped through Arctic snow",
+  "hook": "A wounded commando cut off his own toes in the Arctic and lived.",
+  "headline": {
+    "top": "CUT OFF HIS OWN",
+    "bottom": "TOES TO SURVIVE"
+  },
+  "summary": "Norwegian commando Jan Baalsrud was the only man to escape the failed 1943 Operation Martin, then crossed Arctic mountains wounded, helped by villagers, to reach Sweden.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Jan Baalsrud - sole survivor of Operation Martin (1943), wounded in foot, amputated his own toes, helped by locals, reached Sweden",
+    "Wikipedia: Operation Martin - twelve-man Norwegian team, boat Brattholm, discovered by Germans in March 1943"
+  ],
+  "lines": [
+    {
+      "text": "A wounded commando cut off his own toes in the Arctic, and lived.",
+      "caps": "A *wounded commando | cut off his own *toes | in the *Arctic",
+      "image": {
+        "wiki": "Jan Baalsrud"
+      }
+    },
+    {
+      "text": "In nineteen forty-three, twelve Norwegian men sailed on a secret mission.",
+      "caps": "In *1943, | twelve *Norwegian men | sailed on a *secret mission",
+      "image": {
+        "wiki": "Operation Martin"
+      }
+    },
+    {
+      "text": "Germans found their boat, and Jan Baalsrud alone escaped.",
+      "caps": "Germans *found their boat, | and Jan *Baalsrud | alone *escaped",
+      "image": {
+        "wiki": "Troms"
+      }
+    },
+    {
+      "text": "He swam through freezing water with a wounded foot.",
+      "caps": "He swam through *freezing water | with a *wounded foot"
+    },
+    {
+      "text": "With no doctor, he cut off his own toes.",
+      "caps": "No *doctor, | so he *cut off | his own *toes"
+    },
+    {
+      "text": "An avalanche buried him, and the snow left him blind.",
+      "caps": "An *avalanche | *buried him, | and the *snow | left him *blind",
+      "image": {
+        "wiki": "Avalanche"
+      }
+    },
+    {
+      "text": "But villagers hid him and carried him over the mountains to Sweden.",
+      "caps": "But *villagers | *hid him | and carried him to *Sweden",
+      "image": {
+        "wiki": "Sámi people"
+      }
+    },
+    {
+      "text": "Eleven men never came home. He did.",
+      "caps": "*Eleven men | never came *home. | He *did.",
+      "image": {
+        "wiki": "Jan Baalsrud"
+      }
+    }
+  ],
+  "post": {
+    "caption": "He was the only one of twelve men to escape, and he did it wounded and half blind.\nWould you have kept going?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Julius Jääskeläinen, CC BY 2.0; Henrysz, CC BY 4.0; Ximonic (Simo Räsänen), CC BY-SA 4.0; Chagai at English Wikipedia, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#ww2",
+      "#survival",
+      "#norway"
+    ],
+    "youtubeTitle": "He cut off his own toes in the Arctic and lived #shorts",
+    "xText": "One commando, one knife, and an Arctic escape: Jan Baalsrud was the only man to survive Operation Martin."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Jan Baalsrud",
+      "title": "File:Jan Sigurd Baalsrud (1917- 1988) (47953919208).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Jan_Sigurd_Baalsrud_%281917-_1988%29_%2847953919208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Jan_Sigurd_Baalsrud_(1917-_1988)_(47953919208).jpg",
+      "width": 1280,
+      "height": 1578,
+      "licence": "CC BY 2.0",
+      "artist": "Julius Jääskeläinen",
+      "description": "Colorizer of historical photos."
+    },
+    {
+      "ask": "search:Operation Martin",
+      "title": "File:CNC Laser Cutting Machine in Operation at Martin Guitar Factory.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/CNC_Laser_Cutting_Machine_in_Operation_at_Martin_Guitar_Factory.jpg/1280px-CNC_Laser_Cutting_Machine_in_Operation_at_Martin_Guitar_Factory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:CNC_Laser_Cutting_Machine_in_Operation_at_Martin_Guitar_Factory.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY 4.0",
+      "artist": "Henrysz",
+      "description": "A laser cutting machine in operation, seen at C.F. Martin Guitar Factory"
+    },
+    {
+      "ask": "wiki:Troms",
+      "title": "File:Tromsdalstinden behind Kroken (Tromsø), Troms, Norway, 2014 July.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tromsdalstinden_behind_Kroken_%28Troms%C3%B8%29%2C_Troms%2C_Norway%2C_2014_July.jpg/1280px-Tromsdalstinden_behind_Kroken_%28Troms%C3%B8%29%2C_Troms%2C_Norway%2C_2014_July.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Tromsdalstinden_behind_Kroken_(Troms%C3%B8),_Troms,_Norway,_2014_July.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Ximonic (Simo Räsänen)",
+      "description": "Tromsdalstinden mountain behind Kroken (a part of the city of Tromsø) as seen over Grøtsundet from Kvaløya in Troms, Norway in 2014 July."
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:Avalanche",
+      "title": "File:Avalanche on Everest.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Avalanche_on_Everest.jpg/1280px-Avalanche_on_Everest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Avalanche_on_Everest.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "Public domain",
+      "artist": "Chagai at English Wikipedia",
+      "description": "I took this picture on May 2006, on my way to Mount Everest base camp. Ilan Adler."
+    },
+    null,
+    {
+      "ask": "wiki:Jan Baalsrud",
+      "title": "File:Jan Sigurd Baalsrud (1917- 1988) (47953919208).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Jan_Sigurd_Baalsrud_%281917-_1988%29_%2847953919208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Jan_Sigurd_Baalsrud_(1917-_1988)_(47953919208).jpg",
+      "width": 1280,
+      "height": 1578,
+      "licence": "CC BY 2.0",
+      "artist": "Julius Jääskeläinen",
+      "description": "Colorizer of historical photos."
+    }
+  ]
+}

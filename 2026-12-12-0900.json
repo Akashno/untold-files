@@ -1,0 +1,166 @@
+{
+  "category": "invention",
+  "title": "The chemist who forgot to wash his hands and found artificial sugar",
+  "hook": "A chemist forgot to wash his hands and invented artificial sweetener.",
+  "headline": {
+    "top": "HE SKIPPED SOAP",
+    "bottom": "AND FOUND SUGAR"
+  },
+  "summary": "In 1879 chemist Constantin Fahlberg tasted sweetness on his unwashed hands, discovering saccharin, then patented it without his professor and got rich.",
+  "music": "bed",
+  "sources": [
+    "Encyclopaedia Britannica and Wikipedia 'Saccharin': discovered 1879 by Constantin Fahlberg in Ira Remsen's lab at Johns Hopkins University; sweetness noticed on his hands/bread; roughly 300-400 times sweeter than sugar.",
+    "Wikipedia 'Constantin Fahlberg': patented saccharin in 1884 without Remsen and became wealthy; Remsen was unhappy about the credit."
+  ],
+  "lines": [
+    {
+      "text": "A chemist forgot to wash his hands, and invented artificial sweetener.",
+      "caps": "A chemist *forgot | to wash his *hands,",
+      "image": {
+        "wiki": "Constantin Fahlberg"
+      }
+    },
+    {
+      "text": "In eighteen seventy-nine, Constantin Fahlberg worked in a lab in Baltimore.",
+      "caps": "In *1879, | *Fahlberg worked | in a *Baltimore lab",
+      "image": {
+        "wiki": "Johns Hopkins University"
+      }
+    },
+    {
+      "text": "At dinner, his bread tasted strangely sweet.",
+      "caps": "At *dinner, | his *bread | tasted strangely *sweet",
+      "image": {
+        "search": "loaf of bread on table"
+      }
+    },
+    {
+      "text": "The taste was on his hands, from a chemical he had made that day.",
+      "caps": "The *taste was | on his *hands, | from a *chemical",
+      "image": {
+        "search": "chemistry laboratory 1880s"
+      }
+    },
+    {
+      "text": "He rushed back and tasted his experiments until he found the source.",
+      "caps": "He rushed *back | and *tasted | his *experiments",
+      "image": {
+        "wiki": "Saccharin"
+      }
+    },
+    {
+      "text": "It was saccharin, hundreds of times sweeter than sugar.",
+      "caps": "It was *saccharin, | *hundreds of times | *sweeter than sugar",
+      "image": {
+        "wiki": "Sugar"
+      }
+    },
+    {
+      "text": "Then Fahlberg patented it without his professor, Ira Remsen, and got rich.",
+      "caps": "He *patented it | without his *professor, | and got *rich",
+      "image": {
+        "wiki": "Ira Remsen"
+      }
+    },
+    {
+      "text": "Remsen was angry, and the pink packet was born from one unwashed hand.",
+      "caps": "Remsen was *angry, | one *unwashed hand | changed our *sugar",
+      "image": {
+        "wiki": "Sweet'N Low"
+      }
+    }
+  ],
+  "post": {
+    "caption": "One unwashed hand gave the world its first artificial sweetener.\nWould you have tasted a lab chemical to find out why?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Klewic, CC BY 3.0; Art Anderson, CC BY-SA 3.0; Anne Vallayer-Coster, public domain; Turun museokeskus, photographer unknown, CC BY-SA 4.0; Romain Behar, public domain; Ira Mallory Remsen (d. 1928), public domain; Raysonho @ Open Grid Scheduler / Grid Engine, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#invention",
+      "#science",
+      "#didyouknow"
+    ],
+    "youtubeTitle": "He forgot to wash his hands and invented artificial sugar #shorts",
+    "xText": "In 1879 a chemist skipped washing his hands, tasted sweetness, and found saccharin."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Constantin Fahlberg",
+      "title": "File:Cenotaph-for-Constantin-Fahlberg.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Cenotaph-for-Constantin-Fahlberg.jpg/1280px-Cenotaph-for-Constantin-Fahlberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cenotaph-for-Constantin-Fahlberg.jpg",
+      "width": 1280,
+      "height": 1170,
+      "licence": "CC BY 3.0",
+      "artist": "Klewic",
+      "description": "Bronze relief of the cenotaph for Constantin Fahlberg upon the South Cemetery of the City of Magdeburg, Germany."
+    },
+    {
+      "ask": "search:Johns Hopkins University",
+      "title": "File:Johns Hopkins' Historic Dome - panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Johns_Hopkins%27_Historic_Dome_-_panoramio.jpg/1280px-Johns_Hopkins%27_Historic_Dome_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Johns_Hopkins%27_Historic_Dome_-_panoramio.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Art Anderson",
+      "description": "Johns Hopkins' Historic Dome"
+    },
+    {
+      "ask": "search:loaf of bread on table",
+      "title": "File:Anne Vallayer-Coster - A still life of mackerel, glassware, a loaf of bread and lemons on a table with a white cloth.Jpeg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Anne_Vallayer-Coster_-_A_still_life_of_mackerel%2C_glassware%2C_a_loaf_of_bread_and_lemons_on_a_table_with_a_white_cloth.Jpeg/1280px-Anne_Vallayer-Coster_-_A_still_life_of_mackerel%2C_glassware%2C_a_loaf_of_bread_and_lemons_on_a_table_with_a_white_cloth.Jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Anne_Vallayer-Coster_-_A_still_life_of_mackerel,_glassware,_a_loaf_of_bread_and_lemons_on_a_table_with_a_white_cloth.Jpeg",
+      "width": 1280,
+      "height": 1030,
+      "licence": "Public domain",
+      "artist": "Anne Vallayer-Coster",
+      "description": ""
+    },
+    null,
+    {
+      "ask": "search:Saccharin",
+      "title": "File:Astra saccharin product Soletter.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Astra_saccharin_product_Soletter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Astra_saccharin_product_Soletter.jpg",
+      "width": 1280,
+      "height": 1486,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Turun museokeskus, photographer unknown",
+      "description": "Astra saccharin Swedish sweetening agent product Soletter in wooden container."
+    },
+    {
+      "ask": "wiki:Sugar",
+      "title": "File:Sucre blanc cassonade complet rapadura.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sucre_blanc_cassonade_complet_rapadura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg",
+      "width": 1280,
+      "height": 1190,
+      "licence": "Public domain",
+      "artist": "Romain Behar",
+      "description": "Sugars; clockwise from top left: White refined, unrefined, brown, unprocessed cane"
+    },
+    {
+      "ask": "wiki:Ira Remsen",
+      "title": "File:Ira Remsen jhu coll-0002 02836.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ira_Remsen_jhu_coll-0002_02836.jpg/1280px-Ira_Remsen_jhu_coll-0002_02836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Ira_Remsen_jhu_coll-0002_02836.jpg",
+      "width": 1280,
+      "height": 1544,
+      "licence": "Public domain",
+      "artist": "Ira Mallory Remsen (d. 1928)",
+      "description": "Ira Remsen aged 60, photography of a painting by I. M. Remsen"
+    },
+    {
+      "ask": "search:Sweet'N Low",
+      "title": "File:SweetnLowSweetener.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/SweetnLowSweetener.JPG/1280px-SweetnLowSweetener.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:SweetnLowSweetener.JPG",
+      "width": 1280,
+      "height": 848,
+      "licence": "CC0",
+      "artist": "Raysonho @ Open Grid Scheduler / Grid Engine",
+      "description": "Sweet'n Low Sweetener"
+    }
+  ]
+}

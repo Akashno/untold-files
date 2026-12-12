@@ -1,0 +1,132 @@
+{
+  "category": "mystery",
+  "headline": {
+    "top": "HE HIJACKED TV",
+    "bottom": "AND VANISHED"
+  },
+  "hook": "Someone hijacked two Chicago TV stations in one night and was never caught.",
+  "lines": [
+    {
+      "text": "Someone hijacked two Chicago TV stations in one night, and never got caught.",
+      "caps": "Someone *hijacked | two Chicago *TV stations, | and never *got caught",
+      "image": {
+        "wiki": "WGN-TV"
+      }
+    },
+    {
+      "text": "In November nineteen eighty-seven, a sports news show suddenly showed a masked figure.",
+      "caps": "In *1987, | a *sports show | showed a *masked figure",
+      "image": {
+        "wiki": "Chicago"
+      }
+    },
+    {
+      "text": "The mask copied Max Headroom, and the figure swayed before a moving metal sheet.",
+      "caps": "The mask *copied | Max *Headroom",
+      "image": {
+        "wiki": "Television studio"
+      }
+    },
+    {
+      "text": "It lasted twenty-five seconds. The anchor said he was wondering what happened too.",
+      "caps": "Just *25 seconds. | The anchor was *wondering | *too"
+    },
+    {
+      "text": "Two hours later, it struck another station, WTTW, for about ninety seconds.",
+      "caps": "Two hours *later, | it hit *WTTW | for *90 seconds",
+      "image": {
+        "wiki": "WTTW"
+      }
+    },
+    {
+      "text": "Investigators found a stronger signal had overpowered the stations' own transmissions.",
+      "caps": "A *stronger signal | *overpowered | the *stations",
+      "image": {
+        "wiki": "Transmitter"
+      }
+    },
+    {
+      "text": "Nobody has ever been identified, and the case is still unsolved.",
+      "caps": "Nobody was *ever | *identified"
+    }
+  ],
+  "music": "tension",
+  "post": {
+    "caption": "Two broadcasts hijacked in one night, and decades later the culprit is still unknown.\nWho do you think did it, and why?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Arvell Dorsey Jr. from Chicago, IL, United States, CC BY 2.0; File:Chicago River ferry.jpg : John Picken derivative work: Georgfotoart, CC BY 2.0; Asurnipal, CC BY-SA 4.0; Ridderstedt assistant on assignment, acquired by Lars Jacob Prod, public domain; LuckyLouie, CC BY-SA 3.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#mystery",
+      "#truestory",
+      "#history",
+      "#unsolved",
+      "#maxheadroom"
+    ],
+    "youtubeTitle": "Someone hijacked two Chicago TV stations and was never caught #shorts",
+    "xText": "In 1987 a masked figure hijacked two Chicago TV stations in one night. No one has ever been identified."
+  },
+  "sources": [
+    "Wikipedia: Max Headroom signal hijacking (two Chicago broadcasts on 22 November 1987, WGN-TV about 25 seconds, WTTW about 90 seconds, culprit never identified)",
+    "FCC and FBI investigation reported by Chicago Tribune and other newspapers; overpowering signal from a stronger transmitter"
+  ],
+  "summary": "In November 1987 a masked person overrode two Chicago TV broadcasts on the same night; the FCC and FBI investigated, and no one was ever identified.",
+  "title": "The masked hijacker who took over two Chicago TV stations",
+  "photos": [
+    {
+      "ask": "search:WGN-TV",
+      "title": "File:WGN TV sign (11606843705).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/WGN_TV_sign_%2811606843705%29.jpg/1280px-WGN_TV_sign_%2811606843705%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:WGN_TV_sign_(11606843705).jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY 2.0",
+      "artist": "Arvell Dorsey Jr. from Chicago, IL, United States",
+      "description": "WGN TV station right around the corner."
+    },
+    {
+      "ask": "wiki:Chicago",
+      "title": "File:Chicago River ferry b.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chicago_River_ferry_b.jpg/1280px-Chicago_River_ferry_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg",
+      "width": 1280,
+      "height": 905,
+      "licence": "CC BY 2.0",
+      "artist": "File:Chicago River ferry.jpg : John Picken derivative work: Georgfotoart",
+      "description": "A Chicago River tour boat passes in front of Trump Tower"
+    },
+    {
+      "ask": "search:Television studio",
+      "title": "File:Dornbirn-ORF Vorarlberg-Television studio-recording studio-13ASD.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Dornbirn-ORF_Vorarlberg-Television_studio-recording_studio-13ASD.jpg/1280px-Dornbirn-ORF_Vorarlberg-Television_studio-recording_studio-13ASD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Dornbirn-ORF_Vorarlberg-Television_studio-recording_studio-13ASD.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Asurnipal",
+      "description": "Listed ORF Broadcastingstudio for Vorarlberg for radio and television in Dornbirn, Vorarlberg, Austria"
+    },
+    null,
+    {
+      "ask": "search:WTTW",
+      "title": "File:Birgit Ridderstedt on WTTW 1959.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Birgit_Ridderstedt_on_WTTW_1959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Birgit_Ridderstedt_on_WTTW_1959.jpg",
+      "width": 1280,
+      "height": 731,
+      "licence": "Public domain",
+      "artist": "Ridderstedt assistant on assignment, acquired by Lars Jacob Prod",
+      "description": "Birgit Ridderstedt rehearsing and performing on television with her folk-dance group Place: WTTW studio, Chicago, Illinois"
+    },
+    {
+      "ask": "wiki:Transmitter",
+      "title": "File:WDET-FM transmitter.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/WDET-FM_transmitter.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:WDET-FM_transmitter.png",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 3.0",
+      "artist": "LuckyLouie",
+      "description": "WDET FM transmitter"
+    },
+    null
+  ]
+}

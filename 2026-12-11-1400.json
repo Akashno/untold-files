@@ -1,0 +1,150 @@
+{
+  "title": "The wooden tiger that growled while eating a soldier",
+  "category": "india",
+  "hook": "A wooden tiger in India roars while eating a soldier.",
+  "headline": {
+    "top": "A TIGER MACHINE",
+    "bottom": "THAT EATS A MAN"
+  },
+  "summary": "Tipu Sultan of Mysore had a life-size organ-playing tiger built to mock the British, but after he died in 1799 it was shipped to London as a trophy.",
+  "music": "tension",
+  "sources": [
+    "Victoria and Albert Museum: Tipu's Tiger, wood automaton with organ, Mysore, c. 1793, captured at Seringapatam 1799, shown at East India Company India House",
+    "Encyclopaedia Britannica / Wikipedia: Tipu Sultan, tiger emblem, killed at the Siege of Seringapatam in 1799"
+  ],
+  "lines": [
+    {
+      "text": "A wooden tiger in India roars while eating a soldier.",
+      "caps": "A wooden *tiger | in India *roars | while *eating | a *soldier",
+      "image": {
+        "wiki": "Tipu's Tiger"
+      }
+    },
+    {
+      "text": "Tipu Sultan of Mysore had it built, as his symbol.",
+      "caps": "*Tipu Sultan | of *Mysore | had it *built, | as his *symbol",
+      "image": {
+        "wiki": "Tipu Sultan"
+      }
+    },
+    {
+      "text": "Inside is a pipe organ, played by turning a handle.",
+      "caps": "Inside is a *pipe organ, | *played by | turning a *handle"
+    },
+    {
+      "text": "The tiger growls, and the soldier's arm rises as he wails.",
+      "caps": "The tiger *growls, | the soldier's *arm rises | as he *wails"
+    },
+    {
+      "text": "It mocked his enemy, the British.",
+      "caps": "It *mocked | his *enemy, | the *British",
+      "image": {
+        "wiki": "East India Company"
+      }
+    },
+    {
+      "text": "But in seventeen ninety-nine, they stormed his capital and Tipu died.",
+      "caps": "But in *1799, | they *stormed | his *capital | and Tipu *died",
+      "image": {
+        "wiki": "Siege of Seringapatam (1799)"
+      }
+    },
+    {
+      "text": "They shipped the tiger to London, where visitors cranked it themselves.",
+      "caps": "They shipped it to *London, | where *visitors | cranked it *themselves",
+      "image": {
+        "wiki": "East India House"
+      }
+    },
+    {
+      "text": "Today it sits in London, owned by the enemy it mocked.",
+      "caps": "Today it sits in *London, | owned by the *enemy | it *mocked",
+      "image": {
+        "wiki": "Victoria and Albert Museum"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A machine built to scare an empire ended up as its trophy.\nWould you have cranked the handle?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Victoria and Albert Museum, CC BY-SA 3.0; Anonymous artist from Mysore, India., public domain; No machine-readable author provided. Yaddah assumed (based on copyright claims)., public domain; Anonymous Unknown author, public domain; Thomas Malton, public domain; Photograph by Mike Peel ( www.mikepeel.net )., CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#indianhistory",
+      "#history",
+      "#truestory",
+      "#tipusultan",
+      "#mysore"
+    ],
+    "youtubeTitle": "A wooden tiger in India roars while eating a soldier #shorts",
+    "xText": "Tipu Sultan built a wooden tiger that roars as it eats a soldier. Britain took it as a trophy."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Tipu's Tiger",
+      "title": "File:Tipu's Tiger front view 2006AH4173.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tipu%27s_Tiger_front_view_2006AH4173.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Tipu%27s_Tiger_front_view_2006AH4173.jpg",
+      "width": 1280,
+      "height": 1633,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Victoria and Albert Museum",
+      "description": "Tippoo's Tiger"
+    },
+    {
+      "ask": "wiki:Tipu Sultan",
+      "title": "File:TipuSultan1790.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/TipuSultan1790.jpg/1280px-TipuSultan1790.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:TipuSultan1790.jpg",
+      "width": 1280,
+      "height": 1816,
+      "licence": "Public domain",
+      "artist": "Anonymous artist from Mysore, India.",
+      "description": "Portrait of Tipu Sultan by an anonymous Indian artist in Mysore, ca. 1790–1800. From Kate Brittlebank's, Tipu Sultan's Search for Legitimacy , New Delhi: Oxford University Press, 1997."
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:East India Company",
+      "title": "File:Flag of the British East India Company (1801).svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Flag_of_the_British_East_India_Company_%281801%29.svg/1280px-Flag_of_the_British_East_India_Company_%281801%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_British_East_India_Company_(1801).svg",
+      "width": 1280,
+      "height": 768,
+      "licence": "Public domain",
+      "artist": "No machine-readable author provided. Yaddah assumed (based on copyright claims).",
+      "description": "Flag of the British East India Company, 1801–1858. Data from FOTW http://www.crwflags.com/fotw/flags/gb-eic.html ."
+    },
+    {
+      "ask": "search:Siege of Seringapatam (1799)",
+      "title": "File:Plan of the attack upon the NW angle of Seringapatam, 1799.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Plan_of_the_attack_upon_the_NW_angle_of_Seringapatam%2C_1799.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Plan_of_the_attack_upon_the_NW_angle_of_Seringapatam,_1799.jpg",
+      "width": 1280,
+      "height": 744,
+      "licence": "Public domain",
+      "artist": "Anonymous Unknown author",
+      "description": "Plan of the attack upon the NW angle of Seringapatam, 1799"
+    },
+    {
+      "ask": "wiki:East India House",
+      "title": "File:East India House by Thomas Malton the Younger.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/East_India_House_by_Thomas_Malton_the_Younger.jpg/1280px-East_India_House_by_Thomas_Malton_the_Younger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:East_India_House_by_Thomas_Malton_the_Younger.jpg",
+      "width": 1280,
+      "height": 903,
+      "licence": "Public domain",
+      "artist": "Thomas Malton",
+      "description": "\"East India House,\" by Thomas Malton the Younger (1748-1804), watercolour over etched outline. 8 1/2 in. x 11 15/16 in. (21.6 cm x 30.3 cm). Courtesy of the Paul Mellon Collection, Yale Center for Bri"
+    },
+    {
+      "ask": "search:Victoria and Albert Museum",
+      "title": "File:At Victoria and Albert Museum 2024 001.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/At_Victoria_and_Albert_Museum_2024_001.jpg/1280px-At_Victoria_and_Albert_Museum_2024_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:At_Victoria_and_Albert_Museum_2024_001.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Photograph by Mike Peel ( www.mikepeel.net ).",
+      "description": "Sackler Courtyard and Moments Contained at the Victoria and Albert Museum, London"
+    }
+  ]
+}

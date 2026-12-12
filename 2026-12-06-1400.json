@@ -1,0 +1,145 @@
+{
+  "category": "unbelievable",
+  "title": "The man who bought London Bridge and rebuilt it in the Arizona desert",
+  "hook": "An American millionaire bought London Bridge and moved it to Arizona.",
+  "headline": {
+    "top": "HE BOUGHT",
+    "bottom": "LONDON BRIDGE"
+  },
+  "summary": "London sold its sinking bridge in 1968 to American Robert McCulloch, who numbered every stone, shipped them to Arizona and rebuilt it over a desert canal.",
+  "music": "bed",
+  "sources": [
+    "Wikipedia: London Bridge (1831 bridge) and Lake Havasu City: sold 1968 to Robert McCulloch for about $2.46 million, sinking into the Thames, stones numbered and shipped via Panama Canal, rebuilt 1971",
+    "Encyclopaedia Britannica: London Bridge, Lake Havasu City, Arizona"
+  ],
+  "lines": [
+    {
+      "text": "An American millionaire bought London Bridge and moved it to Arizona.",
+      "caps": "An *American | bought *London Bridge | and moved it to *Arizona",
+      "image": {
+        "wiki": "London Bridge (1831)"
+      }
+    },
+    {
+      "text": "By nineteen sixty-eight, the old bridge was sinking into the Thames.",
+      "caps": "By *1968, | the old *bridge | was *sinking",
+      "image": {
+        "wiki": "River Thames"
+      }
+    },
+    {
+      "text": "So London sold it, to Robert McCulloch, for about two and a half million dollars.",
+      "caps": "So London *sold it | to Robert *McCulloch, | for *$2.5 million",
+      "image": {
+        "wiki": "Robert P. McCulloch"
+      }
+    },
+    {
+      "text": "Workers numbered every granite block, then shipped them across the Panama Canal.",
+      "caps": "Every *block | was *numbered, | then shipped through *Panama",
+      "image": {
+        "wiki": "Panama Canal"
+      }
+    },
+    {
+      "text": "In Arizona there was no river, so they built the bridge on dry land first.",
+      "caps": "In *Arizona, | no *river, | so they built on *dry land",
+      "image": {
+        "wiki": "Lake Havasu City, Arizona"
+      }
+    },
+    {
+      "text": "Then they dug a channel under it and let water in.",
+      "caps": "Then they *dug | a *channel | *under it",
+      "image": {
+        "search": "London Bridge Lake Havasu City Arizona"
+      }
+    },
+    {
+      "text": "Today, people walk across a London bridge in the desert.",
+      "caps": "Today, people *walk | across *London Bridge | in the *desert"
+    }
+  ],
+  "post": {
+    "caption": "A whole bridge, stone by numbered stone, now stands in the desert.\nWould you have paid to move it?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Jordiferrer, CC BY-SA 4.0; Diliff, CC BY 3.0; DonkeyHotey, CC BY 2.0; Issued by Compagnie Universelle Canal Océanique de Panama , reproduced from an o, public domain; S. Winkvist, public domain; Ken Lund from Las Vegas, Nevada, USA, CC BY-SA 2.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#londonbridge",
+      "#unbelievable",
+      "#arizona"
+    ],
+    "youtubeTitle": "An American bought London Bridge and moved it to Arizona #shorts",
+    "xText": "In 1968 London sold its sinking bridge. It now stands in the Arizona desert."
+  },
+  "photos": [
+    {
+      "ask": "wiki:London Bridge (1831)",
+      "title": "File:London Bridge from St Olaf Stairs.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/London_Bridge_from_St_Olaf_Stairs.jpg/1280px-London_Bridge_from_St_Olaf_Stairs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:London_Bridge_from_St_Olaf_Stairs.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Jordiferrer",
+      "description": "London Bridge from St Olaf Stairs"
+    },
+    {
+      "ask": "wiki:River Thames",
+      "title": "File:London Thames Sunset panorama - Feb 2008.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Thames_Sunset_panorama_-_Feb_2008.jpg/1280px-London_Thames_Sunset_panorama_-_Feb_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:London_Thames_Sunset_panorama_-_Feb_2008.jpg",
+      "width": 1280,
+      "height": 475,
+      "licence": "CC BY 3.0",
+      "artist": "Diliff",
+      "description": "A multi segment panoramic image of the London skyline from the Bermondsey banks of the Thames, in which the Tower Bridge and 30 St Mary Axe are visible."
+    },
+    {
+      "ask": "search:Robert P. McCulloch",
+      "title": "File:Robert P. McCulloch - Hands Up Don't Indict (15752976277).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Robert_P._McCulloch_-_Hands_Up_Don%27t_Indict_%2815752976277%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Robert_P._McCulloch_-_Hands_Up_Don%27t_Indict_(15752976277).jpg",
+      "width": 1280,
+      "height": 914,
+      "licence": "CC BY 2.0",
+      "artist": "DonkeyHotey",
+      "description": "Robert P. McCulloch , aka Bob McCulloch, is the Prosecuting Attorney for St. Louis County, Missouri. After the August 9, 2014 shooting of Michael Brown, McCulloch announced that rather than making a d"
+    },
+    {
+      "ask": "search:Panama Canal",
+      "title": "File:Aktie Canal de Panama 1880.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Aktie_Canal_de_Panama_1880.jpg/1280px-Aktie_Canal_de_Panama_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Aktie_Canal_de_Panama_1880.jpg",
+      "width": 1280,
+      "height": 953,
+      "licence": "Public domain",
+      "artist": "Issued by Compagnie Universelle Canal Océanique de Panama , reproduced from an o",
+      "description": "Share of 500 Francs of Panama Canal , issued November 20./29, 1880. Printed signature of Ferdinand de Lesseps , size: 140 mm x 178 mm."
+    },
+    {
+      "ask": "wiki:Lake Havasu City, Arizona",
+      "title": "File:London Bridge, Lake Havasu City - 2011 (Aerial Photo).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/London_Bridge%2C_Lake_Havasu_City_-_2011_%28Aerial_Photo%29.jpg/1280px-London_Bridge%2C_Lake_Havasu_City_-_2011_%28Aerial_Photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:London_Bridge,_Lake_Havasu_City_-_2011_(Aerial_Photo).jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC0",
+      "artist": "S. Winkvist",
+      "description": "Aerial photo of London Bridge in Lake Havasu City."
+    },
+    {
+      "ask": "search:London Bridge Lake Havasu City Arizona",
+      "title": "File:London Bridge, Lake Havasu City, Arizona (3227888290).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/London_Bridge%2C_Lake_Havasu_City%2C_Arizona_%283227888290%29.jpg/1280px-London_Bridge%2C_Lake_Havasu_City%2C_Arizona_%283227888290%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:London_Bridge,_Lake_Havasu_City,_Arizona_(3227888290).jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Ken Lund from Las Vegas, Nevada, USA",
+      "description": "London Bridge, Lake Havasu City, Arizona"
+    },
+    null
+  ]
+}
