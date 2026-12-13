@@ -1,0 +1,168 @@
+{
+  "category": "war",
+  "title": "The officer who refused to fire a nuclear torpedo",
+  "hook": "One Soviet officer refused to fire a nuclear torpedo.",
+  "headline": {
+    "top": "ONE MAN SAID NO",
+    "bottom": "TO WORLD WAR 3"
+  },
+  "summary": "In 1962 Soviet submarine B-59, under US depth charges near Cuba, had a nuclear torpedo, and officer Vasili Arkhipov refused to agree to launch it.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Vasily Arkhipov; Soviet submarine B-59 - 27 October 1962, US Navy practice depth charges, three officers' agreement needed, Arkhipov refused",
+    "National Security Archive (George Washington University): 2002 Cuban Missile Crisis conference account of submarine B-59"
+  ],
+  "lines": [
+    {
+      "text": "One Soviet officer refused to fire a nuclear torpedo.",
+      "caps": "One *Soviet officer | refused to *fire | a *nuclear torpedo.",
+      "image": {
+        "wiki": "Vasily Arkhipov"
+      }
+    },
+    {
+      "text": "In nineteen sixty-two, submarine B fifty-nine was hiding near Cuba.",
+      "caps": "In *1962, | submarine *B-59 | hid near *Cuba.",
+      "image": {
+        "wiki": "Soviet submarine B-59"
+      }
+    },
+    {
+      "text": "American ships dropped practice depth charges to force it up.",
+      "caps": "*American ships | dropped *practice | depth *charges.",
+      "image": {
+        "wiki": "USS Randolph (CV-15)"
+      }
+    },
+    {
+      "text": "Inside, it was hot, and there was no word from Moscow.",
+      "caps": "Inside, it was *hot, | and *no word | from *Moscow.",
+      "image": {
+        "wiki": "Foxtrot-class submarine"
+      }
+    },
+    {
+      "text": "The captain feared war had begun and wanted to fire.",
+      "caps": "The captain *feared | war had *begun.",
+      "image": {
+        "wiki": "Cuban Missile Crisis"
+      }
+    },
+    {
+      "text": "Three officers had to agree. Two said yes.",
+      "caps": "*Three officers | had to *agree. | Two said *yes."
+    },
+    {
+      "text": "The third, Vasili Arkhipov, said no.",
+      "caps": "The *third, | *Arkhipov, | said *no.",
+      "image": {
+        "wiki": "Vasily Arkhipov"
+      }
+    },
+    {
+      "text": "The submarine surfaced, and the world never knew how close it came.",
+      "caps": "The sub *surfaced, | and the *world | never knew *how close.",
+      "image": {
+        "wiki": "Soviet submarine B-59"
+      }
+    },
+    {
+      "text": "Almost nobody knew his name.",
+      "caps": "Almost *nobody | knew his *name."
+    }
+  ],
+  "post": {
+    "caption": "In 1962 one calm officer stood between a submarine and a nuclear launch.\nWould you have said no under that pressure?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Image courtesy by Olga Arkhipova, CC BY-SA 4.0; U.S. Navy photographer, public domain; Unknown author, public domain; Unknown, US Navy, public domain; USAF, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#coldwar",
+      "#truestory",
+      "#cubanmissilecrisis",
+      "#war"
+    ],
+    "youtubeTitle": "One Soviet officer refused to fire a nuclear torpedo #shorts",
+    "xText": "In 1962, one Soviet officer said no to a nuclear torpedo. Almost nobody knows his name."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Vasily Arkhipov",
+      "title": "File:Vasili Arkhipov (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Vasili_Arkhipov_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Vasili_Arkhipov_(cropped).jpg",
+      "width": 1280,
+      "height": 1706,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Image courtesy by Olga Arkhipova",
+      "description": "Vasili Arkhipov was a Soviet Naval officer who prevented a Soviet nuclear torpedo launch during the Cuban Missile Crisis."
+    },
+    {
+      "ask": "wiki:Soviet submarine B-59",
+      "title": "File:Soviet b-59 submarine.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Soviet_b-59_submarine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Soviet_b-59_submarine.jpg",
+      "width": 1280,
+      "height": 991,
+      "licence": "Public domain",
+      "artist": "U.S. Navy photographer",
+      "description": "Soviet submarine B-59, forced to the surface by U.S. Naval forces in the Caribbean near Cuba. U.S. National Archives, Still Pictures Branch, Record Group 428, Item 428-N-711200."
+    },
+    {
+      "ask": "wiki:USS Randolph (CV-15)",
+      "title": "File:USS Randolph (CVS-15) underway on 25 October 1959 (USN 1059601).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/USS_Randolph_%28CVS-15%29_underway_on_25_October_1959_%28USN_1059601%29.jpg/1280px-USS_Randolph_%28CVS-15%29_underway_on_25_October_1959_%28USN_1059601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:USS_Randolph_(CVS-15)_underway_on_25_October_1959_(USN_1059601).jpg",
+      "width": 1280,
+      "height": 948,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "The U.S. Navy aircraft carrier USS Randolph (CVS-15) underway at sea. Note: The U.S. Naval History and Heritage Command dates this photo to 27 February 1962. However, the ship's photo lab had this pic"
+    },
+    {
+      "ask": "wiki:Foxtrot-class submarine",
+      "title": "File:Cuban Foxtrot submarine.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cuban_Foxtrot_submarine.jpg/1280px-Cuban_Foxtrot_submarine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cuban_Foxtrot_submarine.jpg",
+      "width": 1280,
+      "height": 849,
+      "licence": "Public domain",
+      "artist": "Unknown, US Navy",
+      "description": "A Soviet-built Cuban Foxtrot Class patrol submarine underway."
+    },
+    {
+      "ask": "wiki:Cuban Missile Crisis",
+      "title": "File:PGM-19A Jupiter missile-02.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/PGM-19A_Jupiter_missile-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:PGM-19A_Jupiter_missile-02.jpg",
+      "width": 1280,
+      "height": 1097,
+      "licence": "Public domain",
+      "artist": "USAF",
+      "description": "A PGM-19A Jupiter missile on its silo."
+    },
+    null,
+    {
+      "ask": "wiki:Vasily Arkhipov",
+      "title": "File:Vasili Arkhipov (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Vasili_Arkhipov_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Vasili_Arkhipov_(cropped).jpg",
+      "width": 1280,
+      "height": 1706,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Image courtesy by Olga Arkhipova",
+      "description": "Vasili Arkhipov was a Soviet Naval officer who prevented a Soviet nuclear torpedo launch during the Cuban Missile Crisis."
+    },
+    {
+      "ask": "wiki:Soviet submarine B-59",
+      "title": "File:Soviet b-59 submarine.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Soviet_b-59_submarine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Soviet_b-59_submarine.jpg",
+      "width": 1280,
+      "height": 991,
+      "licence": "Public domain",
+      "artist": "U.S. Navy photographer",
+      "description": "Soviet submarine B-59, forced to the surface by U.S. Naval forces in the Caribbean near Cuba. U.S. National Archives, Still Pictures Branch, Record Group 428, Item 428-N-711200."
+    },
+    null
+  ]
+}
