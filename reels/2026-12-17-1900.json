@@ -1,0 +1,153 @@
+{
+  "category": "invention",
+  "title": "The failed gun steel thrown on a scrap heap that never rusted",
+  "hook": "A man threw away his failed steel, and it never rusted.",
+  "headline": {
+    "top": "HE THREW IT AWAY.",
+    "bottom": "IT NEVER RUSTED."
+  },
+  "summary": "In 1913 Sheffield metallurgist Harry Brearley dumped failed gun-barrel steel samples, then noticed they did not rust, which led to stainless steel.",
+  "music": "bed",
+  "sources": [
+    "Encyclopaedia Britannica and Wikipedia, Harry Brearley: in 1913 he was seeking erosion-resistant steel for gun barrels in Sheffield and found chromium steel resisted corrosion.",
+    "Wikipedia, Stainless steel: Brearley's discovery in 1913, discarded samples did not rust, cutlery made and tested with acids such as vinegar."
+  ],
+  "lines": [
+    {
+      "text": "A man threw away his failed steel, and it never rusted.",
+      "caps": "A man *threw | away his *failed steel, | and it never *rusted.",
+      "image": {
+        "wiki": "Stainless steel"
+      }
+    },
+    {
+      "text": "In nineteen thirteen, Harry Brearley tested steel for gun barrels in Sheffield.",
+      "caps": "In *1913, | Harry *Brearley | tested *steel | in *Sheffield.",
+      "image": {
+        "wiki": "Sheffield"
+      }
+    },
+    {
+      "text": "He added chromium, but it failed, so he dumped the samples.",
+      "caps": "He added *chromium, | but it *failed, | so he *dumped them.",
+      "image": {
+        "wiki": "Steel"
+      }
+    },
+    {
+      "text": "Later, he saw the scrap heap was rusting, but those pieces still shone.",
+      "caps": "The scrap heap was *rusting, | but those pieces *still shone.",
+      "image": {
+        "wiki": "Rust"
+      }
+    },
+    {
+      "text": "His failure was the discovery. It was steel that could resist rust.",
+      "caps": "The *failure | was the *discovery.",
+      "image": {
+        "wiki": "Cutlery"
+      }
+    },
+    {
+      "text": "Cutlers doubted him, so he had knives made and soaked them in vinegar.",
+      "caps": "Cutlers *doubted him, | so he tested *knives | in *vinegar.",
+      "image": {
+        "wiki": "Vinegar"
+      }
+    },
+    {
+      "text": "They stayed bright.",
+      "caps": "They stayed *bright."
+    },
+    {
+      "text": "Today, stainless steel fills kitchens, hospitals and skyscrapers.",
+      "caps": "Today, it fills *kitchens, | *hospitals | and *skyscrapers.",
+      "image": {
+        "wiki": "Hospital"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The best steel of the century started as a failed gun experiment.\nWould you have checked the scrap heap?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (W.carter, CC BY-SA 4.0; Tigerbww, CC BY-SA 4.0; Laitr Keiows, CC BY-SA 3.0; Phrontis, CC BY-SA 3.0; Christinelmiller, CC BY-SA 4.0; H501zalc, CC BY-SA 3.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#invention",
+      "#science",
+      "#didyouknow"
+    ],
+    "youtubeTitle": "He threw away his failed steel, and it never rusted #shorts",
+    "xText": "In 1913 Harry Brearley dumped failed gun steel. It never rusted. That's how we got stainless steel."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Stainless steel",
+      "title": "File:Sink and taps in the men's locker room 3 BW.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Sink_and_taps_in_the_men%27s_locker_room_3_BW.jpg/1280px-Sink_and_taps_in_the_men%27s_locker_room_3_BW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Sink_and_taps_in_the_men%27s_locker_room_3_BW.jpg",
+      "width": 1280,
+      "height": 980,
+      "licence": "CC BY-SA 4.0",
+      "artist": "W.carter",
+      "description": "Stainless sink and taps in the men's locker room at an old mechanical workshop in Gåseberg, Lysekil Municipality, Sweden. Focus stacking of 5 pictures (using Photoshop)."
+    },
+    {
+      "ask": "wiki:Sheffield",
+      "title": "File:SheffieldCitySkyline.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/SheffieldCitySkyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:SheffieldCitySkyline.jpg",
+      "width": 1280,
+      "height": 728,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Tigerbww",
+      "description": "Skyline of the English city of Sheffield."
+    },
+    null,
+    {
+      "ask": "wiki:Rust",
+      "title": "File:Rust on iron.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Rust_on_iron.jpg/1280px-Rust_on_iron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Rust_on_iron.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Laitr Keiows",
+      "description": "Rust"
+    },
+    {
+      "ask": "wiki:Cutlery",
+      "title": "File:Besteck WMF Stockholm ca 1960er.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Besteck_WMF_Stockholm_ca_1960er.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Besteck_WMF_Stockholm_ca_1960er.jpg",
+      "width": 1280,
+      "height": 1556,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Phrontis",
+      "description": "WMF Stockholm cutlery (circa 1960 date QS:P,+1960-00-00T00:00:00Z/9,P1480,Q5727902 )"
+    },
+    {
+      "ask": "search:Vinegar",
+      "title": "File:Vinegar Acetic Acid CH3COOH.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Vinegar_Acetic_Acid_CH3COOH.png/1280px-Vinegar_Acetic_Acid_CH3COOH.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Vinegar_Acetic_Acid_CH3COOH.png",
+      "width": 1280,
+      "height": 607,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Christinelmiller",
+      "description": "Vinegar Acetic Acid CH3COOH"
+    },
+    null,
+    {
+      "ask": "wiki:Hospital",
+      "title": "File:Hospital-de-Bellvitge.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Hospital-de-Bellvitge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg",
+      "width": 1280,
+      "height": 891,
+      "licence": "CC BY-SA 3.0",
+      "artist": "H501zalc",
+      "description": "Hospital of Bellvitge"
+    }
+  ]
+}
