@@ -1,0 +1,146 @@
+{
+  "category": "india",
+  "headline": {
+    "top": "LANCES VS GUNS.",
+    "bottom": "THEY TOOK A CITY"
+  },
+  "title": "The Indian lancers who charged machine guns and captured Haifa",
+  "hook": "Indian horsemen with lances charged machine guns and captured a whole city.",
+  "summary": "In 1918, Indian cavalry from Jodhpur and Mysore charged Ottoman and German guns at Haifa with lances and swords, and took the city in hours with few losses.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia, Battle of Haifa (1918): 23 September 1918, 15th Imperial Service Cavalry Brigade, Jodhpur and Mysore Lancers, about 1,350 prisoners, 8 killed",
+    "Indian Army commemorates Haifa Day each 23 September; Major Dalpat Singh known as the Hero of Haifa"
+  ],
+  "lines": [
+    {
+      "text": "Indian horsemen with lances charged machine guns and captured a whole city.",
+      "caps": "*Indian horsemen | with *lances | charged *machine guns | and took a *city",
+      "image": {
+        "wiki": "Battle of Haifa (1918)"
+      }
+    },
+    {
+      "text": "It was Haifa, in nineteen eighteen, held by Ottoman and German troops.",
+      "caps": "It was *Haifa, | in *1918, | held by *Ottoman | and German *troops",
+      "image": {
+        "wiki": "Haifa"
+      }
+    },
+    {
+      "text": "Their guns on Mount Carmel covered the main roads.",
+      "caps": "Their *guns | on *Mount Carmel | covered the *roads",
+      "image": {
+        "wiki": "Mount Carmel"
+      }
+    },
+    {
+      "text": "But lancers from Jodhpur and Mysore found a narrow path beside the mountain.",
+      "caps": "But *lancers | from *Jodhpur and Mysore | found a narrow *path",
+      "image": {
+        "wiki": "Jodhpur"
+      }
+    },
+    {
+      "text": "Then they charged the guns with lances and swords.",
+      "caps": "Then they *charged | the *guns with | *lances and swords",
+      "image": {
+        "wiki": "Sabre"
+      }
+    },
+    {
+      "text": "The city fell in a single afternoon.",
+      "caps": "The *city fell | in a single *afternoon",
+      "image": {
+        "wiki": "Kishon River"
+      }
+    },
+    {
+      "text": "Over one thousand prisoners were taken, while only eight attackers died.",
+      "caps": "Over *1,000 prisoners | taken, only *eight | attackers *died",
+      "image": {
+        "wiki": "Sinai and Palestine campaign"
+      }
+    },
+    {
+      "text": "India still marks that day every September as Haifa Day.",
+      "caps": "India still *marks | that *day | as *Haifa Day",
+      "image": {
+        "wiki": "Teen Murti Haifa Chowk"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Horsemen with lances beat machine guns, and almost nobody remembers it.\nWould you have charged that path?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Unknown author Unknown author Original uploader was Jim Sweeney at en.wikipedia, public domain; . Ray in Manila, CC BY 2.0; Chadner, public domain; Hanay, CC BY-SA 3.0; Archibald Fullarton &amp; Co., public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#indianhistory",
+      "#ww1",
+      "#truestory",
+      "#haifa"
+    ],
+    "youtubeTitle": "Indian lancers charged machine guns and captured a city #shorts",
+    "xText": "In 1918, Indian lancers charged machine guns on horseback and captured Haifa in an afternoon."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Battle of Haifa (1918)",
+      "title": "File:Indian lancers in Haifa 1918.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Indian_lancers_in_Haifa_1918.jpg/1280px-Indian_lancers_in_Haifa_1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Indian_lancers_in_Haifa_1918.jpg",
+      "width": 1280,
+      "height": 978,
+      "licence": "Public domain",
+      "artist": "Unknown author Unknown author Original uploader was Jim Sweeney at en.wikipedia",
+      "description": "Battle of Haifa (1918)"
+    },
+    {
+      "ask": "wiki:Haifa",
+      "title": "File:The Hanging Gardens of Haifa, Israel (50099173503) (cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/The_Hanging_Gardens_of_Haifa%2C_Israel_%2850099173503%29_%28cropped%29.jpg/1280px-The_Hanging_Gardens_of_Haifa%2C_Israel_%2850099173503%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Hanging_Gardens_of_Haifa,_Israel_(50099173503)_(cropped).jpg",
+      "width": 1280,
+      "height": 762,
+      "licence": "CC BY 2.0",
+      "artist": ". Ray in Manila",
+      "description": "The Terraces of the Bahá'í Faith, also known as the Hanging Gardens of Haifa, are garden terraces around the Shrine of the Báb on Mount Carmel in Haifa, Israel. They are one of the most popular destin"
+    },
+    {
+      "ask": "wiki:Mount Carmel",
+      "title": "File:Caiobadner - mount carmel.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Caiobadner_-_mount_carmel.JPG/1280px-Caiobadner_-_mount_carmel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG",
+      "width": 1280,
+      "height": 960,
+      "licence": "Public domain",
+      "artist": "Chadner",
+      "description": "A beautiful picture of the southwest face of mount Carmel during the sunset. This picture was taken from the entrance of Kibbutz Ma'agan Michael."
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:Kishon River",
+      "title": "File:Park Kishon, Haifa 023.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Park_Kishon%2C_Haifa_023.JPG/1280px-Park_Kishon%2C_Haifa_023.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Park_Kishon,_Haifa_023.JPG",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Hanay",
+      "description": "Nesher The Kishon River is a river in Israel that flows into the Mediterranean Sea at the city of Haifa.His length is 70 km. נחל קישון זורם מג'נין שבשומרון, לאורך כ-70 ק\"מ, דרך עמק יזרעאל, מפער הקישון"
+    },
+    {
+      "ask": "search:Sinai and Palestine campaign",
+      "title": "File:Ca. 1917 Ottoman Turkish map of the Sinai and Palestine Campaign.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ca._1917_Ottoman_Turkish_map_of_the_Sinai_and_Palestine_Campaign.jpg/1280px-Ca._1917_Ottoman_Turkish_map_of_the_Sinai_and_Palestine_Campaign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Ca._1917_Ottoman_Turkish_map_of_the_Sinai_and_Palestine_Campaign.jpg",
+      "width": 1280,
+      "height": 1457,
+      "licence": "Public domain",
+      "artist": "Archibald Fullarton &amp; Co.",
+      "description": "ca. 1917 Ottoman Turkish map of the Sinai and Palestine Campaign"
+    },
+    null
+  ]
+}
