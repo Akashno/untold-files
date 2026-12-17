@@ -1,0 +1,174 @@
+{
+  "title": "The wooden post that flooded downtown Chicago from below",
+  "category": "disaster",
+  "hook": "One wooden post flooded downtown Chicago.",
+  "headline": {
+    "top": "ONE WOODEN POST.",
+    "bottom": "A FLOODED CITY!"
+  },
+  "summary": "In 1992, bridge workers driving posts into the Chicago River broke into forgotten freight tunnels, and the river flooded downtown basements for weeks.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Great Chicago Flood (April 1992; pilings driven near the Kinzie Street bridge broke into old freight tunnels; Loop buildings flooded and evacuated)",
+    "Wikipedia: Chicago Tunnel Company (freight tunnel network built under the Loop in the early 1900s, abandoned in the 1950s)"
+  ],
+  "lines": [
+    {
+      "text": "One wooden post flooded downtown Chicago.",
+      "caps": "One *wooden post | flooded *Chicago",
+      "image": {
+        "wiki": "Great Chicago Flood"
+      }
+    },
+    {
+      "text": "Under the city lay forgotten freight tunnels.",
+      "caps": "*Forgotten | freight *tunnels",
+      "image": {
+        "wiki": "Chicago Tunnel Company"
+      }
+    },
+    {
+      "text": "Small trains once hauled coal through them, until they closed.",
+      "caps": "Small *trains | hauled *coal",
+      "image": {
+        "search": "Chicago Tunnel Company locomotive freight tunnel"
+      }
+    },
+    {
+      "text": "In April nineteen ninety-two, workers replaced posts beside a river bridge.",
+      "caps": "In *1992, | workers *replaced posts",
+      "image": {
+        "wiki": "Chicago River"
+      }
+    },
+    {
+      "text": "One post pierced the riverbed and an old tunnel roof.",
+      "caps": "One *post | pierced the *roof",
+      "image": {
+        "wiki": "Pile driver"
+      }
+    },
+    {
+      "text": "The river poured through the tunnels into basements.",
+      "caps": "The river *poured | into *basements",
+      "image": {
+        "wiki": "Chicago Loop"
+      }
+    },
+    {
+      "text": "Power was cut, and thousands left the offices.",
+      "caps": "Power *cut, | thousands *left",
+      "image": {
+        "wiki": "Willis Tower"
+      }
+    },
+    {
+      "text": "It took weeks to plug the leak.",
+      "caps": "*Weeks | to plug the *leak",
+      "image": {
+        "wiki": "Kinzie Street Railroad Bridge"
+      }
+    },
+    {
+      "text": "One post, one forgotten tunnel, one city shut down.",
+      "caps": "One *post. | One *tunnel. | One city *shut down.",
+      "image": {
+        "wiki": "Great Chicago Flood"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A forgotten tunnel under the streets nearly drowned a city's heart.\nWould you have guessed the cause was a bridge repair?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Unknown, public domain; Neither source gives photo credit, but the photo is probably an anonymous work f, public domain; ajay_suresh, CC BY 2.0; AlfvanBeem, public domain; Euphoria42, CC BY-SA 4.0; w_lemay, CC BY-SA 2.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#disaster",
+      "#chicago",
+      "#engineering"
+    ],
+    "youtubeTitle": "One wooden post flooded downtown Chicago #shorts",
+    "xText": "In 1992, one wooden post broke into a forgotten tunnel and flooded downtown Chicago."
+  },
+  "photos": [
+    {
+      "ask": "search:Great Chicago Flood",
+      "title": "File:Chicago Avenue flood destruction - DPLA - 7b0934affd475994a85be65d441022ac.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Chicago_Avenue_flood_destruction_-_DPLA_-_7b0934affd475994a85be65d441022ac.jpg/1280px-Chicago_Avenue_flood_destruction_-_DPLA_-_7b0934affd475994a85be65d441022ac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicago_Avenue_flood_destruction_-_DPLA_-_7b0934affd475994a85be65d441022ac.jpg",
+      "width": 1280,
+      "height": 814,
+      "licence": "Public domain",
+      "artist": "Unknown",
+      "description": "Black and white photograph of a man standing in a flooded street next to an overturned car."
+    },
+    {
+      "ask": "search:Chicago Tunnel Company",
+      "title": "File:IllinoisTunnelIntersectionCloser.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/IllinoisTunnelIntersectionCloser.jpg/1280px-IllinoisTunnelIntersectionCloser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:IllinoisTunnelIntersectionCloser.jpg",
+      "width": 1280,
+      "height": 967,
+      "licence": "Public domain",
+      "artist": "Neither source gives photo credit, but the photo is probably an anonymous work f",
+      "description": "Original caption: Rapid Transit: \"TYPICAL STREET INTERSECTION -- CHICAGO.\" Centennial History: \"SECTIONAL VIEW OF THE ILLINOIS TUNNEL COMPANY'S TUNNELS.\" This is the version from the Centennial Histor"
+    },
+    null,
+    {
+      "ask": "wiki:Chicago River",
+      "title": "File:Chicago Riverwalk (51556708640).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Chicago_Riverwalk_%2851556708640%29.jpg/1280px-Chicago_Riverwalk_%2851556708640%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicago_Riverwalk_(51556708640).jpg",
+      "width": 1280,
+      "height": 800,
+      "licence": "CC BY 2.0",
+      "artist": "ajay_suresh",
+      "description": "Chicago Riverwalk"
+    },
+    {
+      "ask": "wiki:Pile driver",
+      "title": "File:Caterpillar 385C L with Junttan pile driver (owner Cofra) p3.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Caterpillar_385C_L_with_Junttan_pile_driver_%28owner_Cofra%29_p3.JPG/1280px-Caterpillar_385C_L_with_Junttan_pile_driver_%28owner_Cofra%29_p3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Caterpillar_385C_L_with_Junttan_pile_driver_(owner_Cofra)_p3.JPG",
+      "width": 1280,
+      "height": 962,
+      "licence": "CC0",
+      "artist": "AlfvanBeem",
+      "description": "Caterpillar 385C L"
+    },
+    {
+      "ask": "wiki:Chicago Loop",
+      "title": "File:Chicago Loop.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Chicago_Loop.png/1280px-Chicago_Loop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicago_Loop.png",
+      "width": 1280,
+      "height": 626,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Euphoria42",
+      "description": "Photo of the central business district of Chicago , Illinois - known locally as The Loop."
+    },
+    {
+      "ask": "wiki:Willis Tower",
+      "title": "File:Sears Tower, Wacker Drive and Jackson Boulevard, Chicago, IL - 54189600901.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sears_Tower%2C_Wacker_Drive_and_Jackson_Boulevard%2C_Chicago%2C_IL_-_54189600901.jpg/1280px-Sears_Tower%2C_Wacker_Drive_and_Jackson_Boulevard%2C_Chicago%2C_IL_-_54189600901.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Sears_Tower,_Wacker_Drive_and_Jackson_Boulevard,_Chicago,_IL_-_54189600901.jpg",
+      "width": 1280,
+      "height": 1707,
+      "licence": "CC BY-SA 2.0",
+      "artist": "w_lemay",
+      "description": "Built in 1970-1974, this Modern International-style skyscraper was designed by Skidmore, Owings and Merrill and Fazlur Rahman Khan for Sears, Roebuck and Company, replacing their earlier headquarters "
+    },
+    null,
+    {
+      "ask": "search:Great Chicago Flood",
+      "title": "File:Chicago Avenue flood destruction - DPLA - 7b0934affd475994a85be65d441022ac.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Chicago_Avenue_flood_destruction_-_DPLA_-_7b0934affd475994a85be65d441022ac.jpg/1280px-Chicago_Avenue_flood_destruction_-_DPLA_-_7b0934affd475994a85be65d441022ac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicago_Avenue_flood_destruction_-_DPLA_-_7b0934affd475994a85be65d441022ac.jpg",
+      "width": 1280,
+      "height": 814,
+      "licence": "Public domain",
+      "artist": "Unknown",
+      "description": "Black and white photograph of a man standing in a flooded street next to an overturned car."
+    }
+  ]
+}
