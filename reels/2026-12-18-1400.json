@@ -1,0 +1,147 @@
+{
+  "title": "The invasion of an island where the enemy had already left",
+  "category": "war",
+  "hook": "Thirty-four thousand soldiers invaded an island and found nobody there.",
+  "headline": {
+    "top": "34,000 SOLDIERS.",
+    "bottom": "ZERO ENEMIES."
+  },
+  "summary": "In 1943 Allied forces invaded Kiska in Alaska after Japan had secretly evacuated over 5,000 men in fog, and the troops suffered losses from friendly fire and booby traps.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia, Landings on Kiska: about 34,000 Allied troops landed 15 August 1943; Japanese garrison had been evacuated.",
+    "Wikipedia, Aleutian Islands campaign: 5,183 Japanese troops evacuated in about 55 minutes on 28 July 1943 under fog; Allied casualties from friendly fire, booby traps and mines.",
+    "U.S. National Park Service, Battle of Kiska: Japanese evacuation in fog, Allied landing found island empty."
+  ],
+  "lines": [
+    {
+      "text": "Thirty-four thousand soldiers invaded an island and found nobody there.",
+      "caps": "*34,000 soldiers | invaded an *island | and found *nobody",
+      "image": {
+        "wiki": "Landings on Kiska"
+      }
+    },
+    {
+      "text": "This was Kiska, in Alaska, held by Japan.",
+      "caps": "This was *Kiska, | in *Alaska, | held by *Japan",
+      "image": {
+        "wiki": "Kiska"
+      }
+    },
+    {
+      "text": "But in late July, thick fog covered the sea, and Japanese ships slipped in.",
+      "caps": "But in *July, | thick *fog covered the sea, | and *ships slipped in",
+      "image": {
+        "wiki": "Aleutian Islands campaign"
+      }
+    },
+    {
+      "text": "In under an hour, they carried off over five thousand men.",
+      "caps": "In under an *hour, | they *carried off | *5,000 men",
+      "image": {
+        "search": "Japanese cruiser Kiska evacuation 1943"
+      }
+    },
+    {
+      "text": "Weeks later, the Allies landed, expecting a brutal fight.",
+      "caps": "*Weeks later, | the Allies *landed, | expecting a *fight",
+      "image": {
+        "search": "Kiska August 1943 Allied troops landing"
+      }
+    },
+    {
+      "text": "They found empty trenches and no enemy at all.",
+      "caps": "Only *empty trenches | and *no enemy",
+      "image": {
+        "search": "Kiska Island 1943 abandoned Japanese positions"
+      }
+    },
+    {
+      "text": "Still, in the fog, nervous troops fired on each other, and hidden traps hurt more.",
+      "caps": "In the *fog, | troops *fired on each other, | and *traps hurt more",
+      "image": {
+        "search": "Kiska 1943 American soldiers"
+      }
+    },
+    {
+      "text": "The enemy had been gone for almost three weeks.",
+      "caps": "The enemy was *gone | for almost *three weeks",
+      "image": {
+        "wiki": "Kiska"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The biggest invasion of the Aleutians ended against an empty island.\nWould you have noticed the enemy was gone?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (US Navy, public domain; US Fish &amp; Wildlife Service, public domain; The original uploader was Gdr at English Wikipedia ., public domain; of SVG: Kuara, CC BY-SA 3.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#ww2",
+      "#truestory",
+      "#warhistory",
+      "#kiska"
+    ],
+    "youtubeTitle": "34,000 soldiers invaded an island with nobody on it #shorts",
+    "xText": "34,000 soldiers stormed an island in 1943. The enemy had vanished weeks before."
+  },
+  "photos": [
+    {
+      "ask": "search:Landings on Kiska",
+      "title": "File:US landings on Kiska.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/US_landings_on_Kiska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:US_landings_on_Kiska.jpg",
+      "width": 1280,
+      "height": 1017,
+      "licence": "Public domain",
+      "artist": "US Navy",
+      "description": "LSTs unloading on Kiska after the landings, USN Combat Narrative: The Aleutians Campaign, The Public's Library and Digital Archive"
+    },
+    {
+      "ask": "search:Kiska",
+      "title": "File:Kiska Island volcano.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Kiska_Island_volcano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Kiska_Island_volcano.jpg",
+      "width": 1280,
+      "height": 862,
+      "licence": "Public domain",
+      "artist": "US Fish &amp; Wildlife Service",
+      "description": "Kiska Island volcano"
+    },
+    {
+      "ask": "search:Aleutian Islands campaign",
+      "title": "File:Aleutian Islands map.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Aleutian_Islands_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Aleutian_Islands_map.png",
+      "width": 1280,
+      "height": 762,
+      "licence": "Public domain",
+      "artist": "The original uploader was Gdr at English Wikipedia .",
+      "description": "Map of the en:Aleutian Islands , showing locations mentioned in the en:Battle of the Aleutian Islands article. Query left on uploader talk page. Thue"
+    },
+    null,
+    null,
+    {
+      "ask": "search:kiska island 1943",
+      "title": "File:Kiska Island 1943.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kiska_Island_1943.svg/1280px-Kiska_Island_1943.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kiska_Island_1943.svg",
+      "width": 1280,
+      "height": 1156,
+      "licence": "CC BY-SA 3.0",
+      "artist": "of SVG: Kuara",
+      "description": "The Allied invasion of Kiska, August 17, 1943"
+    },
+    null,
+    {
+      "ask": "search:Kiska",
+      "title": "File:Kiska Island volcano.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Kiska_Island_volcano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Kiska_Island_volcano.jpg",
+      "width": 1280,
+      "height": 862,
+      "licence": "Public domain",
+      "artist": "US Fish &amp; Wildlife Service",
+      "description": "Kiska Island volcano"
+    }
+  ]
+}
