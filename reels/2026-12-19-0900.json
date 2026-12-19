@@ -1,0 +1,156 @@
+{
+  "category": "mystery",
+  "title": "The schooner that ran aground with its whole crew gone",
+  "hook": "A giant ship ran aground with nobody on board.",
+  "headline": {
+    "top": "SAILS UP. NO CREW.",
+    "bottom": "WHERE WERE THEY?"
+  },
+  "summary": "In 1921 the schooner Carroll A. Deering ran aground off North Carolina with its crew and lifeboats gone, and nobody has ever explained what happened.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Carroll A. Deering - five-masted schooner built 1919 in Maine; crewman said anchors were lost near Cape Lookout; found aground on Diamond Shoals 31 January 1921, no crew, lifeboats and navigation gear missing",
+    "Outer Banks / US Coast Guard history: investigation reached no conclusion (mutiny, piracy, smuggling suspected, none proven); wreck later destroyed with explosives as a hazard"
+  ],
+  "lines": [
+    {
+      "text": "A giant ship ran aground with nobody on board.",
+      "caps": "A giant *ship | ran *aground, | *nobody on board",
+      "image": {
+        "wiki": "Carroll A. Deering"
+      }
+    },
+    {
+      "text": "She was the Carroll A. Deering, built in Maine in nineteen nineteen.",
+      "caps": "The *Carroll A. Deering, | built in *1919",
+      "image": {
+        "wiki": "Bath, Maine"
+      }
+    },
+    {
+      "text": "Near Cape Lookout, a crewman told a lightship they had lost their anchors.",
+      "caps": "Near Cape *Lookout, | they'd lost their *anchors",
+      "image": {
+        "wiki": "Cape Lookout Lighthouse"
+      }
+    },
+    {
+      "text": "Days later, she lay stuck on Diamond Shoals, off North Carolina.",
+      "caps": "Days *later, | stuck on *Diamond Shoals",
+      "image": {
+        "wiki": "Diamond Shoals"
+      }
+    },
+    {
+      "text": "The crew was gone, and so were the lifeboats and navigation gear.",
+      "caps": "The *crew was gone, | and the *lifeboats too",
+      "image": {
+        "wiki": "Cape Hatteras Lighthouse"
+      }
+    },
+    {
+      "text": "Mutiny, pirates and smugglers were suspected, but nothing was ever proven.",
+      "caps": "*Mutiny? Pirates? | *Smugglers? | Nothing *proven",
+      "image": {
+        "search": "Carroll A. Deering aground Cape Hatteras 1921"
+      }
+    },
+    {
+      "text": "The wreck was later blown up as a hazard.",
+      "caps": "The wreck was *blown up",
+      "image": {
+        "wiki": "Cape Hatteras"
+      }
+    },
+    {
+      "text": "What happened to the crew is still unknown.",
+      "caps": "Still *unknown",
+      "image": {
+        "wiki": "Carroll A. Deering"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A ship ran aground and its whole crew was gone. Nobody has ever explained why.\nWhat do you think happened on board?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Daily Arkansas Gazette, public domain; Quintin Soloviev, CC BY 4.0; BrianDBell at en.wikipedia, CC BY 2.5; Tech. Sgt. Howard Blair, U.S. Air Force, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#mystery",
+      "#history",
+      "#truestory",
+      "#unsolved",
+      "#ghostship"
+    ],
+    "youtubeTitle": "A ship ran aground with its whole crew gone #shorts",
+    "xText": "In 1921 a five-masted schooner ran aground with no crew aboard. Nobody knows why."
+  },
+  "photos": [
+    {
+      "ask": "search:Carroll A. Deering",
+      "title": "File:Carroll A. Deering article 01-Feb-1921.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Carroll_A._Deering_article_01-Feb-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Carroll_A._Deering_article_01-Feb-1921.jpg",
+      "width": 1280,
+      "height": 993,
+      "licence": "Public domain",
+      "artist": "Daily Arkansas Gazette",
+      "description": "The Carroll A. Deering was an American five-masted commercial schooner launched in 1919 and found run aground without its crew off Cape Hatteras, North Carolina, in January 1921."
+    },
+    {
+      "ask": "wiki:Bath, Maine",
+      "title": "File:Bath, Maine aerial view (cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bath%2C_Maine_aerial_view_%28cropped%29.jpg/1280px-Bath%2C_Maine_aerial_view_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Bath,_Maine_aerial_view_(cropped).jpg",
+      "width": 1280,
+      "height": 768,
+      "licence": "CC BY 4.0",
+      "artist": "Quintin Soloviev",
+      "description": "Aerial view of downtown Bath, Maine, a city of 8,870 residents nicknamed the \"City of Ships\" due to its major shipyard located on the Kennebec River"
+    },
+    {
+      "ask": "wiki:Cape Lookout Lighthouse",
+      "title": "File:Cape Lookout Lighthouse.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cape_Lookout_Lighthouse.jpg/1280px-Cape_Lookout_Lighthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cape_Lookout_Lighthouse.jpg",
+      "width": 1280,
+      "height": 1707,
+      "licence": "CC BY 2.5",
+      "artist": "BrianDBell at en.wikipedia",
+      "description": "Cape Lookout Lighthouse. Taken by Brian D. Bell, Cape Lookout National Seashore, NC August 2007."
+    },
+    null,
+    null,
+    {
+      "ask": "search:Carroll A. Deering aground Cape Hatteras 1921",
+      "title": "File:Carroll A. Deering article 01-Feb-1921.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Carroll_A._Deering_article_01-Feb-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Carroll_A._Deering_article_01-Feb-1921.jpg",
+      "width": 1280,
+      "height": 993,
+      "licence": "Public domain",
+      "artist": "Daily Arkansas Gazette",
+      "description": "The Carroll A. Deering was an American five-masted commercial schooner launched in 1919 and found run aground without its crew off Cape Hatteras, North Carolina, in January 1921."
+    },
+    {
+      "ask": "wiki:Cape Hatteras",
+      "title": "File:Cape Hatteras lighthouse North Carolina (improved).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cape_Hatteras_lighthouse_North_Carolina_%28improved%29.jpg/1280px-Cape_Hatteras_lighthouse_North_Carolina_%28improved%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cape_Hatteras_lighthouse_North_Carolina_(improved).jpg",
+      "width": 1280,
+      "height": 914,
+      "licence": "Public domain",
+      "artist": "Tech. Sgt. Howard Blair, U.S. Air Force",
+      "description": "A U.S. Air Force C-130E Hercules flies over the Cape Hatteras Lighthouse on the North Carolina coast on Jan. 1, 1999. The Hercules is the Air Force's main transport for intratheater airlift. Capable o"
+    },
+    {
+      "ask": "search:Carroll A. Deering",
+      "title": "File:Carroll A. Deering article 01-Feb-1921.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Carroll_A._Deering_article_01-Feb-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Carroll_A._Deering_article_01-Feb-1921.jpg",
+      "width": 1280,
+      "height": 993,
+      "licence": "Public domain",
+      "artist": "Daily Arkansas Gazette",
+      "description": "The Carroll A. Deering was an American five-masted commercial schooner launched in 1919 and found run aground without its crew off Cape Hatteras, North Carolina, in January 1921."
+    }
+  ]
+}
