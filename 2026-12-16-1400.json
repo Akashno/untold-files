@@ -1,0 +1,158 @@
+{
+  "title": "The king who copied every ship's books and kept the originals",
+  "category": "ancient",
+  "hook": "Egypt's kings seized the books of every ship that docked in Alexandria.",
+  "headline": {
+    "top": "SHIPS HAD TO",
+    "bottom": "GIVE UP BOOKS"
+  },
+  "summary": "Ancient Alexandria copied scrolls from visiting ships and kept the originals, and a Ptolemy gave up a huge deposit to keep Athens' original plays, according to the physician Galen.",
+  "music": "bed",
+  "sources": [
+    "Wikipedia and Britannica, Library of Alexandria: founded under the Ptolemies in the third century BC as a vast collection of scrolls.",
+    "Galen on Hippocrates' Epidemics III: books taken from ships in Alexandria's harbour; Ptolemy kept Athens' original Aeschylus, Sophocles, Euripides, forfeiting fifteen talents."
+  ],
+  "lines": [
+    {
+      "text": "Egypt's kings seized the books of every ship that docked in Alexandria.",
+      "caps": "Egypt's kings *seized | every ship's *books",
+      "image": {
+        "wiki": "Library of Alexandria"
+      }
+    },
+    {
+      "text": "Scribes copied each scroll, and the library kept the originals.",
+      "caps": "Scribes *copied | each *scroll, | library kept the *originals",
+      "image": {
+        "wiki": "Alexandria"
+      }
+    },
+    {
+      "text": "The owners got the copies back, and sailed away.",
+      "caps": "Owners got *copies | and sailed *away",
+      "image": {
+        "wiki": "Papyrus"
+      }
+    },
+    {
+      "text": "Then King Ptolemy asked Athens to lend him its original plays of Sophocles, Aeschylus and Euripides.",
+      "caps": "Then *Ptolemy | asked *Athens | to lend its *plays",
+      "image": {
+        "wiki": "Ptolemy III Euergetes"
+      }
+    },
+    {
+      "text": "Athens agreed, but demanded fifteen talents of silver as a deposit.",
+      "caps": "Athens *agreed, | but wanted *silver | as a *deposit",
+      "image": {
+        "wiki": "Sophocles"
+      }
+    },
+    {
+      "text": "Ptolemy paid it. Then he sent back fine copies and kept the originals.",
+      "caps": "Ptolemy *paid it. | Sent back *copies | kept the *originals",
+      "image": {
+        "wiki": "Euripides"
+      }
+    },
+    {
+      "text": "He lost the silver gladly, because to him the books were worth more.",
+      "caps": "He lost the *silver | gladly. Books were *worth more",
+      "image": {
+        "wiki": "Acropolis of Athens"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Some of the plays we still read may survive because a king refused to give them back.\nWould you have paid the deposit and kept the books?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (O. Von Corven, public domain; Vyacheslav Argenberg, CC BY 4.0; Unknown, public domain; Didier Descouens, public domain; user:shakko, CC BY-SA 3.0; NikonZ7II, CC BY-SA 4.0; Giles Laurent, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#ancienthistory",
+      "#egypt",
+      "#truestory",
+      "#alexandria"
+    ],
+    "youtubeTitle": "Egypt's kings seized the books of every ship #shorts",
+    "xText": "Alexandria searched every ship for books, copied them, and kept the originals."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Library of Alexandria",
+      "title": "File:Ancientlibraryalex.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ancientlibraryalex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Ancientlibraryalex.jpg",
+      "width": 1280,
+      "height": 1301,
+      "licence": "Public domain",
+      "artist": "O. Von Corven",
+      "description": "Artistic Rendering of the Library of Alexandria , based on some archaeological evidence."
+    },
+    {
+      "ask": "search:Alexandria",
+      "title": "File:Egypt, Alexandria.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Egypt%2C_Alexandria.jpg/1280px-Egypt%2C_Alexandria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY 4.0",
+      "artist": "Vyacheslav Argenberg",
+      "description": "Alexandria residents and taxi cars in downtown Alexandria. Alexandria is the second-largest city in Egypt and a major economic centre. Alexandria, Egypt."
+    },
+    {
+      "ask": "wiki:Papyrus",
+      "title": "File:Papyrus.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Papyrus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Papyrus.jpg",
+      "width": 1280,
+      "height": 792,
+      "licence": "Public domain",
+      "artist": "Unknown",
+      "description": ""
+    },
+    {
+      "ask": "wiki:Ptolemy III Euergetes",
+      "title": "File:(Venice) Ancient Roman busts in the Museo archeologico nazionale - Ptolemy III Euergetes.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%28Venice%29_Ancient_Roman_busts_in_the_Museo_archeologico_nazionale_-_Ptolemy_III_Euergetes.jpg/1280px-%28Venice%29_Ancient_Roman_busts_in_the_Museo_archeologico_nazionale_-_Ptolemy_III_Euergetes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:(Venice)_Ancient_Roman_busts_in_the_Museo_archeologico_nazionale_-_Ptolemy_III_Euergetes.jpg",
+      "width": 1280,
+      "height": 1690,
+      "licence": "Public domain",
+      "artist": "Didier Descouens",
+      "description": ""
+    },
+    {
+      "ask": "wiki:Sophocles",
+      "title": "File:Sophocles pushkin.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Sophocles_pushkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Sophocles_pushkin.jpg",
+      "width": 1280,
+      "height": 1738,
+      "licence": "CC BY-SA 3.0",
+      "artist": "user:shakko",
+      "description": "Sophocles. Cast of a bust in the Pushkin Museum."
+    },
+    {
+      "ask": "wiki:Euripides",
+      "title": "File:Euripide (cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Euripide_%28cropped%29.jpg/1280px-Euripide_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Euripide_(cropped).jpg",
+      "width": 1280,
+      "height": 1726,
+      "licence": "CC BY-SA 4.0",
+      "artist": "NikonZ7II",
+      "description": "Euripide"
+    },
+    {
+      "ask": "wiki:Acropolis of Athens",
+      "title": "File:1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/1280px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Giles Laurent",
+      "description": "Acropolis of Athens in Greece at night"
+    }
+  ]
+}

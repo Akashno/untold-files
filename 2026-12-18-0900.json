@@ -1,0 +1,150 @@
+{
+  "title": "The climber left for dead on Everest who was found alive",
+  "category": "survival",
+  "hook": "A climber was left for dead on Everest, then found alive the next morning.",
+  "headline": {
+    "top": "LEFT FOR DEAD",
+    "bottom": "ON EVEREST"
+  },
+  "summary": "Lincoln Hall collapsed near Everest's summit in 2006 and was left for dead, but a passing team found him alive at dawn.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Lincoln Hall (mountaineer): 2006 Everest summit, collapse, left overnight, found alive by Dan Mazur's team, died 2012",
+    "Contemporary news reports (BBC, The Guardian, May 2006) on Hall's rescue on Mount Everest"
+  ],
+  "lines": [
+    {
+      "text": "A climber was left for dead on Everest, then found alive.",
+      "caps": "A *climber | left for *dead | on *Everest",
+      "image": {
+        "wiki": "Mount Everest"
+      }
+    },
+    {
+      "text": "In two thousand six, Lincoln Hall collapsed near the top, his brain swollen by thin air.",
+      "caps": "In *2006, | Lincoln Hall *collapsed | near the *top",
+      "image": {
+        "wiki": "Altitude sickness"
+      }
+    },
+    {
+      "text": "Sherpas tried to save him for hours, but at night they had to leave him.",
+      "caps": "Sherpas *tried | for *hours, | then *left him",
+      "image": {
+        "wiki": "Sherpa people"
+      }
+    },
+    {
+      "text": "His family was told he had died.",
+      "caps": "His family was *told | he had *died"
+    },
+    {
+      "text": "At dawn, a team climbing up found him sitting there, alive.",
+      "caps": "At *dawn, | a team *found him | *alive",
+      "image": {
+        "wiki": "Himalayas"
+      }
+    },
+    {
+      "text": "He calmly said they were probably surprised to see him.",
+      "caps": "He *calmly said | they were *surprised"
+    },
+    {
+      "text": "They gave up their own summit attempt to help him.",
+      "caps": "They gave up their *summit | to *help him",
+      "image": {
+        "wiki": "Khumbu"
+      }
+    },
+    {
+      "text": "He was carried down the mountain, and lived another six years.",
+      "caps": "He got *down | and lived *six more years",
+      "image": {
+        "wiki": "Kathmandu"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Declared dead, then found sitting up at dawn.\nWould you have turned back from the summit to save a stranger?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Rdevany, CC BY-SA 3.0; Adarsha005, CC BY-SA 4.0; TseRigs, CC BY-SA 4.0; NASA Landsat image, public domain; de:User:Uwe Gille, CC BY-SA 3.0; Gerd Eichmann, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#survival",
+      "#everest",
+      "#truestory",
+      "#history",
+      "#mountaineering"
+    ],
+    "youtubeTitle": "Left for dead on Everest, found alive next morning #shorts",
+    "xText": "In 2006 Lincoln Hall was left for dead on Everest. At dawn, a passing team found him sitting up, alive."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Mount Everest",
+      "title": "File:Mt. Everest from Gokyo Ri November 5, 2012.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg/1280px-Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Rdevany",
+      "description": "Digital photograph of Mount Everest taken at an elevation of 5,300 meter from Gokyo Ri, Khumbu, Nepal"
+    },
+    {
+      "ask": "search:Altitude sickness",
+      "title": "File:Symptoms of altitude sickness at Annuapurna range Nepal.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Symptoms_of_altitude_sickness_at_Annuapurna_range_Nepal.jpg/1280px-Symptoms_of_altitude_sickness_at_Annuapurna_range_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Symptoms_of_altitude_sickness_at_Annuapurna_range_Nepal.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Adarsha005",
+      "description": "The swollen face is one of the notable symptoms"
+    },
+    {
+      "ask": "wiki:Sherpa people",
+      "title": "File:Younger Generations of Sherpa in Traditional Costumes.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Younger_Generations_of_Sherpa_in_Traditional_Costumes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Younger_Generations_of_Sherpa_in_Traditional_Costumes.jpg",
+      "width": 1280,
+      "height": 673,
+      "licence": "CC BY-SA 4.0",
+      "artist": "TseRigs",
+      "description": "Younger Generations of Sherpa in Traditional Costumes (West Bengal Sherpa Cultural Board)"
+    },
+    null,
+    {
+      "ask": "wiki:Himalayas",
+      "title": "File:Himalayas and allied ranges NASA Landsat showing the eight thousanders, annotated with major rivers.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Himalayas_and_allied_ranges_NASA_Landsat_showing_the_eight_thousanders%2C_annotated_with_major_rivers.jpg/1280px-Himalayas_and_allied_ranges_NASA_Landsat_showing_the_eight_thousanders%2C_annotated_with_major_rivers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Himalayas_and_allied_ranges_NASA_Landsat_showing_the_eight_thousanders,_annotated_with_major_rivers.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "Public domain",
+      "artist": "NASA Landsat image",
+      "description": "Himalayas and allied ranges in NASA Landsat image showing the eight thousanders , annotated with major rivers"
+    },
+    null,
+    {
+      "ask": "wiki:Khumbu",
+      "title": "File:KarteKhumbu.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/KarteKhumbu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:KarteKhumbu.jpg",
+      "width": 1280,
+      "height": 1101,
+      "licence": "CC BY-SA 3.0",
+      "artist": "de:User:Uwe Gille",
+      "description": "Schematische Karte des Khumbu"
+    },
+    {
+      "ask": "wiki:Kathmandu",
+      "title": "File:Kathmandu-Durbar Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg/1280px-Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg",
+      "width": 1280,
+      "height": 792,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Gerd Eichmann",
+      "description": "Durbar Square, Kathmandu‎"
+    }
+  ]
+}
