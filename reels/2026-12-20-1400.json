@@ -1,0 +1,138 @@
+{
+  "category": "invention",
+  "title": "The boy who left his soda outside and invented the Popsicle",
+  "hook": "An eleven-year-old forgot his drink outside and invented the Popsicle.",
+  "headline": {
+    "top": "HE FORGOT A DRINK",
+    "bottom": "AND MADE HISTORY"
+  },
+  "summary": "In 1905 eleven-year-old Frank Epperson left soda water with a stick outside overnight, and it froze into the first Popsicle, which he patented in 1923.",
+  "music": "bed",
+  "sources": [
+    "Wikipedia, Ice pop: Frank Epperson, age eleven in 1905, left soda powder and water with a stirring stick on the porch; it froze overnight; his children called it Pop's 'sicle; patent 1923.",
+    "Encyclopaedia Britannica / Smithsonian accounts of the Popsicle's origin confirm Epperson's 1905 accident and 1923 patent."
+  ],
+  "lines": [
+    {
+      "text": "An eleven-year-old boy forgot his drink outside, and invented the Popsicle.",
+      "caps": "An *eleven-year-old | forgot his *drink, | invented the *Popsicle",
+      "image": {
+        "wiki": "Ice pop"
+      }
+    },
+    {
+      "text": "In nineteen oh five, in San Francisco, Frank Epperson mixed soda powder and water.",
+      "caps": "In *1905, | in San *Francisco, | Frank mixed *soda",
+      "image": {
+        "wiki": "San Francisco"
+      }
+    },
+    {
+      "text": "He left the cup on the porch with the stick inside.",
+      "caps": "He left the *cup | on the *porch",
+      "image": {
+        "search": "wooden porch house early 1900s California"
+      }
+    },
+    {
+      "text": "The night turned bitterly cold.",
+      "caps": "The night turned *bitterly | *cold",
+      "image": {
+        "search": "frost on glass winter night"
+      }
+    },
+    {
+      "text": "By morning the drink was frozen solid, and the stick made a perfect handle.",
+      "caps": "By *morning, | frozen *solid, | the *stick | a perfect *handle",
+      "image": {
+        "wiki": "Ice pop"
+      }
+    },
+    {
+      "text": "Years later he sold them as treats, and his own children called them Pop's 'sicle.",
+      "caps": "Years *later, | he *sold them, | kids said *Pop's 'sicle",
+      "image": {
+        "search": "Popsicle vintage advertisement"
+      }
+    },
+    {
+      "text": "He patented it in nineteen twenty-three. The name stayed, and so did the stick.",
+      "caps": "*Patented | in *1923. | The *name stayed, | so did the *stick",
+      "image": {
+        "search": "Popsicle patent Epperson 1923"
+      }
+    }
+  ],
+  "post": {
+    "caption": "One cold night, one forgotten cup, and a treat loved worldwide.\nWhat everyday thing do you think was invented by accident?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Ruth Hartnup from Vancouver, Canada, CC BY 2.0; Tuxyso, CC BY-SA 3.0; Shixart1985, CC BY 2.0; Badie, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#inventions",
+      "#popsicle",
+      "#didyouknow"
+    ],
+    "youtubeTitle": "A boy forgot his drink outside and invented the Popsicle #shorts",
+    "xText": "An eleven-year-old left soda on a porch in 1905. By morning, he had invented the Popsicle."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Ice pop",
+      "title": "File:Cucumber, elderflower and mint ice pop from Nicepops (18159920902).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Cucumber%2C_elderflower_and_mint_ice_pop_from_Nicepops_%2818159920902%29.jpg/1280px-Cucumber%2C_elderflower_and_mint_ice_pop_from_Nicepops_%2818159920902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cucumber,_elderflower_and_mint_ice_pop_from_Nicepops_(18159920902).jpg",
+      "width": 1280,
+      "height": 1597,
+      "licence": "CC BY 2.0",
+      "artist": "Ruth Hartnup from Vancouver, Canada",
+      "description": "Cucumber, elderflower and mint ice pop from Nicepops"
+    },
+    {
+      "ask": "search:San Francisco",
+      "title": "File:San Francisco Panorama from Twin Peaks 2013.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/San_Francisco_Panorama_from_Twin_Peaks_2013.jpg/1280px-San_Francisco_Panorama_from_Twin_Peaks_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Panorama_from_Twin_Peaks_2013.jpg",
+      "width": 1280,
+      "height": 149,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Tuxyso",
+      "description": "180° panoramic view over San Francisco photographed from Twin Peaks"
+    },
+    {
+      "ask": "search:wooden porch house",
+      "title": "File:Wooden house with porch and garden in countryside.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Wooden_house_with_porch_and_garden_in_countryside.jpg/1280px-Wooden_house_with_porch_and_garden_in_countryside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Wooden_house_with_porch_and_garden_in_countryside.jpg",
+      "width": 1280,
+      "height": 854,
+      "licence": "CC BY 2.0",
+      "artist": "Shixart1985",
+      "description": "A wooden house stands with a porch surrounded by flowers and green plants. The sun shines down on the house, and trees are visible in the background. The scene shows a quiet countryside."
+    },
+    {
+      "ask": "search:frost on glass winter night",
+      "title": "File:Winter in Astana.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Winter_in_Astana.JPG/1280px-Winter_in_Astana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Winter_in_Astana.JPG",
+      "width": 1280,
+      "height": 1711,
+      "licence": "Public domain",
+      "artist": "Badie",
+      "description": "Night frost in January 2006. Our grandparents recalled the Siberian winters of their childhood."
+    },
+    {
+      "ask": "wiki:Ice pop",
+      "title": "File:Cucumber, elderflower and mint ice pop from Nicepops (18159920902).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Cucumber%2C_elderflower_and_mint_ice_pop_from_Nicepops_%2818159920902%29.jpg/1280px-Cucumber%2C_elderflower_and_mint_ice_pop_from_Nicepops_%2818159920902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cucumber,_elderflower_and_mint_ice_pop_from_Nicepops_(18159920902).jpg",
+      "width": 1280,
+      "height": 1597,
+      "licence": "CC BY 2.0",
+      "artist": "Ruth Hartnup from Vancouver, Canada",
+      "description": "Cucumber, elderflower and mint ice pop from Nicepops"
+    },
+    null,
+    null
+  ]
+}
