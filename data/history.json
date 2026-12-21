@@ -712,5 +712,12 @@
     "category": "mystery",
     "summary": "Kryptos, a sculpture at CIA headquarters, carries four coded messages; three were solved but the last 97 characters remain unread.",
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-22-0900",
+    "title": "The emperor whose words India forgot how to read",
+    "category": "ancient",
+    "summary": "Ashoka's stone edicts became unreadable for centuries, baffling even a Delhi sultan's scholars, until James Prinsep deciphered the script in 1837.",
+    "status": "rendered"
   }
 ]
