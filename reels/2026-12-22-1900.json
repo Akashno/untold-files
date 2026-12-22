@@ -1,0 +1,146 @@
+{
+  "title": "The pilot who was sucked halfway out of his plane and lived",
+  "category": "disaster",
+  "hook": "A pilot was sucked halfway out of his plane and survived",
+  "headline": {
+    "top": "HALF OUTSIDE",
+    "bottom": "THE PLANE!"
+  },
+  "summary": "In 1990 Captain Tim Lancaster was pulled halfway out of British Airways Flight 5390 when a windscreen fitted with undersized bolts blew out, yet he survived and flew again.",
+  "music": "tension",
+  "sources": [
+    "UK Air Accidents Investigation Branch, Report 1/92: 10 June 1990, windscreen blew out on climb; 84 of 90 bolts 0.026 in under diameter; fitted on night shift",
+    "FAA Lessons Learned, BAC 1-11 G-BJRT: Birmingham to Malaga, commander partly drawn out, held by cabin crew, co-pilot landed at Southampton",
+    "Wikipedia, British Airways Flight 5390: Captain Tim Lancaster survived and returned to work within five months; steward Nigel Ogden held him"
+  ],
+  "lines": [
+    {
+      "text": "A pilot was sucked halfway out of his plane, and lived.",
+      "caps": "A *pilot was | sucked *halfway out | of his *plane, | and *lived.",
+      "image": {
+        "wiki": "British Airways Flight 5390"
+      }
+    },
+    {
+      "text": "In nineteen ninety, his jet was climbing toward Spain,",
+      "caps": "In *1990, | his *jet was | climbing toward *Spain,",
+      "image": {
+        "wiki": "BAC One-Eleven"
+      }
+    },
+    {
+      "text": "when the window in front of Captain Tim Lancaster blew out.",
+      "caps": "when the *window | in *front of | Captain Tim *Lancaster | *blew out.",
+      "image": {
+        "search": "BAC One-Eleven cockpit"
+      }
+    },
+    {
+      "text": "A flight attendant grabbed his legs and held on,",
+      "caps": "A flight *attendant | grabbed his *legs | and *held on,"
+    },
+    {
+      "text": "though the crew feared he was already dead.",
+      "caps": "though the *crew | *feared he was | already *dead."
+    },
+    {
+      "text": "But his co-pilot landed safely, with Lancaster still hanging outside.",
+      "caps": "But his *co-pilot | landed *safely, | with *Lancaster | still hanging *outside.",
+      "image": {
+        "wiki": "Southampton Airport"
+      }
+    },
+    {
+      "text": "The cause? A new window, held by the wrong bolts,",
+      "caps": "The *cause? | A new *window, | *held by the | wrong *bolts,",
+      "image": {
+        "wiki": "Screw"
+      }
+    },
+    {
+      "text": "most about two thirds of a millimetre too thin.",
+      "caps": "most about *two thirds | of a *millimetre | too *thin."
+    },
+    {
+      "text": "And Lancaster was flying again within five months.",
+      "caps": "And *Lancaster | was *flying again | within *5 months.",
+      "image": {
+        "wiki": "British Airways Flight 5390"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A tiny mistake with some bolts, and a captain ended up outside his own cockpit.\nWould you have been able to hold on to him?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Rob Hodgkins, CC BY-SA 2.0; Aero Icarus from Zürich, Switzerland, CC BY-SA 2.0; allen watkin from London, UK, CC BY-SA 2.0; Chris Downer, CC BY-SA 2.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#truestory",
+      "#aviation",
+      "#disaster",
+      "#history",
+      "#survival"
+    ],
+    "youtubeTitle": "This pilot was sucked halfway out of his plane, and lived #shorts",
+    "xText": "Bolts less than a millimetre too thin. A captain halfway out of his plane. And he lived."
+  },
+  "photos": [
+    {
+      "ask": "wiki:British Airways Flight 5390",
+      "title": "File:G-BJRT BAC1-11 B.A. BHX 15-07-89 (25566356266).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/G-BJRT_BAC1-11_B.A._BHX_15-07-89_%2825566356266%29.jpg/1280px-G-BJRT_BAC1-11_B.A._BHX_15-07-89_%2825566356266%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:G-BJRT_BAC1-11_B.A._BHX_15-07-89_(25566356266).jpg",
+      "width": 1280,
+      "height": 811,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Rob Hodgkins",
+      "description": "G-BJRT BAC1-11-500 British Airways Birmingham 15-07-1989"
+    },
+    {
+      "ask": "wiki:BAC One-Eleven",
+      "title": "File:TAROM BAC 1-11-500; YR-BCI@ZRH;02.10.1995 (8353902456).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/TAROM_BAC_1-11-500%3B_YR-BCI%40ZRH%3B02.10.1995_%288353902456%29.jpg/1280px-TAROM_BAC_1-11-500%3B_YR-BCI%40ZRH%3B02.10.1995_%288353902456%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:TAROM_BAC_1-11-500;_YR-BCI@ZRH;02.10.1995_(8353902456).jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Aero Icarus from Zürich, Switzerland",
+      "description": "TAROM BAC 1-11-500; YR-BCI@ZRH;02.10.1995"
+    },
+    {
+      "ask": "search:BAC One-Eleven cockpit",
+      "title": "File:BAC One-Eleven cockpit.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/BAC_One-Eleven_cockpit.jpg/1280px-BAC_One-Eleven_cockpit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:BAC_One-Eleven_cockpit.jpg",
+      "width": 1280,
+      "height": 1506,
+      "licence": "CC BY-SA 2.0",
+      "artist": "allen watkin from London, UK",
+      "description": "Brooklands Oct 2007"
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:Southampton Airport",
+      "title": "File:Southampton, the main airport terminal - geograph.org.uk - 3887291.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Southampton%2C_the_main_airport_terminal_-_geograph.org.uk_-_3887291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Southampton,_the_main_airport_terminal_-_geograph.org.uk_-_3887291.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Chris Downer",
+      "description": "Southampton: the main airport terminal"
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:British Airways Flight 5390",
+      "title": "File:G-BJRT BAC1-11 B.A. BHX 15-07-89 (25566356266).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/G-BJRT_BAC1-11_B.A._BHX_15-07-89_%2825566356266%29.jpg/1280px-G-BJRT_BAC1-11_B.A._BHX_15-07-89_%2825566356266%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:G-BJRT_BAC1-11_B.A._BHX_15-07-89_(25566356266).jpg",
+      "width": 1280,
+      "height": 811,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Rob Hodgkins",
+      "description": "G-BJRT BAC1-11-500 British Airways Birmingham 15-07-1989"
+    }
+  ]
+}
