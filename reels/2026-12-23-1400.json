@@ -1,0 +1,157 @@
+{
+  "title": "The prisoner whose punishment cell saved him from a volcano",
+  "category": "survival",
+  "hook": "A jail cell saved a man from a deadly volcano",
+  "headline": {
+    "top": "A JAIL CELL",
+    "bottom": "BEAT A VOLCANO"
+  },
+  "summary": "Ludger Sylbaris, locked in a stone punishment cell in Saint-Pierre, survived the 1902 eruption of Mount Pelée that killed about 28,000 people, and later toured with a circus.",
+  "music": "tension",
+  "sources": [
+    "Encyclopaedia Britannica, 'Mount Pelée': the 8 May 1902 eruption destroyed Saint-Pierre on Martinique, killing about 28,000; a prisoner in a cell was among the very few survivors",
+    "Wikipedia, 'Ludger Sylbaris': held in solitary confinement in a thick-walled cell, badly burned, rescued days later, pardoned, toured with the Barnum & Bailey Circus",
+    "Smithsonian Institution Global Volcanism Program, 'Pelée': 1902 pyroclastic flows destroyed the city of St. Pierre"
+  ],
+  "lines": [
+    {
+      "text": "A jail cell saved this man from a deadly volcano.",
+      "caps": "A *jail cell | *saved this man | from a deadly *volcano",
+      "image": {
+        "wiki": "Ludger Sylbaris"
+      }
+    },
+    {
+      "text": "In nineteen-oh-two, on the island of Martinique,",
+      "caps": "In *1902, | on the *island | of *Martinique",
+      "image": {
+        "wiki": "Saint-Pierre, Martinique"
+      }
+    },
+    {
+      "text": "Ludger Sylbaris was locked up alone as punishment.",
+      "caps": "*Ludger Sylbaris | was locked up *alone | as *punishment"
+    },
+    {
+      "text": "His cell had thick stone walls and barely any opening.",
+      "caps": "His *cell had | thick *stone walls | and barely any *opening",
+      "image": {
+        "search": "cachot de Cyparis Saint-Pierre Martinique"
+      }
+    },
+    {
+      "text": "Then Mount Pelée erupted, and burning gas swept the city.",
+      "caps": "Then Mount *Pelée erupted, | and burning *gas | swept the *city",
+      "image": {
+        "wiki": "Mount Pelée"
+      }
+    },
+    {
+      "text": "Around twenty-eight thousand people died.",
+      "caps": "Around *28,000 | people *died",
+      "image": {
+        "wiki": "1902 eruption of Mount Pelée"
+      }
+    },
+    {
+      "text": "He was badly burned, but those walls kept him alive,",
+      "caps": "He was badly *burned, | but those *walls | kept him *alive,",
+      "image": {
+        "search": "cachot de Cyparis Saint-Pierre Martinique"
+      }
+    },
+    {
+      "text": "until rescuers heard him days later.",
+      "caps": "until *rescuers heard him | days *later"
+    },
+    {
+      "text": "He was pardoned and joined a circus,",
+      "caps": "He was *pardoned | and joined a *circus,",
+      "image": {
+        "search": "Barnum and Bailey circus poster"
+      }
+    },
+    {
+      "text": "and the punishment meant to lock him away had saved his life.",
+      "caps": "and the *punishment | meant to *lock him away | had saved his *life",
+      "image": {
+        "wiki": "Ludger Sylbaris"
+      }
+    }
+  ],
+  "post": {
+    "caption": "His punishment turned out to be the safest room in the city.\nWas it pure luck, or something more? Tell us what you think.\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Shroedingerskat, CC BY-SA 4.0; lb:user:Zinneke, CC BY-SA 4.0; Rehcral, CC BY-SA 4.0; Internet Archive Book Images, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#survival",
+      "#volcano",
+      "#martinique"
+    ],
+    "youtubeTitle": "A jail cell saved this man from a deadly volcano #shorts",
+    "xText": "He was locked in a stone cell as punishment. Then a volcano destroyed the city, and that cell kept him alive."
+  },
+  "photos": [
+    {
+      "ask": "search:Ludger Sylbaris",
+      "title": "File:Remains of the cell where Ludger Sylbaris survived the eruption..jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Remains_of_the_cell_where_Ludger_Sylbaris_survived_the_eruption..jpg/1280px-Remains_of_the_cell_where_Ludger_Sylbaris_survived_the_eruption..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Remains_of_the_cell_where_Ludger_Sylbaris_survived_the_eruption..jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Shroedingerskat",
+      "description": "The cell is notable for being a separate building, probably in the cellarof the main prison. Note there are technically no windows, but it appears the original door covered both openings."
+    },
+    {
+      "ask": "wiki:Saint-Pierre, Martinique",
+      "title": "File:Saint-Pierre (Martinique) avec Montage Pelée.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Saint-Pierre_%28Martinique%29_avec_Montage_Pel%C3%A9e.JPG/1280px-Saint-Pierre_%28Martinique%29_avec_Montage_Pel%C3%A9e.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Saint-Pierre_(Martinique)_avec_Montage_Pel%C3%A9e.JPG",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 4.0",
+      "artist": "lb:user:Zinneke",
+      "description": "Saint-Pierre (Martinique), with Montagne Pelée"
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:Mount Pelée",
+      "title": "File:Ville de Saint-Pierre.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ville_de_Saint-Pierre.jpg/1280px-Ville_de_Saint-Pierre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Ville_de_Saint-Pierre.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Rehcral",
+      "description": "Pelée Mountain, Saint-Pierre, Martinique"
+    },
+    {
+      "ask": "wiki:1902 eruption of Mount Pelée",
+      "title": "File:The National geographic magazine (1902) (14595295848).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/The_National_geographic_magazine_%281902%29_%2814595295848%29.jpg/1280px-The_National_geographic_magazine_%281902%29_%2814595295848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:The_National_geographic_magazine_(1902)_(14595295848).jpg",
+      "width": 1280,
+      "height": 2021,
+      "licence": "Public domain",
+      "artist": "Internet Archive Book Images",
+      "description": "Identifier : nationalgeograp131902nati ( find matches ) Title : The National geographic magazine Year : 1888 ( 1880s ) Authors : National Geographic Society (U.S.) Subjects : Geography Publisher : Was"
+    },
+    null,
+    null,
+    null,
+    {
+      "ask": "search:Ludger Sylbaris",
+      "title": "File:Remains of the cell where Ludger Sylbaris survived the eruption..jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Remains_of_the_cell_where_Ludger_Sylbaris_survived_the_eruption..jpg/1280px-Remains_of_the_cell_where_Ludger_Sylbaris_survived_the_eruption..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Remains_of_the_cell_where_Ludger_Sylbaris_survived_the_eruption..jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Shroedingerskat",
+      "description": "The cell is notable for being a separate building, probably in the cellarof the main prison. Note there are technically no windows, but it appears the original door covered both openings."
+    }
+  ]
+}
