@@ -1,0 +1,155 @@
+{
+  "title": "The Himalayan lake of skeletons that DNA made even stranger",
+  "category": "mystery",
+  "hook": "A small Himalayan lake holds hundreds of human skeletons",
+  "headline": {
+    "top": "A LAKE FULL OF",
+    "bottom": "SKELETONS"
+  },
+  "summary": "Hundreds of skeletons lie at Roopkund lake in India, and DNA showed they were not one group lost at once but people who died about a thousand years apart, some with eastern Mediterranean ancestry.",
+  "music": "tension",
+  "sources": [
+    "Harney et al., 'Ancient DNA from the skeletons of Roopkund Lake', Nature Communications, 2019: South Asian group c. 7th-10th century; eastern Mediterranean-related group c. 1800",
+    "Wikipedia, 'Roopkund': Himalayan lake in Uttarakhand with hundreds of skeletons; reported by ranger H. K. Madhwal in 1942; hailstorm theory",
+    "Smithsonian Magazine, 2019 report on the Roopkund DNA study: deaths were not one event; why the groups were there is unknown"
+  ],
+  "lines": [
+    {
+      "text": "A small lake in the Himalayas holds hundreds of human skeletons.",
+      "caps": "A small *lake | in the *Himalayas | holds *hundreds | of human *skeletons",
+      "image": {
+        "wiki": "Roopkund"
+      }
+    },
+    {
+      "text": "It's Roopkund, in India, reported by a forest ranger in nineteen forty-two.",
+      "caps": "It's *Roopkund, | in *India, | *reported by a | forest *ranger | in *1942",
+      "image": {
+        "search": "Roopkund lake Uttarakhand"
+      }
+    },
+    {
+      "text": "Many thought they all died together, in one terrible hailstorm.",
+      "caps": "Many *thought | they all died *together, | in one *terrible | *hailstorm",
+      "image": {
+        "wiki": "Hail"
+      }
+    },
+    {
+      "text": "Then their DNA was tested.",
+      "caps": "Then their *DNA | was *tested",
+      "image": {
+        "wiki": "DNA sequencer"
+      }
+    },
+    {
+      "text": "Some were South Asians who died over a thousand years ago,",
+      "caps": "*Some were | South *Asians | who *died over | a *thousand years ago,",
+      "image": {
+        "search": "Roopkund skeletons"
+      }
+    },
+    {
+      "text": "but others died just two hundred years ago,",
+      "caps": "but *others died | just *200 | years *ago,"
+    },
+    {
+      "text": "and their ancestry pointed far away, towards Greece.",
+      "caps": "and their *ancestry | pointed far *away, | towards *Greece",
+      "image": {
+        "wiki": "Crete"
+      }
+    },
+    {
+      "text": "What brought them to this lake, nobody knows.",
+      "caps": "What *brought them | to this *lake, | *nobody knows",
+      "image": {
+        "wiki": "Trishul (mountain)"
+      }
+    }
+  ],
+  "post": {
+    "caption": "One icy lake, hundreds of skeletons, and people who died about a thousand years apart.\nWhat do you think brought them there?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Schwiki, CC BY-SA 4.0; Shubhamrathod15, CC BY-SA 4.0; nssl0001, National Severe Storms Laboratory (NSSL) Collection, public domain; Schwiki, CC BY-SA 4.0; ISS Expedition 28 crew, public domain; Harshit SR, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#mystery",
+      "#roopkund",
+      "#himalayas",
+      "#indianhistory",
+      "#history",
+      "#truestory"
+    ],
+    "youtubeTitle": "This Himalayan lake holds hundreds of human skeletons #shorts",
+    "xText": "A Himalayan lake is full of skeletons. DNA showed they did not all die together. Not even in the same millennium."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Roopkund",
+      "title": "File:Roopkund Lake.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Roopkund_Lake.jpg/1280px-Roopkund_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Roopkund_Lake.jpg",
+      "width": 1280,
+      "height": 857,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Schwiki",
+      "description": "The roopkund lake in August2014"
+    },
+    {
+      "ask": "search:Roopkund lake Uttarakhand",
+      "title": "File:Roopkund - The Mystery Lake.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Roopkund_-_The_Mystery_Lake.jpg/1280px-Roopkund_-_The_Mystery_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Roopkund_-_The_Mystery_Lake.jpg",
+      "width": 1280,
+      "height": 851,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Shubhamrathod15",
+      "description": "Roopkund is a picturesque tourist destination and one of the important places for trekking in Chamoli District, Himalayas; Uttarakhand, India"
+    },
+    {
+      "ask": "wiki:Hail",
+      "title": "File:Granizo.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Granizo.jpg/1280px-Granizo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Granizo.jpg",
+      "width": 1280,
+      "height": 829,
+      "licence": "Public domain",
+      "artist": "nssl0001, National Severe Storms Laboratory (NSSL) Collection",
+      "description": "Aggregate hailstone. Large hailstone with smaller stones visible. Ruler shows radius of this remarkable hail stone. Diameter is approximately 6 cm, in contradiction to the text on the source page whic"
+    },
+    null,
+    {
+      "ask": "search:Roopkund skeletons",
+      "title": "File:Human Skeletons in Roopkund Lake.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Human_Skeletons_in_Roopkund_Lake.jpg/1280px-Human_Skeletons_in_Roopkund_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Human_Skeletons_in_Roopkund_Lake.jpg",
+      "width": 1280,
+      "height": 896,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Schwiki",
+      "description": "Human Skeletons in Roopkund Lake"
+    },
+    null,
+    {
+      "ask": "wiki:Crete",
+      "title": "File:Island of Crete, Greece.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Island_of_Crete%2C_Greece.JPG/1280px-Island_of_Crete%2C_Greece.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Island_of_Crete,_Greece.JPG",
+      "width": 1280,
+      "height": 852,
+      "licence": "Public domain",
+      "artist": "ISS Expedition 28 crew",
+      "description": "The western and central parts of Crete appear surrounded by quicksilver in this astronaut photograph taken from the International Space Station . This phenomenon is known as sunglint , caused by light"
+    },
+    {
+      "ask": "search:Trishul (mountain)",
+      "title": "File:Trishul Peak in the Golden Hour.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Trishul_Peak_in_the_Golden_Hour.jpg/1280px-Trishul_Peak_in_the_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Trishul_Peak_in_the_Golden_Hour.jpg",
+      "width": 1280,
+      "height": 855,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Harshit SR",
+      "description": "Trishul (English Translation: Trident) is a 7,120 meter high mountain peak in Uttarakhand state of India."
+    }
+  ]
+}
