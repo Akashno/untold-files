@@ -1,0 +1,152 @@
+{
+  "title": "The pharaoh's tomb builders who went on strike",
+  "category": "ancient",
+  "hook": "Pharaoh's tomb builders went on strike and won",
+  "headline": {
+    "top": "PHARAOH'S WORKERS",
+    "bottom": "WENT ON STRIKE!"
+  },
+  "summary": "Unpaid craftsmen who built royal tombs under Ramesses III stopped work, staged sit-ins and got their grain rations, in the oldest recorded strike.",
+  "music": "bed",
+  "sources": [
+    "Encyclopaedia / World History Encyclopedia, 'The First Labor Strike in History': under Ramesses III, Deir el-Medina workers struck over late grain rations, sat at royal temples, were offered pastries, and were paid",
+    "Wikipedia, 'Deir el-Medina': village of royal tomb builders; strikes in year 29 of Ramesses III recorded on the Turin Strike Papyrus",
+    "Museo Egizio, Turin: holds the Strike Papyrus, a scribe's record of the workers' protests, over 3,000 years old"
+  ],
+  "lines": [
+    {
+      "text": "Pharaoh's tomb builders went on strike, and they won.",
+      "caps": "*Pharaoh's tomb builders | went on *strike, | and they *won.",
+      "image": {
+        "wiki": "Ramesses III"
+      }
+    },
+    {
+      "text": "This was Egypt, over three thousand years ago.",
+      "caps": "This was *Egypt, | over *3,000 years ago.",
+      "image": {
+        "wiki": "Deir el-Medina"
+      }
+    },
+    {
+      "text": "The workers were paid in grain, but it stopped arriving on time.",
+      "caps": "The *workers | were paid in *grain, | but it *stopped | arriving on *time.",
+      "image": {
+        "search": "Tomb of Menna grain harvest painting"
+      }
+    },
+    {
+      "text": "So they dropped their tools, marched to a royal temple,",
+      "caps": "So they *dropped | their *tools, | *marched to | a royal *temple,",
+      "image": {
+        "wiki": "Ramesseum"
+      }
+    },
+    {
+      "text": "and sat down, saying they were hungry.",
+      "caps": "and *sat down, | *saying they | were *hungry."
+    },
+    {
+      "text": "Officials sent pastries, but the men wanted their full rations.",
+      "caps": "Officials sent *pastries, | *but the men | *wanted their | full *rations.",
+      "image": {
+        "search": "ancient Egyptian bread loaves museum"
+      }
+    },
+    {
+      "text": "They kept protesting until the grain was paid.",
+      "caps": "They kept *protesting | *until the grain | was *paid.",
+      "image": {
+        "search": "ancient Egyptian granary model Meketre"
+      }
+    },
+    {
+      "text": "And when it came late again, they walked out again.",
+      "caps": "And *when it came | *late again, | they *walked out | *again.",
+      "image": {
+        "wiki": "Valley of the Kings"
+      }
+    },
+    {
+      "text": "A scribe wrote it down: the oldest strike on record.",
+      "caps": "A *scribe | *wrote it down: | the *oldest strike | on *record.",
+      "image": {
+        "search": "Turin Strike Papyrus"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The men who built royal tombs once told Pharaoh's officials: no food, no work.\nWould you have dared to sit down and protest?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Asavaa, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Steve F-E-Cameron, CC BY 3.0; Unknown, public domain; Fotograf/Photographer: Peter J. Bubenik (1995), CC BY-SA 2.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#ancientegypt",
+      "#truestory",
+      "#egypt",
+      "#pharaoh"
+    ],
+    "youtubeTitle": "Pharaoh's tomb builders went on strike, and won #shorts",
+    "xText": "Over 3,000 years ago, Pharaoh's tomb builders stopped work because their pay was late. And they got it."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Ramesses III",
+      "title": "File:KhonsuTemple-Karnak-RamessesIII-2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/KhonsuTemple-Karnak-RamessesIII-2.jpg/1280px-KhonsuTemple-Karnak-RamessesIII-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:KhonsuTemple-Karnak-RamessesIII-2.jpg",
+      "width": 1280,
+      "height": 1706,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Asavaa",
+      "description": "Relief from the Sanctuary of Khonsu Temple depicting Rameses III (detail)"
+    },
+    {
+      "ask": "wiki:Deir el-Medina",
+      "title": "File:Deir el-Medina, Luxor, Egipto, 2022-04-03, DD 18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Deir_el-Medina%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_18.jpg/1280px-Deir_el-Medina%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Deir_el-Medina,_Luxor,_Egipto,_2022-04-03,_DD_18.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Diego Delso",
+      "description": "Deir el-Medina, Luxor, Egypt"
+    },
+    null,
+    {
+      "ask": "wiki:Ramesseum",
+      "title": "File:SFEC AEH -ThebesNecropolis-2010-RamsesII-021.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/SFEC_AEH_-ThebesNecropolis-2010-RamsesII-021.jpg/1280px-SFEC_AEH_-ThebesNecropolis-2010-RamsesII-021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:SFEC_AEH_-ThebesNecropolis-2010-RamsesII-021.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY 3.0",
+      "artist": "Steve F-E-Cameron",
+      "description": "The Ramesseum in aerial view"
+    },
+    null,
+    null,
+    {
+      "ask": "search:ancient Egyptian granary model Meketre",
+      "title": "File:Scribe statuettes from a model of a granary from Meketre's tomb MET DT234924.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Scribe_statuettes_from_a_model_of_a_granary_from_Meketre%27s_tomb_MET_DT234924.jpg/1280px-Scribe_statuettes_from_a_model_of_a_granary_from_Meketre%27s_tomb_MET_DT234924.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Scribe_statuettes_from_a_model_of_a_granary_from_Meketre%27s_tomb_MET_DT234924.jpg",
+      "width": 1280,
+      "height": 1024,
+      "licence": "CC0",
+      "artist": "Unknown",
+      "description": "Granary, Meketre"
+    },
+    {
+      "ask": "wiki:Valley of the Kings",
+      "title": "File:Luxor, Tal der Könige (1995, 860x605).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Luxor%2C_Tal_der_K%C3%B6nige_%281995%2C_860x605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Luxor,_Tal_der_K%C3%B6nige_(1995,_860x605).jpg",
+      "width": 1280,
+      "height": 900,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Fotograf/Photographer: Peter J. Bubenik (1995)",
+      "description": "Luxor (Egypt): Valley of the Kings"
+    },
+    null
+  ]
+}

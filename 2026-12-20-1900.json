@@ -1,0 +1,140 @@
+{
+  "category": "survival",
+  "title": "The fisherman who drifted across the Pacific for 438 days",
+  "hook": "A fisherman drifted across the Pacific for 438 days.",
+  "headline": {
+    "top": "HE DRIFTED",
+    "bottom": "438 DAYS AT SEA"
+  },
+  "summary": "Salvador Alvarenga left Mexico for a short fishing trip in 2012, was blown out to sea, and washed up in the Marshall Islands 438 days later.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: José Salvador Alvarenga - left Mexico December 2012, drifted 438 days, found on Ebon Atoll, Marshall Islands, January 2014; companion Ezequiel Córdoba died",
+    "BBC News, February 2014: Marshall Islands castaway reports survival on rainwater, fish and birds"
+  ],
+  "lines": [
+    {
+      "text": "A fisherman drifted across the Pacific for four hundred thirty-eight days.",
+      "caps": "A *fisherman | drifted across the *Pacific | for *438 days",
+      "image": {
+        "wiki": "Pacific Ocean"
+      }
+    },
+    {
+      "text": "In twenty twelve, Salvador Alvarenga left Mexico for a short fishing trip.",
+      "caps": "In *2012, | Salvador *Alvarenga | left *Mexico | for a short *trip",
+      "image": {
+        "wiki": "Chiapas"
+      }
+    },
+    {
+      "text": "A storm killed his engine, and the current pulled him out to sea.",
+      "caps": "A *storm | killed his *engine, | and the *current | pulled him *out",
+      "image": {
+        "wiki": "Outboard motor"
+      }
+    },
+    {
+      "text": "He drank rain and ate raw fish and birds.",
+      "caps": "He drank *rain | and ate *raw fish | and *birds",
+      "image": {
+        "wiki": "Rain"
+      }
+    },
+    {
+      "text": "His young crewmate died, and he was alone.",
+      "caps": "His *crewmate died, | and he was *alone"
+    },
+    {
+      "text": "He drifted for over a year, across thousands of kilometres.",
+      "caps": "He drifted for over a *year, | across *thousands | of *kilometres",
+      "image": {
+        "search": "Pacific Ocean open sea horizon"
+      }
+    },
+    {
+      "text": "Then he saw a tiny island, and swam ashore.",
+      "caps": "Then he saw a *tiny island, | and *swam ashore",
+      "image": {
+        "wiki": "Ebon Atoll"
+      }
+    },
+    {
+      "text": "A one-day trip had become the longest drift on record.",
+      "caps": "A *one-day trip | became the *longest | *drift"
+    }
+  ],
+  "post": {
+    "caption": "He left for one day of fishing and reached land 438 days later.\nCould you have survived a single month out there?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (ISS Expedition 34 Crew Image Science &amp; Analysis Laboratory, NASA Johnson Spa, public domain; Thelmadatter, CC BY-SA 3.0; Outboard_motor_drawing.JPG : Dusty.crockett ( talk ). Original uploader was Dust, CC BY-SA 3.0; W.carter, public domain; NASA, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#survival",
+      "#truestory",
+      "#history",
+      "#ocean",
+      "#castaway"
+    ],
+    "youtubeTitle": "A fisherman drifted across the Pacific for 438 days #shorts",
+    "xText": "He left for a one-day fishing trip. He came ashore 438 days later, thousands of kilometres away."
+  },
+  "photos": [
+    {
+      "ask": "search:Pacific Ocean",
+      "title": "File:ISS034E016601 - Stratocumulus Clouds - Pacific Ocean.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg/1280px-ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg",
+      "width": 1280,
+      "height": 852,
+      "licence": "Public domain",
+      "artist": "ISS Expedition 34 Crew Image Science &amp; Analysis Laboratory, NASA Johnson Spa",
+      "description": "Stratocumulus clouds above the northwestern Pacific Ocean, about 460 miles east of northern Honshu, Japan. This is a descending pass with a panoramic view looking southeast in late afternoon light wit"
+    },
+    {
+      "ask": "wiki:Chiapas",
+      "title": "File:UsumacintaYaxchilan16.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/UsumacintaYaxchilan16.JPG/1280px-UsumacintaYaxchilan16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:UsumacintaYaxchilan16.JPG",
+      "width": 1280,
+      "height": 842,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Thelmadatter",
+      "description": "Usumacinta River near Yaxchilan with Chiapas to the left and Guatemala to the right"
+    },
+    {
+      "ask": "wiki:Outboard motor",
+      "title": "File:Outboard diagram-01.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Outboard_diagram-01.svg/1280px-Outboard_diagram-01.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Outboard_diagram-01.svg",
+      "width": 1280,
+      "height": 905,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Outboard_motor_drawing.JPG : Dusty.crockett ( talk ). Original uploader was Dust",
+      "description": "Basic parts of an outboard motor"
+    },
+    {
+      "ask": "wiki:Rain",
+      "title": "File:Hard rain on a roof.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hard_rain_on_a_roof.jpg/1280px-Hard_rain_on_a_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg",
+      "width": 1280,
+      "height": 832,
+      "licence": "CC0",
+      "artist": "W.carter",
+      "description": "Hard rain on a roof covered with felt and tar paper in Gåseberg, Lysekil Municipality, Sweden. Original version. The yellowish dots on the roof are lichen."
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:Ebon Atoll",
+      "title": "File:EbonAtoll.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/EbonAtoll.jpg/1280px-EbonAtoll.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:EbonAtoll.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "Public domain",
+      "artist": "NASA",
+      "description": "Ebon Atoll, Marshall Islands"
+    },
+    null
+  ]
+}

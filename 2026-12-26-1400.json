@@ -1,0 +1,154 @@
+{
+  "title": "The day the RAF dropped a spare leg over enemy land",
+  "category": "war",
+  "hook": "Britain parachuted a spare leg to its captured pilot.",
+  "headline": {
+    "top": "BRITAIN DROPPED",
+    "bottom": "A SPARE LEG!"
+  },
+  "summary": "Douglas Bader, a pilot with two artificial legs, was captured in 1941, received a replacement leg by RAF parachute, and kept trying to escape.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia, 'Douglas Bader': lost both legs in 1931; bailed out over France in August 1941 leaving an artificial leg; Germans offered safe passage; RAF dropped a leg on a bombing mission; bedsheet escape; Germans threatened to take his legs",
+    "Encyclopaedia Britannica, 'Sir Douglas Bader': legless RAF fighter pilot, captured 1941, repeated escape attempts, held at Colditz until 1945",
+    "RAF Museum, Douglas Bader biography: replacement leg parachuted by the RAF after his capture in 1941"
+  ],
+  "lines": [
+    {
+      "text": "Britain once parachuted a spare leg to a pilot in enemy hands.",
+      "caps": "Britain once *parachuted | a spare *leg | to a *captured pilot",
+      "image": {
+        "wiki": "Douglas Bader"
+      }
+    },
+    {
+      "text": "In nineteen forty-one, Douglas Bader, a pilot with two artificial legs,",
+      "caps": "In *1941, | Douglas *Bader, | a *pilot with | two *artificial legs,"
+    },
+    {
+      "text": "bailed out over France and left one of them behind in his plane.",
+      "caps": "*bailed out | over *France | and left *one | in his *plane",
+      "image": {
+        "wiki": "Supermarine Spitfire"
+      }
+    },
+    {
+      "text": "His German captors offered safe passage for a new one.",
+      "caps": "His German *captors | offered *safe passage | for a *new one",
+      "image": {
+        "wiki": "Adolf Galland"
+      }
+    },
+    {
+      "text": "But Britain dropped it during a bombing raid instead.",
+      "caps": "But Britain *dropped it | during a *bombing raid | *instead",
+      "image": {
+        "wiki": "Bristol Blenheim"
+      }
+    },
+    {
+      "text": "Then Bader knotted bedsheets together and climbed out a hospital window.",
+      "caps": "Then Bader *knotted | *bedsheets together | and *climbed out | a hospital *window",
+      "image": {
+        "wiki": "Saint-Omer"
+      }
+    },
+    {
+      "text": "He was caught, but tried escaping again and again,",
+      "caps": "He was *caught, | but tried *escaping | *again and again,",
+      "image": {
+        "wiki": "Stalag Luft III"
+      }
+    },
+    {
+      "text": "until the Germans threatened to take away his legs.",
+      "caps": "until the *Germans | *threatened to take | away his *legs",
+      "image": {
+        "wiki": "Douglas Bader"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A captured pilot, a missing leg, and one very unusual air delivery.\nWould you have tried to escape after that?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Ragge Strand, CC BY 4.0; Airwolfhound, CC BY-SA 2.0; Airwolfhound from Hertfordshire, UK, CC BY-SA 2.0; JackyM59, CC BY-SA 4.0; This image was improved or created by the Wikigraphists of the Graphic Lab (fr)., CC BY-SA 3.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#ww2",
+      "#aviation",
+      "#DouglasBader"
+    ],
+    "youtubeTitle": "Britain parachuted a spare leg to its captured pilot #shorts",
+    "xText": "In 1941, the RAF parachuted a spare leg to its own captured pilot. Then he kept trying to escape."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Douglas Bader",
+      "title": "File:Douglas Bader 1955.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Douglas_Bader_1955.jpg/1280px-Douglas_Bader_1955.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Douglas_Bader_1955.jpg",
+      "width": 1280,
+      "height": 1280,
+      "licence": "CC BY 4.0",
+      "artist": "Ragge Strand",
+      "description": "Group Captain (retired) Douglas Bader in 1955"
+    },
+    null,
+    {
+      "ask": "wiki:Supermarine Spitfire",
+      "title": "File:Spitfire - Season Premiere Airshow 2018 (cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg/1280px-Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Spitfire_-_Season_Premiere_Airshow_2018_(cropped).jpg",
+      "width": 1280,
+      "height": 930,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Airwolfhound",
+      "description": "Spitfire MH434 at the Shuttleworth Collection Season Premiere Airshow 2018"
+    },
+    null,
+    {
+      "ask": "wiki:Bristol Blenheim",
+      "title": "File:Blenheim - RIAT 2015 (19998104414).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Blenheim_-_RIAT_2015_%2819998104414%29.jpg/1280px-Blenheim_-_RIAT_2015_%2819998104414%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Blenheim_-_RIAT_2015_(19998104414).jpg",
+      "width": 1280,
+      "height": 808,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Airwolfhound from Hertfordshire, UK",
+      "description": "Blenheim - RIAT 2015"
+    },
+    {
+      "ask": "wiki:Saint-Omer",
+      "title": "File:Théâtre La Barcarolle (Le Moulin à Café) - Saint-Omer.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Th%C3%A9%C3%A2tre_La_Barcarolle_%28Le_Moulin_%C3%A0_Caf%C3%A9%29_-_Saint-Omer.jpg/1280px-Th%C3%A9%C3%A2tre_La_Barcarolle_%28Le_Moulin_%C3%A0_Caf%C3%A9%29_-_Saint-Omer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_La_Barcarolle_(Le_Moulin_%C3%A0_Caf%C3%A9)_-_Saint-Omer.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "JackyM59",
+      "description": "Théâtre La Barcarolle (Le Moulin à Café) de Saint-Omer"
+    },
+    {
+      "ask": "wiki:Stalag Luft III",
+      "title": "File:Model Stalag Luft III.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Model_Stalag_Luft_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Model_Stalag_Luft_III.jpg",
+      "width": 1280,
+      "height": 1130,
+      "licence": "CC BY-SA 3.0",
+      "artist": "This image was improved or created by the Wikigraphists of the Graphic Lab (fr).",
+      "description": "Model of the set used to film the movie \"The Great Escape.\" It is a smaller version of one compound of Stalag Luft III in Sagan, Poland. Scene of the \"Great Escape\" by allied POWs in March 1944."
+    },
+    {
+      "ask": "wiki:Douglas Bader",
+      "title": "File:Douglas Bader 1955.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Douglas_Bader_1955.jpg/1280px-Douglas_Bader_1955.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Douglas_Bader_1955.jpg",
+      "width": 1280,
+      "height": 1280,
+      "licence": "CC BY 4.0",
+      "artist": "Ragge Strand",
+      "description": "Group Captain (retired) Douglas Bader in 1955"
+    }
+  ]
+}

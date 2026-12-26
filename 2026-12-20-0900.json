@@ -1,0 +1,141 @@
+{
+  "title": "The bridge that tore itself apart in a gentle wind",
+  "category": "disaster",
+  "hook": "A bridge tore itself apart in a gentle wind",
+  "headline": {
+    "top": "A GENTLE WIND.",
+    "bottom": "A BRIDGE GONE."
+  },
+  "summary": "The Tacoma Narrows Bridge collapsed in 1940 in a wind of about 64 km/h because its slim solid deck fluttered like a wing; the only victim was a dog, and the film changed bridge design.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Tacoma Narrows Bridge (1940): opened July 1, 1940; collapsed November 7, 1940 in winds of about 40 mph; nicknamed Galloping Gertie; solid plate girder deck; aeroelastic flutter; only fatality Tubby the dog; Farquharson filmed it.",
+    "Wikipedia: Leon Moisseiff: design consultant of the bridge, favoured slender decks.",
+    "Washington State Department of Transportation / University of Washington Libraries archives on the Tacoma Narrows collapse and film."
+  ],
+  "lines": [
+    {
+      "text": "A bridge tore itself apart in a gentle wind.",
+      "caps": "A *bridge | tore itself *apart | in a gentle *wind",
+      "image": {
+        "wiki": "Tacoma Narrows Bridge (1940)"
+      }
+    },
+    {
+      "text": "In nineteen forty, a new bridge opened over Puget Sound.",
+      "caps": "In *1940, | a new *bridge opened | over *Puget Sound",
+      "image": {
+        "wiki": "Puget Sound"
+      }
+    },
+    {
+      "text": "Its slim deck saved money, but it bounced. People called it Galloping Gertie.",
+      "caps": "A slim *deck | saved *money, | but it *bounced | *Galloping Gertie",
+      "image": {
+        "wiki": "Leon Moisseiff"
+      }
+    },
+    {
+      "text": "On November seventh, a mild wind began twisting it.",
+      "caps": "*November 7, | a *mild wind | began *twisting",
+      "image": {
+        "wiki": "Tacoma, Washington"
+      }
+    },
+    {
+      "text": "The solid deck caught the wind like a wing.",
+      "caps": "A *solid deck | *caught the wind | like a *wing",
+      "image": {
+        "wiki": "Aeroelasticity"
+      }
+    },
+    {
+      "text": "Then the middle of the road fell into the water.",
+      "caps": "Then the *middle | *fell into | the *water",
+      "image": {
+        "wiki": "Tacoma Narrows Bridge"
+      }
+    },
+    {
+      "text": "Only a dog named Tubby was lost, and a professor filmed it all.",
+      "caps": "Only *Tubby | was *lost, | and it was *filmed"
+    },
+    {
+      "text": "That film taught engineers to test bridges in wind tunnels.",
+      "caps": "That *film | taught *engineers | to test in *wind tunnels"
+    }
+  ],
+  "post": {
+    "caption": "A bridge fell in a wind that was not even a storm, and its film still teaches engineers.\nWould you have driven across it?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (University of Washington Libraries Digital Collections, public domain; Copernicus Sentinel-2, ESA, CC BY-SA 3.0 igo; Reading Tom from Reading, UK, CC BY 2.0; Spicypepper999, public domain; Sounderbruce, CC BY-SA 3.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#disaster",
+      "#engineering",
+      "#tacomanarrows"
+    ],
+    "youtubeTitle": "A bridge tore itself apart in a gentle wind #shorts",
+    "xText": "In 1940 a bridge in Washington twisted itself to pieces in a mild wind. Its only victim was a dog."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Tacoma Narrows Bridge (1940)",
+      "title": "File:Opening day of the Tacoma Narrows Bridge, Tacoma, Washington.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Opening_day_of_the_Tacoma_Narrows_Bridge%2C_Tacoma%2C_Washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Opening_day_of_the_Tacoma_Narrows_Bridge,_Tacoma,_Washington.jpg",
+      "width": 1280,
+      "height": 1010,
+      "licence": "Public domain",
+      "artist": "University of Washington Libraries Digital Collections",
+      "description": "Opening day of the Tacoma Narrows Bridge, Tacoma, Washington, July 1, 1940 Photographer: Unknown Subjects (LCSH): Tacoma Narrows Bridge (Tacoma, Wash. : 1940) Bridges--Washington (State)--Tacoma Narro"
+    },
+    {
+      "ask": "wiki:Puget Sound",
+      "title": "File:Puget Sound by Sentinel-2, 2018-09-28 (small version).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Puget_Sound_by_Sentinel-2%2C_2018-09-28_%28small_version%29.jpg/1280px-Puget_Sound_by_Sentinel-2%2C_2018-09-28_%28small_version%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Puget_Sound_by_Sentinel-2,_2018-09-28_(small_version).jpg",
+      "width": 1280,
+      "height": 1763,
+      "licence": "CC BY-SA 3.0 igo",
+      "artist": "Copernicus Sentinel-2, ESA",
+      "description": "Date: 2018-09-28 Sensor: MSI on Sentinel-2A Resolution: 20m (Downsampled) RGB Composites: True color, Band 4-3-2"
+    },
+    {
+      "ask": "search:Leon Moisseiff",
+      "title": "File:Benjamin Franklin Bridge - Philadelphia (2642880132).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Benjamin_Franklin_Bridge_-_Philadelphia_%282642880132%29.jpg/1280px-Benjamin_Franklin_Bridge_-_Philadelphia_%282642880132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_-_Philadelphia_(2642880132).jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY 2.0",
+      "artist": "Reading Tom from Reading, UK",
+      "description": "Benjamin Franklin Bridge linking Philadelphia and Camden across the Delaware River. It was designed by Leon Moisseiff and was completed in 1926 when it was the longest suspension bridge in the world"
+    },
+    {
+      "ask": "wiki:Tacoma, Washington",
+      "title": "File:Tacoma Washington Aerial, June 2025.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tacoma_Washington_Aerial%2C_June_2025.jpg/1280px-Tacoma_Washington_Aerial%2C_June_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Tacoma_Washington_Aerial,_June_2025.jpg",
+      "width": 1280,
+      "height": 720,
+      "licence": "CC0",
+      "artist": "Spicypepper999",
+      "description": "Aerial photo of Tacoma, Washington"
+    },
+    null,
+    {
+      "ask": "wiki:Tacoma Narrows Bridge",
+      "title": "File:Tacoma Narrows Bridge (117561801).jpeg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tacoma_Narrows_Bridge_%28117561801%29.jpeg/1280px-Tacoma_Narrows_Bridge_%28117561801%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Tacoma_Narrows_Bridge_(117561801).jpeg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Sounderbruce",
+      "description": "500px provided description: The Tacoma Narrows Bridge is a pair of suspension bridges that cross the Tacoma Narrows, a small strait in the Puget Sound west of Tacoma, Washington. The site is known for"
+    },
+    null,
+    null
+  ]
+}

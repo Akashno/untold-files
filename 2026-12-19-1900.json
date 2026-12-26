@@ -1,0 +1,148 @@
+{
+  "title": "The Indian bullock driver whose new nose taught British surgeons",
+  "category": "india",
+  "hook": "British surgeons learned to rebuild noses from a method in India.",
+  "headline": {
+    "top": "BRITISH SURGEONS",
+    "bottom": "COPIED INDIA"
+  },
+  "summary": "After a bullock driver lost his nose in the war with Tipu Sultan, an Indian surgeon in Pune rebuilt it with forehead skin, and a report on it helped start modern plastic surgery in Britain.",
+  "music": "bed",
+  "sources": [
+    "Wikipedia 'Rhinoplasty': Indian forehead flap method; Gentleman's Magazine 1794 report on Cowasjee's operation in Pune; Joseph Carpue's operations in London in 1814",
+    "Wikipedia 'Sushruta' and 'Joseph Constantine Carpue': Sushruta Samhita described nose reconstruction; Carpue studied the Indian method and published in 1816"
+  ],
+  "lines": [
+    {
+      "text": "British surgeons learned to rebuild noses from a method in India.",
+      "caps": "British *surgeons | copied a *method | from *India",
+      "image": {
+        "wiki": "Rhinoplasty"
+      }
+    },
+    {
+      "text": "Cowasjee, a bullock driver, was captured by Tipu Sultan's army and lost his nose.",
+      "caps": "A bullock *driver | captured by *Tipu | lost his *nose",
+      "image": {
+        "wiki": "Tipu Sultan"
+      }
+    },
+    {
+      "text": "In Pune, an Indian surgeon shaped skin from his forehead into a new nose.",
+      "caps": "In *Pune, | an Indian *surgeon | used *forehead skin",
+      "image": {
+        "wiki": "Pune"
+      }
+    },
+    {
+      "text": "Two British surgeons watched, and a London magazine printed it in seventeen ninety-four.",
+      "caps": "*British surgeons | *watched, | London *printed it",
+      "image": {
+        "wiki": "The Gentleman's Magazine"
+      }
+    },
+    {
+      "text": "Years later, Joseph Carpue copied it on patients in London.",
+      "caps": "*Carpue | copied it in *London",
+      "image": {
+        "wiki": "Joseph Constantine Carpue"
+      }
+    },
+    {
+      "text": "The method was far older, described in the ancient text of Sushruta.",
+      "caps": "The method is *older, | in *Sushruta's text",
+      "image": {
+        "wiki": "Sushruta"
+      }
+    },
+    {
+      "text": "Modern plastic surgery began with a lesson from India.",
+      "caps": "A *lesson | from *India",
+      "image": {
+        "wiki": "Rhinoplasty"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Plastic surgery in Britain started with a method watched in Pune.\nWould you have trusted the surgeon?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Paravis ( talk ), CC BY-SA 3.0; Anonymous artist from Mysore, India., public domain; Ujjawal.Gayakwad, CC BY-SA 4.0; Photograph by MichaelMaggs ; original author \" SYLVANUS URBAN, Gent \"., public domain; Unknown, CC BY 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#indianhistory",
+      "#truestory",
+      "#medicine",
+      "#sushruta"
+    ],
+    "youtubeTitle": "British surgeons copied a nose operation from India #shorts",
+    "xText": "British surgeons learned to rebuild noses from an Indian method seen in Pune in 1794."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Rhinoplasty",
+      "title": "File:Exposing lower lateral cartilage during rhinoplasty.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Exposing_lower_lateral_cartilage_during_rhinoplasty.jpg/1280px-Exposing_lower_lateral_cartilage_during_rhinoplasty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Exposing_lower_lateral_cartilage_during_rhinoplasty.jpg",
+      "width": 1280,
+      "height": 720,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Paravis ( talk )",
+      "description": "The lower lateral cartilage (greater alar cartilage) exposed through the left nostril for modification during a rhinoplasty."
+    },
+    {
+      "ask": "wiki:Tipu Sultan",
+      "title": "File:TipuSultan1790.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/TipuSultan1790.jpg/1280px-TipuSultan1790.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:TipuSultan1790.jpg",
+      "width": 1280,
+      "height": 1816,
+      "licence": "Public domain",
+      "artist": "Anonymous artist from Mysore, India.",
+      "description": "Portrait of Tipu Sultan by an anonymous Indian artist in Mysore, ca. 1790–1800. From Kate Brittlebank's, Tipu Sultan's Search for Legitimacy , New Delhi: Oxford University Press, 1997."
+    },
+    {
+      "ask": "wiki:Pune",
+      "title": "File:Pune West skyline - March 2017.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Pune_West_skyline_-_March_2017.jpg/1280px-Pune_West_skyline_-_March_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Pune_West_skyline_-_March_2017.jpg",
+      "width": 1280,
+      "height": 722,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Ujjawal.Gayakwad",
+      "description": "Inner suburbs of pune, includes areas from Baner, Balewadi, Wakad and Hinjewadi at far end."
+    },
+    {
+      "ask": "wiki:The Gentleman's Magazine",
+      "title": "File:The Gentleman's Magazine, May 1759.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/The_Gentleman%27s_Magazine%2C_May_1759.jpg/1280px-The_Gentleman%27s_Magazine%2C_May_1759.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Gentleman%27s_Magazine,_May_1759.jpg",
+      "width": 1280,
+      "height": 2208,
+      "licence": "Public domain",
+      "artist": "Photograph by MichaelMaggs ; original author \" SYLVANUS URBAN, Gent \".",
+      "description": "Front page of The Gentleman's Magazine , London, May 1759."
+    },
+    {
+      "ask": "wiki:Joseph Constantine Carpue",
+      "title": "File:Joseph Constantine Carpue. Stipple engraving. Wellcome V0001016.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Joseph_Constantine_Carpue._Stipple_engraving._Wellcome_V0001016.jpg/1280px-Joseph_Constantine_Carpue._Stipple_engraving._Wellcome_V0001016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Joseph_Constantine_Carpue._Stipple_engraving._Wellcome_V0001016.jpg",
+      "width": 1280,
+      "height": 1729,
+      "licence": "CC BY 4.0",
+      "artist": "Unknown",
+      "description": "Joseph Constantine Carpue. Stipple engraving. Iconographic Collections Keywords: portrait prints; carpue, joseph constantine, 17; stipple prints; Joseph Constantine Carpue"
+    },
+    null,
+    {
+      "ask": "wiki:Rhinoplasty",
+      "title": "File:Exposing lower lateral cartilage during rhinoplasty.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Exposing_lower_lateral_cartilage_during_rhinoplasty.jpg/1280px-Exposing_lower_lateral_cartilage_during_rhinoplasty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Exposing_lower_lateral_cartilage_during_rhinoplasty.jpg",
+      "width": 1280,
+      "height": 720,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Paravis ( talk )",
+      "description": "The lower lateral cartilage (greater alar cartilage) exposed through the left nostril for modification during a rhinoplasty."
+    }
+  ]
+}
