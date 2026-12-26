@@ -1,0 +1,185 @@
+{
+  "title": "The airliner that vanished after one mysterious word",
+  "category": "mystery",
+  "hook": "A plane vanished after sending a word nobody understands.",
+  "headline": {
+    "top": "ONE STRANGE WORD.",
+    "bottom": "THEN IT VANISHED"
+  },
+  "summary": "The airliner Star Dust vanished over the Andes in 1947 after signalling the unexplained word STENDEC, and its wreckage appeared on a glacier only 51 years later.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia, 1947 BSAA Avro Lancastrian Star Dust accident: 2 August 1947, Buenos Aires to Santiago, 11 aboard, final Morse word STENDEC, wreckage found 1998 on Tupungato glacier",
+    "PBS NOVA, Vanished! (2001): STENDEC sent with the arrival time and repeated twice; unexplained; strong jet stream likely led to early descent",
+    "BBC Horizon, Vanished: the Plane that Disappeared: climbers found wreckage about 50 years later; crew likely believed they had cleared the Andes"
+  ],
+  "lines": [
+    {
+      "text": "A plane vanished after sending one word that nobody understands.",
+      "caps": "A *plane vanished | after sending *one | word that *nobody | *understands.",
+      "image": {
+        "wiki": "Avro Lancastrian"
+      }
+    },
+    {
+      "text": "In nineteen forty-seven, the airliner Star Dust left Buenos Aires",
+      "caps": "In *1947, | the airliner *Star Dust | left *Buenos Aires",
+      "image": {
+        "wiki": "Buenos Aires"
+      }
+    },
+    {
+      "text": "to cross the Andes mountains to Santiago, with eleven people aboard.",
+      "caps": "to cross the *Andes | mountains to *Santiago, | with *11 people aboard.",
+      "image": {
+        "wiki": "Andes"
+      }
+    },
+    {
+      "text": "Minutes before landing, it sent its arrival time in Morse code,",
+      "caps": "*Minutes before landing, | it *sent its | *arrival time | in *Morse code,",
+      "image": {
+        "wiki": "Telegraph key"
+      }
+    },
+    {
+      "text": "followed by one strange word: STENDEC. Three times.",
+      "caps": "*followed by one | *strange word: | *STENDEC. | *Three times.",
+      "image": {
+        "wiki": "Morse code"
+      }
+    },
+    {
+      "text": "Then silence. Searchers found no trace for fifty-one years,",
+      "caps": "Then *silence. | *Searchers found | no *trace | for *51 years,",
+      "image": {
+        "wiki": "Aconcagua"
+      }
+    },
+    {
+      "text": "until climbers spotted wreckage on a high glacier.",
+      "caps": "until *climbers spotted | *wreckage | on a high *glacier.",
+      "image": {
+        "wiki": "Tupungato"
+      }
+    },
+    {
+      "text": "The crew had probably started down too early, fighting powerful winds.",
+      "caps": "The crew had *probably | started down too *early, | fighting powerful *winds.",
+      "image": {
+        "wiki": "Jet stream"
+      }
+    },
+    {
+      "text": "But STENDEC? Nobody knows.",
+      "caps": "But *STENDEC? | *Nobody knows.",
+      "image": {
+        "wiki": "Avro Lancastrian"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A plane's final message ended in a word that has puzzled people for decades.\nWhat do you think STENDEC meant?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (San Diego Air &amp; Space Museum Archives, public domain; Deensel, CC BY 2.0; Diego Delso, CC BY-SA 3.0; ArnoldReinhold, CC BY-SA 4.0; Hp.Baumeler, CC BY-SA 4.0; Bjørn Christian Tørrissen, CC BY-SA 4.0; WeHaKa, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#mystery",
+      "#history",
+      "#truestory",
+      "#aviation",
+      "#unsolved"
+    ],
+    "youtubeTitle": "A plane vanished after sending one word nobody understands #shorts",
+    "xText": "STENDEC. A plane sent that word in 1947, then vanished for 51 years. The word is still a mystery."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Avro Lancastrian",
+      "title": "File:Avro Avro 691 Lancastrian 3 G-AGWH cn 1280 'Stardust' BSAA (British South American Airways) (15215624954).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Avro_Avro_691_Lancastrian_3_G-AGWH_cn_1280_%27Stardust%27_BSAA_%28British_South_American_Airways%29_%2815215624954%29.jpg/1280px-Avro_Avro_691_Lancastrian_3_G-AGWH_cn_1280_%27Stardust%27_BSAA_%28British_South_American_Airways%29_%2815215624954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Avro_Avro_691_Lancastrian_3_G-AGWH_cn_1280_%27Stardust%27_BSAA_(British_South_American_Airways)_(15215624954).jpg",
+      "width": 1280,
+      "height": 632,
+      "licence": "Public domain",
+      "artist": "San Diego Air &amp; Space Museum Archives",
+      "description": "Image from the Charles Daniels Photo Collection album \"British Aircraft.\" SOURCE INSTITUTION: San Diego Air and Space Museum Archive"
+    },
+    {
+      "ask": "wiki:Buenos Aires",
+      "title": "File:Puerto Madero, Buenos Aires (40689219792) (cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Puerto_Madero%2C_Buenos_Aires_%2840689219792%29_%28cropped%29.jpg/1280px-Puerto_Madero%2C_Buenos_Aires_%2840689219792%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg",
+      "width": 1280,
+      "height": 523,
+      "licence": "CC BY 2.0",
+      "artist": "Deensel",
+      "description": "Puerto Madero, Buenos Aires"
+    },
+    {
+      "ask": "wiki:Andes",
+      "title": "File:Panoramic view Andes-Chile.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Panoramic_view_Andes-Chile.jpg/1280px-Panoramic_view_Andes-Chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_Andes-Chile.jpg",
+      "width": 1280,
+      "height": 681,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Diego Delso",
+      "description": "The Andes, Chile"
+    },
+    {
+      "ask": "search:Telegraph key",
+      "title": "File:Telegraph key found in Viet Cong tunnel.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Telegraph_key_found_in_Viet_Cong_tunnel.jpg/1280px-Telegraph_key_found_in_Viet_Cong_tunnel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Telegraph_key_found_in_Viet_Cong_tunnel.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 4.0",
+      "artist": "ArnoldReinhold",
+      "description": "Captured telegraph key on display in the U.S. National Cryptologic Museum"
+    },
+    {
+      "ask": "wiki:Morse code",
+      "title": "File:Morsetaste.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Morsetaste.jpg/1280px-Morsetaste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Morsetaste.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Hp.Baumeler",
+      "description": "Morse Key (from 1900). This Morse key was originally used by Gotthard railway , later by a shortwave radio amateur HB9BFM"
+    },
+    {
+      "ask": "wiki:Aconcagua",
+      "title": "File:Aconcagua2016.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Aconcagua2016.jpg/1280px-Aconcagua2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Aconcagua2016.jpg",
+      "width": 1280,
+      "height": 707,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Bjørn Christian Tørrissen",
+      "description": "Aconcagua seen from a commercial flight between Buenos Aires, Argentina, and Santiago de Chile in December 2016. In the background we also see the mountain Mercedario."
+    },
+    {
+      "ask": "wiki:Tupungato",
+      "title": "File:2019-10-31 13-49-02 Tupungato.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2019-10-31_13-49-02_Tupungato.jpg/1280px-2019-10-31_13-49-02_Tupungato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2019-10-31_13-49-02_Tupungato.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "WeHaKa",
+      "description": "El Tupungato (6660 m s.n.m., distancia 55 km) y el Tupungatito. El volcán Maipo (5264 m s.n.m., distancia 145 km) detrás del Tupungatito. Altitud de vuelo 8450 m s.n.m. aproximadamente."
+    },
+    null,
+    {
+      "ask": "wiki:Avro Lancastrian",
+      "title": "File:Avro Avro 691 Lancastrian 3 G-AGWH cn 1280 'Stardust' BSAA (British South American Airways) (15215624954).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Avro_Avro_691_Lancastrian_3_G-AGWH_cn_1280_%27Stardust%27_BSAA_%28British_South_American_Airways%29_%2815215624954%29.jpg/1280px-Avro_Avro_691_Lancastrian_3_G-AGWH_cn_1280_%27Stardust%27_BSAA_%28British_South_American_Airways%29_%2815215624954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Avro_Avro_691_Lancastrian_3_G-AGWH_cn_1280_%27Stardust%27_BSAA_(British_South_American_Airways)_(15215624954).jpg",
+      "width": 1280,
+      "height": 632,
+      "licence": "Public domain",
+      "artist": "San Diego Air &amp; Space Museum Archives",
+      "description": "Image from the Charles Daniels Photo Collection album \"British Aircraft.\" SOURCE INSTITUTION: San Diego Air and Space Museum Archive"
+    }
+  ]
+}
