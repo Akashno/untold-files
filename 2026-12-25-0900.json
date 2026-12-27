@@ -1,0 +1,144 @@
+{
+  "title": "The American pond ice that was shipped all the way to India",
+  "category": "india",
+  "hook": "Before fridges, India bought ice cut from American ponds",
+  "headline": {
+    "top": "INDIA BOUGHT ICE",
+    "bottom": "FROM AMERICA!"
+  },
+  "summary": "In 1833 Boston merchant Frederic Tudor shipped pond ice to Calcutta, about 100 tons survived, and the trade left an ice house in Madras that later hosted Swami Vivekananda.",
+  "music": "bed",
+  "sources": [
+    "Encyclopaedia Britannica and Wikipedia, 'Frederic Tudor': Boston ice merchant who shipped New England pond ice to Calcutta in 1833",
+    "Wikipedia, 'Ice trade': the Tuscany left Boston in 1833 with 180 tons of ice packed with sawdust, reached Calcutta after about four months with about 100 tons; ice house funded locally; artificial ice ended the trade",
+    "The Hindu and Wikipedia, 'Vivekanandar Illam': Madras Ice House built for Tudor's ice; Swami Vivekananda stayed there in 1897; now a memorial to him"
+  ],
+  "lines": [
+    {
+      "text": "Before fridges, India bought ice cut from frozen American ponds.",
+      "caps": "Before *fridges, | India bought *ice | cut from *frozen | American *ponds.",
+      "image": {
+        "wiki": "Ice trade"
+      }
+    },
+    {
+      "text": "In eighteen thirty-three, Boston merchant Frederic Tudor tried something absurd.",
+      "caps": "In *1833, | Boston *merchant | Frederic *Tudor | tried something *absurd.",
+      "image": {
+        "wiki": "Frederic Tudor"
+      }
+    },
+    {
+      "text": "He packed ice in sawdust and shipped it to Calcutta.",
+      "caps": "He *packed ice | in *sawdust | and *shipped it | to *Calcutta.",
+      "image": {
+        "search": "ice harvesting pond Massachusetts 19th century"
+      }
+    },
+    {
+      "text": "After four months at sea, about a hundred tons survived.",
+      "caps": "After *four months | at *sea, | about *100 tons | *survived.",
+      "image": {
+        "search": "Calcutta Hooghly river sailing ships 19th century"
+      }
+    },
+    {
+      "text": "Calcutta was so thrilled that residents paid for an ice house.",
+      "caps": "*Calcutta was so | *thrilled | that *residents paid | for an *ice house.",
+      "image": {
+        "search": "Calcutta 19th century Government House lithograph"
+      }
+    },
+    {
+      "text": "Madras got one too, until factories started making ice.",
+      "caps": "*Madras got | *one too, | until *factories | *started making ice.",
+      "image": {
+        "wiki": "Vivekanandar Illam"
+      }
+    },
+    {
+      "text": "That Madras ice house still stands,",
+      "caps": "That *Madras | ice *house | still *stands,"
+    },
+    {
+      "text": "now a memorial to Swami Vivekananda, who once stayed there.",
+      "caps": "now a *memorial | to Swami *Vivekananda, | who *once | *stayed there.",
+      "image": {
+        "wiki": "Swami Vivekananda"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Long before fridges, a cold drink in India could begin on a frozen pond in America.\nWould you have bet that the ice would survive the trip?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (F. Ray, public domain; Unknown author, public domain; Auguste Borget, public domain; SriniG, CC BY-SA 3.0; The original uploader was Dziewa at English Wikipedia ., public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#indianhistory",
+      "#history",
+      "#truestory",
+      "#kolkata",
+      "#chennai"
+    ],
+    "youtubeTitle": "Before fridges, India bought ice from America #shorts",
+    "xText": "Before fridges, India imported ice from frozen ponds in America. It sailed for four months, and much of it arrived."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Ice trade",
+      "title": "File:New York Ice trade colour.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/New_York_Ice_trade_colour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:New_York_Ice_trade_colour.jpg",
+      "width": 1280,
+      "height": 1893,
+      "licence": "Public domain",
+      "artist": "F. Ray",
+      "description": "Ice Trade in New York, 1884"
+    },
+    {
+      "ask": "wiki:Frederic Tudor",
+      "title": "File:Frederic Tudor-facingright pre1864.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Frederic_Tudor-facingright_pre1864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Frederic_Tudor-facingright_pre1864.jpg",
+      "width": 1280,
+      "height": 1742,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Frederic Tudor (September 4, 1783 - February 6, 1864) was an American businessman and merchant. Tudor died in 1864 so I boldly believe this photo is clearly in the public domain."
+    },
+    null,
+    {
+      "ask": "search:calcutta hooghly river",
+      "title": "File:Auguste Borget's oil on canvas painting 'An Indian Mosque on the Hooghly River near Calcutta', 1846.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Auguste_Borget%27s_oil_on_canvas_painting_%27An_Indian_Mosque_on_the_Hooghly_River_near_Calcutta%27%2C_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Auguste_Borget%27s_oil_on_canvas_painting_%27An_Indian_Mosque_on_the_Hooghly_River_near_Calcutta%27,_1846.jpg",
+      "width": 1280,
+      "height": 1011,
+      "licence": "Public domain",
+      "artist": "Auguste Borget",
+      "description": ""
+    },
+    null,
+    {
+      "ask": "wiki:Vivekanandar Illam",
+      "title": "File:Vivekanandar Illam.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Vivekanandar_Illam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Vivekanandar_Illam.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 3.0",
+      "artist": "SriniG",
+      "description": "Vivekanandar Illam (or Vivekananda House ) is a structure in Chennai , India. This is remembered as the place where Swami Vivekananda stayed for nine days when he visited Chennai in 1897. Vivekanandar"
+    },
+    null,
+    {
+      "ask": "wiki:Swami Vivekananda",
+      "title": "File:Swami Vivekananda-1893-09-signed.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Swami_Vivekananda-1893-09-signed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda-1893-09-signed.jpg",
+      "width": 1280,
+      "height": 1756,
+      "licence": "Public domain",
+      "artist": "The original uploader was Dziewa at English Wikipedia .",
+      "description": "Higher detail image of Swami Vivekananda, September, 1893, Chicago, On the left Vivekananda wrote in his own handwriting: \"One infinite pure and holy – beyond thought beyond qualities I bow down to th"
+    }
+  ]
+}

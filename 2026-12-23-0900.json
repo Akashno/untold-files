@@ -1,0 +1,161 @@
+{
+  "title": "The wallpaper that failed and became Bubble Wrap",
+  "category": "invention",
+  "hook": "Bubble wrap was invented to be wallpaper",
+  "headline": {
+    "top": "BUBBLE WRAP?",
+    "bottom": "IT WAS WALLPAPER"
+  },
+  "summary": "Alfred Fielding and Marc Chavannes tried to make textured plastic wallpaper, failed, and found success when their bubbles were used to protect IBM computers.",
+  "music": "bed",
+  "sources": [
+    "Smithsonian Magazine, 'The Accidental Invention of Bubble Wrap': 1957, Fielding and Chavannes, 3D plastic wallpaper, shower curtains, greenhouse insulation, IBM 1401 packing",
+    "Sealed Air Corporation company history: founders Alfred Fielding and Marc Chavannes, New Jersey origins of Bubble Wrap, company founded 1960",
+    "Encyclopedia article 'Bubble wrap' (Wikipedia): invented 1957 in New Jersey, first intended as textured wallpaper, later sold as insulation and packaging"
+  ],
+  "lines": [
+    {
+      "text": "Bubble wrap was invented to be wallpaper.",
+      "caps": "*Bubble wrap | was *invented | to be *wallpaper",
+      "image": {
+        "wiki": "Bubble wrap"
+      }
+    },
+    {
+      "text": "In nineteen fifty-seven, two inventors in New Jersey sealed two shower curtains together,",
+      "caps": "In *1957, | two *inventors | in New *Jersey | *sealed two | shower *curtains | *together,",
+      "image": {
+        "search": "shower curtain bathtub bathroom"
+      }
+    },
+    {
+      "text": "to make a trendy, bumpy wall covering full of air bubbles.",
+      "caps": "to *make a | *trendy, bumpy | wall *covering | *full of | air *bubbles",
+      "image": {
+        "search": "bubble wrap close-up"
+      }
+    },
+    {
+      "text": "But hardly anyone wanted it on their walls.",
+      "caps": "But hardly *anyone | *wanted it | on their *walls",
+      "image": {
+        "search": "William Morris wallpaper"
+      }
+    },
+    {
+      "text": "So they tried selling it as greenhouse insulation,",
+      "caps": "So they *tried | *selling it as | greenhouse *insulation,",
+      "image": {
+        "search": "Palm House Kew Gardens"
+      }
+    },
+    {
+      "text": "and that second idea flopped as well.",
+      "caps": "and *that | *second idea | *flopped as well"
+    },
+    {
+      "text": "Then IBM launched a delicate new computer that needed safe shipping.",
+      "caps": "Then *IBM | *launched a | delicate new *computer | that *needed | safe *shipping",
+      "image": {
+        "wiki": "IBM 1401"
+      }
+    },
+    {
+      "text": "Their company showed IBM that the bubbles could protect it.",
+      "caps": "Their *company | *showed IBM | that the *bubbles | could *protect it",
+      "image": {
+        "search": "IBM 1401 computer"
+      }
+    },
+    {
+      "text": "The failed wallpaper had finally found its job.",
+      "caps": "The failed *wallpaper | had *finally | found its *job",
+      "image": {
+        "wiki": "Bubble wrap"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The thing you love to pop was supposed to hang on your wall. 🫧\nWould you have put bubble wrap wallpaper in your room?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (User Consequencefree on en.wikipedia, CC BY-SA 3.0; Lionel Allorge, CC BY-SA 3.0; Estudio Guto Requena, CC BY-SA 4.0; William Morris, public domain; Lucaseverini66, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#invention",
+      "#bubblewrap",
+      "#history",
+      "#truestory"
+    ],
+    "youtubeTitle": "Bubble wrap was invented to be wallpaper #shorts",
+    "xText": "Bubble wrap began as wallpaper. It flopped, flopped again as insulation, and then found its job protecting computers."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Bubble wrap",
+      "title": "File:Bubble Wrap.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bubble_Wrap.jpg/1280px-Bubble_Wrap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Bubble_Wrap.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 3.0",
+      "artist": "User Consequencefree on en.wikipedia",
+      "description": "Bubble Wrap"
+    },
+    {
+      "ask": "search:shower curtain bathtub bathroom",
+      "title": "File:Château de Breteuil 2010 016.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ch%C3%A2teau_de_Breteuil_2010_016.jpg/1280px-Ch%C3%A2teau_de_Breteuil_2010_016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Breteuil_2010_016.jpg",
+      "width": 1280,
+      "height": 1920,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Lionel Allorge",
+      "description": "Historical bath tub, shower curtain and boiler, bathroom at Breteuil castle located in the town of Choisel , France"
+    },
+    {
+      "ask": "search:bubble wrap close-up",
+      "title": "File:Bubble Chair by Estudio Guto Requena.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Bubble_Chair_by_Estudio_Guto_Requena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Bubble_Chair_by_Estudio_Guto_Requena.jpg",
+      "width": 1280,
+      "height": 945,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Estudio Guto Requena",
+      "description": "IN COLLABORATION WITH DESIGNER RODRIGO ALMEIDA In our first Project together, initially we pictured an abstract object rather than a functional one, and decided upon experimenting with bubble wrap as "
+    },
+    {
+      "ask": "search:William Morris wallpaper",
+      "title": "File:William Morris design for Trellis wallpaper 1862.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/William_Morris_design_for_Trellis_wallpaper_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:William_Morris_design_for_Trellis_wallpaper_1862.jpg",
+      "width": 1280,
+      "height": 1340,
+      "licence": "Public domain",
+      "artist": "William Morris",
+      "description": "Original design for Trellis wallpaper by William Morris, 1862."
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:IBM 1401",
+      "title": "File:CHM Demo Room.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CHM_Demo_Room.jpg/1280px-CHM_Demo_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:CHM_Demo_Room.jpg",
+      "width": 1280,
+      "height": 440,
+      "licence": "CC0",
+      "artist": "Lucaseverini66",
+      "description": "The IBM 1401 demo room at the Computer History Museum."
+    },
+    null,
+    {
+      "ask": "wiki:Bubble wrap",
+      "title": "File:Bubble Wrap.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bubble_Wrap.jpg/1280px-Bubble_Wrap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Bubble_Wrap.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 3.0",
+      "artist": "User Consequencefree on en.wikipedia",
+      "description": "Bubble Wrap"
+    }
+  ]
+}

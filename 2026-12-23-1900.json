@@ -1,0 +1,162 @@
+{
+  "title": "The warship that torpedoed herself in the Arctic",
+  "category": "war",
+  "hook": "A British warship torpedoed herself in battle",
+  "headline": {
+    "top": "THIS WARSHIP",
+    "bottom": "TORPEDOED ITSELF"
+  },
+  "summary": "In 1942 the British cruiser HMS Trinidad was hit by her own circling torpedo in the Arctic, survived, and was lost to air attack weeks later.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia, HMS Trinidad (46): hit by her own torpedo on 29 March 1942, 32 killed; bombed and scuttled 15 May 1942",
+    "Wikipedia, Convoy PQ 13: Trinidad escorted the Russia-bound convoy, fought German destroyers, and reached Murmansk damaged",
+    "Imperial War Museum collections, HMS Trinidad: cruiser on Arctic convoy duty, torpedo damage and repairs in Russia, loss in May 1942"
+  ],
+  "lines": [
+    {
+      "text": "A British warship once torpedoed herself in battle.",
+      "caps": "A British *warship | once *torpedoed | *herself | in *battle",
+      "image": {
+        "wiki": "HMS Trinidad (46)"
+      }
+    },
+    {
+      "text": "In nineteen forty-two, HMS Trinidad was guarding ships bound for Russia.",
+      "caps": "In *1942, | HMS *Trinidad | was *guarding ships | bound for *Russia",
+      "image": {
+        "wiki": "Arctic convoys of World War II"
+      }
+    },
+    {
+      "text": "German destroyers attacked, so she fired a torpedo at one.",
+      "caps": "German *destroyers | *attacked, | so she *fired | a *torpedo at one",
+      "image": {
+        "wiki": "German destroyer Z26"
+      }
+    },
+    {
+      "text": "But the Arctic cold had likely upset its steering,",
+      "caps": "But the Arctic *cold | had likely *upset | its *steering,",
+      "image": {
+        "wiki": "British 21-inch torpedo"
+      }
+    },
+    {
+      "text": "so it curved in a circle and slammed into Trinidad herself.",
+      "caps": "so it *curved | in a *circle | and *slammed into | *Trinidad herself",
+      "image": {
+        "wiki": "HMS Trinidad (46)"
+      }
+    },
+    {
+      "text": "Thirty-two of her men died, yet she stayed afloat.",
+      "caps": "*32 of her men | *died, | yet she stayed *afloat"
+    },
+    {
+      "text": "She limped to Russia, was patched up, and headed home,",
+      "caps": "She *limped | to *Russia, | was *patched up, | and headed *home,",
+      "image": {
+        "wiki": "Murmansk"
+      }
+    },
+    {
+      "text": "but German bombers caught her, and she was lost.",
+      "caps": "but German *bombers | *caught her, | and she was *lost",
+      "image": {
+        "wiki": "Junkers Ju 88"
+      }
+    },
+    {
+      "text": "She had survived her own torpedo by just seven weeks.",
+      "caps": "She had *survived | her own *torpedo | by just *7 weeks",
+      "image": {
+        "wiki": "HMS Trinidad (46)"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The torpedo that hit this warship was her own. 🚢\nHave you ever heard of a stranger mistake at sea?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Claude Henry Parnall, public domain; Coote, R G G (Lt), Royal Navy official photographer, public domain; scanned by User:D.W., public domain; Tom Thiel, CC BY 2.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#ww2",
+      "#navy",
+      "#warstories"
+    ],
+    "youtubeTitle": "This warship torpedoed herself in battle #shorts",
+    "xText": "In 1942, HMS Trinidad fired a torpedo at the enemy. It circled back and hit HMS Trinidad."
+  },
+  "photos": [
+    {
+      "ask": "wiki:HMS Trinidad (46)",
+      "title": "File:HMS Trinidad.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/HMS_Trinidad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:HMS_Trinidad.jpg",
+      "width": 1280,
+      "height": 923,
+      "licence": "Public domain",
+      "artist": "Claude Henry Parnall",
+      "description": "The British Fiji class cruiser HMS TRINIDAD stationary in Hvalfjörður , Iceland."
+    },
+    {
+      "ask": "wiki:Arctic convoys of World War II",
+      "title": "File:HMS Sheffield convoy.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/HMS_Sheffield_convoy.jpg/1280px-HMS_Sheffield_convoy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:HMS_Sheffield_convoy.jpg",
+      "width": 1280,
+      "height": 963,
+      "licence": "Public domain",
+      "artist": "Coote, R G G (Lt), Royal Navy official photographer",
+      "description": "IWM caption : ABOARD HMS SHEFFIELD DURING AN ARCTIC CONVOY ESCORT PATROL, DECEMBER 1941. View from the cruiser HMS SHEFFIELD as she sails on convoy duty through the waters of the Arctic ocean. In the "
+    },
+    {
+      "ask": "wiki:German destroyer Z26",
+      "title": "File:Z 29-ZerstoererTyp36A-USN Photo from 1945.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Z_29-ZerstoererTyp36A-USN_Photo_from_1945.jpg/1280px-Z_29-ZerstoererTyp36A-USN_Photo_from_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Z_29-ZerstoererTyp36A-USN_Photo_from_1945.jpg",
+      "width": 1280,
+      "height": 806,
+      "licence": "Public domain",
+      "artist": "scanned by User:D.W.",
+      "description": "Z 29 , a Destroyer Typ 36A in year 1945"
+    },
+    null,
+    {
+      "ask": "wiki:HMS Trinidad (46)",
+      "title": "File:HMS Trinidad.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/HMS_Trinidad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:HMS_Trinidad.jpg",
+      "width": 1280,
+      "height": 923,
+      "licence": "Public domain",
+      "artist": "Claude Henry Parnall",
+      "description": "The British Fiji class cruiser HMS TRINIDAD stationary in Hvalfjörður , Iceland."
+    },
+    null,
+    {
+      "ask": "wiki:Murmansk",
+      "title": "File:Murmansk (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Murmansk_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Murmansk_(cropped).jpg",
+      "width": 1280,
+      "height": 965,
+      "licence": "CC BY 2.0",
+      "artist": "Tom Thiel",
+      "description": "Polar nights"
+    },
+    null,
+    {
+      "ask": "wiki:HMS Trinidad (46)",
+      "title": "File:HMS Trinidad.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/HMS_Trinidad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:HMS_Trinidad.jpg",
+      "width": 1280,
+      "height": 923,
+      "licence": "Public domain",
+      "artist": "Claude Henry Parnall",
+      "description": "The British Fiji class cruiser HMS TRINIDAD stationary in Hvalfjörður , Iceland."
+    }
+  ]
+}

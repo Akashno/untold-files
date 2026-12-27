@@ -1,0 +1,154 @@
+{
+  "title": "The drill hole that swallowed a lake",
+  "category": "disaster",
+  "hook": "One small drill hole swallowed an entire lake",
+  "headline": {
+    "top": "ONE SMALL HOLE",
+    "bottom": "ATE A LAKE!"
+  },
+  "summary": "In 1980 an oil rig drilled into a salt mine under Louisiana's Lake Peigneur, draining the lake and reversing a canal, yet no person died.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia, 'Lake Peigneur': 20 November 1980 drilling into the salt mine, whirlpool took the rig, barges and land, canal reversed forming a waterfall, no human deaths, nine barges resurfaced",
+    "64 Parishes (Louisiana Endowment for the Humanities), 'Lake Peigneur': oil rig pierced the Jefferson Island salt mine, lake drained, miners and drillers escaped",
+    "US Mine Safety and Health Administration report on the 1980 Jefferson Island mine inundation: water entered the mine, salt dissolved, all miners evacuated"
+  ],
+  "lines": [
+    {
+      "text": "One small drill hole swallowed an entire American lake.",
+      "caps": "One small *hole | *swallowed | an *entire | American *lake",
+      "image": {
+        "wiki": "Lake Peigneur"
+      }
+    },
+    {
+      "text": "In nineteen eighty, an oil crew was drilling Louisiana's Lake Peigneur,",
+      "caps": "In *1980, | an *oil crew | was *drilling | Louisiana's Lake *Peigneur",
+      "image": {
+        "wiki": "Drilling rig"
+      }
+    },
+    {
+      "text": "but a salt mine lay underneath, and they broke into it.",
+      "caps": "but a *salt mine | lay *underneath, | and they *broke | *into it",
+      "image": {
+        "wiki": "Salt mining"
+      }
+    },
+    {
+      "text": "Water rushed down, melting the salt and widening the hole.",
+      "caps": "Water *rushed down, | *melting the salt | and *widening | the *hole"
+    },
+    {
+      "text": "The whirlpool swallowed the rig, barges, and even land.",
+      "caps": "The *whirlpool | swallowed the *rig, | *barges, | and even *land",
+      "image": {
+        "wiki": "Whirlpool"
+      }
+    },
+    {
+      "text": "A canal flowed backwards, creating a giant waterfall.",
+      "caps": "A canal *flowed | *backwards, | *creating a | giant *waterfall",
+      "image": {
+        "wiki": "Delcambre, Louisiana"
+      }
+    },
+    {
+      "text": "Yet every miner and driller escaped alive,",
+      "caps": "Yet every *miner | and *driller | escaped *alive,",
+      "image": {
+        "search": "miners underground salt mine"
+      }
+    },
+    {
+      "text": "and days later, nine barges popped back up.",
+      "caps": "and days *later, | nine *barges | popped back *up",
+      "image": {
+        "wiki": "Barge"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A whole lake went down the drain, and it started with one drill hole.\nWhat would you do if the lake under your boat started spinning?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Unknown author Unknown author or not provided, public domain; Olga Ernst, CC BY-SA 4.0; The original uploader was Pollinator at English Wikipedia ., CC BY-SA 3.0; Walter Baxter, CC BY-SA 2.0; TUBS, CC BY-SA 3.0; Diliff, CC BY-SA 3.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#disaster",
+      "#louisiana",
+      "#engineering"
+    ],
+    "youtubeTitle": "One small drill hole swallowed an entire lake #shorts",
+    "xText": "In 1980, one drill hole drained a Louisiana lake and made a canal run backwards."
+  },
+  "photos": [
+    {
+      "ask": "search:Lake Peigneur",
+      "title": "File:1940 Census Enumeration District Descriptions - Louisiana - Vermilion County - ED 57-1, ED 57-2, ED 57-3, ED 57-4, ED 57-5 - NARA - 5863875.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/1940_Census_Enumeration_District_Descriptions_-_Louisiana_-_Vermilion_County_-_ED_57-1%2C_ED_57-2%2C_ED_57-3%2C_ED_57-4%2C_ED_57-5_-_NARA_-_5863875.jpg/1280px-1940_Census_Enumeration_District_Descriptions_-_Louisiana_-_Vermilion_County_-_ED_57-1%2C_ED_57-2%2C_ED_57-3%2C_ED_57-4%2C_ED_57-5_-_NARA_-_5863875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:1940_Census_Enumeration_District_Descriptions_-_Louisiana_-_Vermilion_County_-_ED_57-1,_ED_57-2,_ED_57-3,_ED_57-4,_ED_57-5_-_NARA_-_5863875.jpg",
+      "width": 1280,
+      "height": 721,
+      "licence": "Public domain",
+      "artist": "Unknown author Unknown author or not provided",
+      "description": "Scope and content: This item lists Enumeration Districts for: LA ED 57-1: POLICE JURY WARD 1 LAKE PEIGNEUR, DELCAMBRE VILLAGE (PART). LA ED 57-2: POLICE JURY WARD 1 LAKE PEIGNEUR, ERATH TOWN. LA ED 57"
+    },
+    {
+      "ask": "wiki:Drilling rig",
+      "title": "File:Large hole drilling rig.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Large_hole_drilling_rig.jpg/1280px-Large_hole_drilling_rig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Large_hole_drilling_rig.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Olga Ernst",
+      "description": "Large hole drilling rig for blast-hole drilling"
+    },
+    {
+      "ask": "wiki:Salt mining",
+      "title": "File:Salt mine 0096.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Salt_mine_0096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Salt_mine_0096.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 3.0",
+      "artist": "The original uploader was Pollinator at English Wikipedia .",
+      "description": "Rock salt mine near Mt. Morris American Rock Salt Company, Llc., Hampton Corners Mine"
+    },
+    null,
+    {
+      "ask": "wiki:Whirlpool",
+      "title": "File:The Corryvreckan Whirlpool - geograph-2404815-by-Walter-Baxter.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_Corryvreckan_Whirlpool_-_geograph-2404815-by-Walter-Baxter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Corryvreckan_Whirlpool_-_geograph-2404815-by-Walter-Baxter.jpg",
+      "width": 1280,
+      "height": 854,
+      "licence": "CC BY-SA 2.0",
+      "artist": "Walter Baxter",
+      "description": "The Corryvreckan Whirlpool"
+    },
+    {
+      "ask": "wiki:Delcambre, Louisiana",
+      "title": "File:Louisiana in United States (US48).svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Louisiana_in_United_States_%28US48%29.svg/1280px-Louisiana_in_United_States_%28US48%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Louisiana_in_United_States_(US48).svg",
+      "width": 1280,
+      "height": 792,
+      "licence": "CC BY-SA 3.0",
+      "artist": "TUBS",
+      "description": "Location of Louisiana in the United States ."
+    },
+    null,
+    {
+      "ask": "wiki:Barge",
+      "title": "File:Barge on River Thames, London - Dec 2009.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Barge_on_River_Thames%2C_London_-_Dec_2009.jpg/1280px-Barge_on_River_Thames%2C_London_-_Dec_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Barge_on_River_Thames,_London_-_Dec_2009.jpg",
+      "width": 1280,
+      "height": 854,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Diliff",
+      "description": "A tugboat pulling three barges upstream on the River Thames in central London, England."
+    }
+  ]
+}

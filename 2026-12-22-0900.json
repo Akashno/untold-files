@@ -1,0 +1,173 @@
+{
+  "title": "The emperor whose words India forgot how to read",
+  "category": "ancient",
+  "hook": "An emperor's messages stood across India and nobody could read them",
+  "headline": {
+    "top": "CARVED IN STONE.",
+    "bottom": "NOBODY COULD READ"
+  },
+  "summary": "Ashoka's stone edicts became unreadable for centuries, baffling even a Delhi sultan's scholars, until James Prinsep deciphered the script in 1837.",
+  "music": "tension",
+  "sources": [
+    "Encyclopaedia Britannica, 'Ashoka': Maurya emperor, 3rd century BCE, edicts carved on rocks and pillars",
+    "Encyclopaedia Britannica, 'James Prinsep': deciphered the Brahmi script in 1837",
+    "Shams-i-Siraj Afif's chronicle (in Elliot and Dowson): Firuz Shah Tughlaq moved the Topra pillar to Delhi; its script went unread",
+    "Charles Allen, 'Ashoka: The Search for India's Lost Emperor': Piyadasi, Beloved of the Gods, identified via Sri Lankan chronicles"
+  ],
+  "lines": [
+    {
+      "text": "An emperor's messages stood across India, and nobody could read them.",
+      "caps": "An *emperor's messages | stood across *India, | and *nobody | could *read them.",
+      "image": {
+        "wiki": "Pillars of Ashoka"
+      }
+    },
+    {
+      "text": "He had them carved into stone over two thousand years ago,",
+      "caps": "He had them *carved | into *stone | over *2,000 years ago,",
+      "image": {
+        "wiki": "Edicts of Ashoka"
+      }
+    },
+    {
+      "text": "but in time, people forgot the letters.",
+      "caps": "but in *time, | people *forgot | the *letters.",
+      "image": {
+        "wiki": "Brahmi script"
+      }
+    },
+    {
+      "text": "A later sultan hauled one giant pillar all the way to Delhi,",
+      "caps": "A later *sultan | hauled one *giant pillar | *all the way | to *Delhi,",
+      "image": {
+        "wiki": "Delhi-Topra pillar"
+      }
+    },
+    {
+      "text": "yet his scholars couldn't tell him what it said.",
+      "caps": "yet his *scholars | couldn't *tell him | what it *said.",
+      "image": {
+        "wiki": "Feroz Shah Kotla"
+      }
+    },
+    {
+      "text": "Finally, in eighteen thirty-seven, James Prinsep cracked the script,",
+      "caps": "Finally, in *1837, | James *Prinsep | *cracked the script,",
+      "image": {
+        "wiki": "James Prinsep"
+      }
+    },
+    {
+      "text": "and found a ruler calling himself Beloved of the Gods.",
+      "caps": "and found a *ruler | *calling himself | *Beloved of the Gods."
+    },
+    {
+      "text": "Old chronicles from Sri Lanka helped reveal him: Ashoka.",
+      "caps": "Old *chronicles | from Sri *Lanka | helped *reveal him: | *Ashoka.",
+      "image": {
+        "wiki": "Ashoka"
+      }
+    },
+    {
+      "text": "India had its emperor's voice back.",
+      "caps": "*India had | its emperor's *voice back.",
+      "image": {
+        "wiki": "Lion Capital of Ashoka"
+      }
+    }
+  ],
+  "post": {
+    "caption": "An emperor left messages across India, and for centuries they were a total mystery.\nWhat would you carve in stone for people 2,000 years from now?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Bpilgrim ( talk · contribs ), CC BY-SA 2.5; Sachin kumar tiwary, CC BY-SA 3.0; Symphonicallyu, public domain; Rangan Datta Wiki, CC BY-SA 4.0; William Wyon, public domain; Photo Dharma from Sadao, Thailand, CC BY 2.0; Chrisi1964, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#indianhistory",
+      "#ashoka",
+      "#ancienthistory",
+      "#truestory"
+    ],
+    "youtubeTitle": "An emperor's messages that nobody in India could read #shorts",
+    "xText": "Ashoka carved his words in stone to last. They did. The ability to read them didn't."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Pillars of Ashoka",
+      "title": "File:Ashoka pillar at Vaishali, Bihar, India.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ashoka_pillar_at_Vaishali%2C_Bihar%2C_India.jpg/1280px-Ashoka_pillar_at_Vaishali%2C_Bihar%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Ashoka_pillar_at_Vaishali,_Bihar,_India.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 2.5",
+      "artist": "Bpilgrim ( talk · contribs )",
+      "description": "Ashoka pillar at Vaishali, Bihar, India"
+    },
+    {
+      "ask": "wiki:Edicts of Ashoka",
+      "title": "File:Ashoka Lauriya Areraj inscription.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ashoka_Lauriya_Areraj_inscription.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Ashoka_Lauriya_Areraj_inscription.jpg",
+      "width": 1280,
+      "height": 1818,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Sachin kumar tiwary",
+      "description": "Ashoka Lauriya Areraj inscription"
+    },
+    {
+      "ask": "wiki:Brahmi script",
+      "title": "File:Brahmi Varnamala.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Brahmi_Varnamala.png/1280px-Brahmi_Varnamala.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Brahmi_Varnamala.png",
+      "width": 1280,
+      "height": 2059,
+      "licence": "CC0",
+      "artist": "Symphonicallyu",
+      "description": "Brahmi Varnamala (Alphabet Chart) in modern Noto Sans Brahmi font (Regular)"
+    },
+    {
+      "ask": "wiki:Delhi-Topra pillar",
+      "title": "File:Delhi-Topra pillar.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Delhi-Topra_pillar.jpg/1280px-Delhi-Topra_pillar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Delhi-Topra_pillar.jpg",
+      "width": 1280,
+      "height": 808,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Rangan Datta Wiki",
+      "description": "Delhi-Topra pillar"
+    },
+    null,
+    {
+      "ask": "wiki:James Prinsep",
+      "title": "File:James Prinsep Medal.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/James_Prinsep_Medal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:James_Prinsep_Medal.jpg",
+      "width": 1280,
+      "height": 1280,
+      "licence": "Public domain",
+      "artist": "William Wyon",
+      "description": "Bronze medal of James Prinsep, created by William Wyon, circa 1840. Collection of National Portrait Gallery, London."
+    },
+    null,
+    {
+      "ask": "wiki:Ashoka",
+      "title": "File:Ashoka's visit to the Ramagrama stupa Sanchi Stupa 1 Southern gateway.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Ashoka%27s_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Ashoka%27s_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg",
+      "width": 1280,
+      "height": 1222,
+      "licence": "CC BY 2.0",
+      "artist": "Photo Dharma from Sadao, Thailand",
+      "description": "Ashoka's visit to the Ramagrama stupa Sanchi Stupa 1 Southern gateway. For interpretation see: Ashoka in Ancient India by Nayanjot Lahiri, Harvard University Press, 2015 p.295-296"
+    },
+    {
+      "ask": "wiki:Lion Capital of Ashoka",
+      "title": "File:Sarnath capital.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sarnath_capital.jpg/1280px-Sarnath_capital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Sarnath_capital.jpg",
+      "width": 1280,
+      "height": 2285,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Chrisi1964",
+      "description": "Sarnath Lion Capital, Mauryan period, circa 250 BCE. The capital in 1905 at the time of discovery (different photographic angle)."
+    }
+  ]
+}

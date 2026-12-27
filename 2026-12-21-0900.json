@@ -1,0 +1,166 @@
+{
+  "title": "The pigeon shot through the chest that stopped an army's own shells",
+  "category": "war",
+  "hook": "A pigeon shot through the chest saved almost two hundred soldiers.",
+  "headline": {
+    "top": "SHOT THROUGH",
+    "bottom": "HE STILL FLEW"
+  },
+  "summary": "In 1918 a trapped US battalion was shelled by its own side, and a wounded pigeon named Cher Ami carried the message that stopped the guns.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia/Smithsonian National Museum of American History: Cher Ami, carrier pigeon, Croix de Guerre, wounded in chest, lost an eye, leg hanging by tendon, about 25 miles flown, October 1918",
+    "Wikipedia: Lost Battalion (World War I), Meuse-Argonne offensive, Major Charles Whittlesey, friendly artillery fire, 194 men walked out"
+  ],
+  "lines": [
+    {
+      "text": "A pigeon shot through the chest saved almost two hundred soldiers.",
+      "caps": "A *pigeon | shot through the *chest | saved *200 soldiers",
+      "image": {
+        "wiki": "Cher Ami"
+      }
+    },
+    {
+      "text": "In nineteen eighteen, an American battalion was trapped in a French forest.",
+      "caps": "In *1918, | a battalion was *trapped | in a French *forest",
+      "image": {
+        "wiki": "Lost Battalion (World War I)"
+      }
+    },
+    {
+      "text": "Then their own army began shelling them by mistake.",
+      "caps": "Then their *own army | began *shelling them",
+      "image": {
+        "wiki": "Meuse–Argonne offensive"
+      }
+    },
+    {
+      "text": "Their last hope was a pigeon named Cher Ami.",
+      "caps": "Their last *hope | was a *pigeon | named *Cher Ami",
+      "image": {
+        "wiki": "Charles White Whittlesey"
+      }
+    },
+    {
+      "text": "He lost an eye, and one leg hung by a tendon.",
+      "caps": "He lost an *eye, | one *leg | hung by a *tendon",
+      "image": {
+        "wiki": "Cher Ami"
+      }
+    },
+    {
+      "text": "Still, he flew about forty kilometres in twenty-five minutes.",
+      "caps": "Still, he flew *40 kilometres | in *25 minutes",
+      "image": {
+        "wiki": "Homing pigeon"
+      }
+    },
+    {
+      "text": "The shelling stopped, and one hundred ninety-four men walked out alive.",
+      "caps": "The shelling *stopped, | *194 men | walked out *alive",
+      "image": {
+        "wiki": "Lost Battalion (World War I)"
+      }
+    },
+    {
+      "text": "France gave the bird a war medal.",
+      "caps": "France gave him a *medal",
+      "image": {
+        "wiki": "Croix de Guerre 1914–1918 (France)"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A bird with one eye and one leg stopped a deadly mistake.\nWould you have trusted a pigeon with your life?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Laura A. Macaluso, Ph.D., CC BY-SA 4.0; Wilson44691, public domain; Unknown, public domain; United States Army, public domain; Patrick Edwin Moran, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#truestory",
+      "#ww1",
+      "#war",
+      "#animals"
+    ],
+    "youtubeTitle": "A pigeon shot through the chest saved 194 soldiers #shorts",
+    "xText": "A pigeon shot through the chest flew 40 km to stop an army shelling its own men."
+  },
+  "photos": [
+    {
+      "ask": "search:Cher Ami",
+      "title": "File:Sgt. Stubby and Cher Ami on display at the NMAH.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sgt._Stubby_and_Cher_Ami_on_display_at_the_NMAH.jpg/1280px-Sgt._Stubby_and_Cher_Ami_on_display_at_the_NMAH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Sgt._Stubby_and_Cher_Ami_on_display_at_the_NMAH.jpg",
+      "width": 1280,
+      "height": 1280,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Laura A. Macaluso, Ph.D.",
+      "description": "National Museum of American History, Smithsonian Institution."
+    },
+    {
+      "ask": "wiki:Lost Battalion (World War I)",
+      "title": "File:LostBattalionMonument.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/LostBattalionMonument.JPG/1280px-LostBattalionMonument.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:LostBattalionMonument.JPG",
+      "width": 1280,
+      "height": 1300,
+      "licence": "Public domain",
+      "artist": "Wilson44691",
+      "description": "Monument to the Lost Battalion in the Argonne Forest, France."
+    },
+    {
+      "ask": "search:Meuse–Argonne offensive",
+      "title": "File:Meuse-Argonne Offensive - Map.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Meuse-Argonne_Offensive_-_Map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Meuse-Argonne_Offensive_-_Map.jpg",
+      "width": 1280,
+      "height": 990,
+      "licence": "Public domain",
+      "artist": "Unknown",
+      "description": ""
+    },
+    {
+      "ask": "wiki:Charles White Whittlesey",
+      "title": "File:Charles W. Whittlesey - WWI Medal of Honor recipient.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Charles_W._Whittlesey_-_WWI_Medal_of_Honor_recipient.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_W._Whittlesey_-_WWI_Medal_of_Honor_recipient.jpg",
+      "width": 1280,
+      "height": 1996,
+      "licence": "Public domain",
+      "artist": "United States Army",
+      "description": "Charles W. Whittlesey - WWI Medal of Honor recipient."
+    },
+    {
+      "ask": "search:Cher Ami",
+      "title": "File:Sgt. Stubby and Cher Ami on display at the NMAH.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sgt._Stubby_and_Cher_Ami_on_display_at_the_NMAH.jpg/1280px-Sgt._Stubby_and_Cher_Ami_on_display_at_the_NMAH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Sgt._Stubby_and_Cher_Ami_on_display_at_the_NMAH.jpg",
+      "width": 1280,
+      "height": 1280,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Laura A. Macaluso, Ph.D.",
+      "description": "National Museum of American History, Smithsonian Institution."
+    },
+    {
+      "ask": "wiki:Homing pigeon",
+      "title": "File:Postduif.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Postduif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Postduif.jpg",
+      "width": 1280,
+      "height": 935,
+      "licence": "Public domain",
+      "artist": "Patrick Edwin Moran",
+      "description": "The homing pigeon is a variety of domesticated Rock Dove ( Columba livia ) that has been selectively bred to be able to find its way home over extremely long distances. Because any pigeon generally re"
+    },
+    {
+      "ask": "wiki:Lost Battalion (World War I)",
+      "title": "File:LostBattalionMonument.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/LostBattalionMonument.JPG/1280px-LostBattalionMonument.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:LostBattalionMonument.JPG",
+      "width": 1280,
+      "height": 1300,
+      "licence": "Public domain",
+      "artist": "Wilson44691",
+      "description": "Monument to the Lost Battalion in the Argonne Forest, France."
+    },
+    null
+  ]
+}

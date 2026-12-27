@@ -1,0 +1,151 @@
+{
+  "category": "mystery",
+  "title": "The CIA sculpture whose last message nobody can read",
+  "hook": "A sculpture outside the CIA hides a message nobody can read.",
+  "headline": {
+    "top": "A CIA SECRET",
+    "bottom": "STILL UNREAD"
+  },
+  "summary": "Kryptos, a sculpture at CIA headquarters, carries four coded messages; three were solved but the last 97 characters remain unread.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia: Kryptos - installed 1990 at CIA headquarters, sculptor Jim Sanborn, four passages, final 97 characters unsolved",
+    "Wikipedia: Kryptos - James Gillogly solved three passages in 1999; Sanborn released clues BERLIN (2010) and CLOCK (2014)"
+  ],
+  "lines": [
+    {
+      "text": "A sculpture outside the CIA hides a message nobody can read.",
+      "caps": "A *sculpture | outside the *CIA | hides a *message",
+      "image": {
+        "wiki": "Kryptos"
+      }
+    },
+    {
+      "text": "Artist Jim Sanborn installed it at the agency's Virginia headquarters in nineteen ninety.",
+      "caps": "Installed in *1990 | at *headquarters | in *Virginia",
+      "image": {
+        "wiki": "Jim Sanborn"
+      }
+    },
+    {
+      "text": "Its copper wall holds four coded messages.",
+      "caps": "*Four | *coded | *messages",
+      "image": {
+        "wiki": "George Bush Center for Intelligence"
+      }
+    },
+    {
+      "text": "In nineteen ninety-nine, a computer scientist cracked three of them on a home computer.",
+      "caps": "In *1999, | *three | were *cracked",
+      "image": {
+        "wiki": "Cryptanalysis"
+      }
+    },
+    {
+      "text": "But the last part, just ninety-seven letters, has never been solved.",
+      "caps": "The *last part, | *97 letters, | still *unsolved",
+      "image": {
+        "wiki": "Kryptos"
+      }
+    },
+    {
+      "text": "Years later, Sanborn gave clues. Some letters spell Berlin, and then clock.",
+      "caps": "*Clues: | *Berlin, | then *clock",
+      "image": {
+        "wiki": "Berlin"
+      }
+    },
+    {
+      "text": "Even so, nobody has read the rest.",
+      "caps": "Still *nobody | has *read it"
+    },
+    {
+      "text": "So what is hiding in those ninety-seven letters?",
+      "caps": "What's *hiding | in those *letters?"
+    }
+  ],
+  "post": {
+    "caption": "A code sits in plain sight at CIA headquarters, and the best codebreakers still can't finish it.\nWould you spend years trying to crack it?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (Jim Sanborn, CC BY-SA 3.0; Unknown author, public domain; Central Intelligence Agency/Agencia Central de Inteligencia Jeric godino Adapon, public domain; Original author: Ibn 'Adlan, public domain; File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg : Kasa Fue derivative work: G, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#mystery",
+      "#kryptos",
+      "#cia",
+      "#unsolved",
+      "#history",
+      "#truestory"
+    ],
+    "youtubeTitle": "The CIA sculpture with a code nobody can crack #shorts",
+    "xText": "A sculpture at CIA headquarters still hides 97 letters nobody has decoded since 1990."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Kryptos",
+      "title": "File:Kryptos sculptor.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Kryptos_sculptor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Kryptos_sculptor.jpg",
+      "width": 1280,
+      "height": 1024,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Jim Sanborn",
+      "description": "\"Kryptos\" by James Sanborn, is one of the three sculptures at the George Bush Center for Intelligence grounds. It runs a theme of information gathering and includes an encoded copper screen. Low-res i"
+    },
+    {
+      "ask": "search:Jim Sanborn",
+      "title": "File:Sanborn Fire Insurance Map from Hebbronville, Jim Hogg County, Texas, 1934, Plate 0002.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sanborn_Fire_Insurance_Map_from_Hebbronville%2C_Jim_Hogg_County%2C_Texas%2C_1934%2C_Plate_0002.jpg/1280px-Sanborn_Fire_Insurance_Map_from_Hebbronville%2C_Jim_Hogg_County%2C_Texas%2C_1934%2C_Plate_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Hebbronville,_Jim_Hogg_County,_Texas,_1934,_Plate_0002.jpg",
+      "width": 1280,
+      "height": 1518,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Sanborn Fire Insurance Map from Hebbronville, Jim Hogg County, Texas, 1934, Plate 0002"
+    },
+    {
+      "ask": "search:George Bush Center for Intelligence",
+      "title": "File:Nhb-exterior-020.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Nhb-exterior-020.jpg/1280px-Nhb-exterior-020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Nhb-exterior-020.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "Public domain",
+      "artist": "Central Intelligence Agency/Agencia Central de Inteligencia Jeric godino Adapon",
+      "description": "The entrance to the CIA New Headquarters Building (NHB) of the George Bush Center for Intelligence."
+    },
+    {
+      "ask": "search:Cryptanalysis",
+      "title": "File:Ibn 'Adlan - On Cryptanalysis, Al-mu'allaf lil-malik al-'Ashraf, 13th century.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ibn_%27Adlan_-_On_Cryptanalysis%2C_Al-mu%27allaf_lil-malik_al-%27Ashraf%2C_13th_century.jpg/500px-Ibn_%27Adlan_-_On_Cryptanalysis%2C_Al-mu%27allaf_lil-malik_al-%27Ashraf%2C_13th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Ibn_%27Adlan_-_On_Cryptanalysis,_Al-mu%27allaf_lil-malik_al-%27Ashraf,_13th_century.jpg",
+      "width": 1280,
+      "height": 887,
+      "licence": "Public domain",
+      "artist": "Original author: Ibn 'Adlan",
+      "description": "The cover ( right ) and the first page of Ibn Adlan's Fi hall al-mutarjam (On Cryptanalysis), also known as Al-mu'allaf lil-malik al-'Ashraf (The [Book] Written for King al-Ashraf) Undated, written fo"
+    },
+    {
+      "ask": "wiki:Kryptos",
+      "title": "File:Kryptos sculptor.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Kryptos_sculptor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Kryptos_sculptor.jpg",
+      "width": 1280,
+      "height": 1024,
+      "licence": "CC BY-SA 3.0",
+      "artist": "Jim Sanborn",
+      "description": "\"Kryptos\" by James Sanborn, is one of the three sculptures at the George Bush Center for Intelligence grounds. It runs a theme of information gathering and includes an encoded copper screen. Low-res i"
+    },
+    {
+      "ask": "wiki:Berlin",
+      "title": "File:Museumsinsel Berlin Juli 2021 1 (cropped) b.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Museumsinsel_Berlin_Juli_2021_1_%28cropped%29_b.jpg/1280px-Museumsinsel_Berlin_Juli_2021_1_%28cropped%29_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Museumsinsel_Berlin_Juli_2021_1_(cropped)_b.jpg",
+      "width": 1280,
+      "height": 746,
+      "licence": "CC BY-SA 4.0",
+      "artist": "File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg : Kasa Fue derivative work: G",
+      "description": "Museumsinsel in Berlin, im Hintergrund der Fernsehturm am Alexanderplatz, Juli 2021"
+    },
+    null,
+    null
+  ]
+}
