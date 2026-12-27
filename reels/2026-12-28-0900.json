@@ -1,0 +1,163 @@
+{
+  "title": "The mystery chapatis that raced across India before 1857",
+  "category": "india",
+  "hook": "Thousands of chapatis raced across India and nobody knew why",
+  "headline": {
+    "top": "CHAPATIS RACING",
+    "bottom": "NOBODY KNEW WHY"
+  },
+  "summary": "In early 1857, village watchmen relayed chapatis across northern India, baffling British officials, months before a great rebellion, and their meaning was never settled.",
+  "music": "tension",
+  "sources": [
+    "Wikipedia, 'Chapati Movement': chapatis relayed by village watchmen in early 1857, reported speed of up to 200 miles a night, faster than British mail, cholera and signal theories",
+    "Kim A. Wagner, The Great Fear of 1857 (2010): the chapati circulation, British alarm, links to cholera and uncertainty over its meaning",
+    "Mark Thornhill, The Personal Adventures and Experiences of a Magistrate (1884): the Mathura magistrate's account of the chapatis passed between villages",
+    "Encyclopaedia Britannica, 'Indian Mutiny': rebellion began at Meerut in May 1857 and spread across northern India"
+  ],
+  "lines": [
+    {
+      "text": "Thousands of chapatis raced across India, and nobody knew why.",
+      "caps": "Thousands of *chapatis | raced across *India, | and nobody *knew | *why.",
+      "image": {
+        "wiki": "Chapati"
+      }
+    },
+    {
+      "text": "In early eighteen fifty-seven, British officials were baffled.",
+      "caps": "In early *1857, | British *officials | were *baffled.",
+      "image": {
+        "wiki": "Mathura"
+      }
+    },
+    {
+      "text": "A village watchman would arrive with a few flatbreads,",
+      "caps": "A village *watchman | would *arrive | with a few *flatbreads,",
+      "image": {
+        "search": "chowkidar village watchman India 19th century"
+      }
+    },
+    {
+      "text": "asking the next watchman to bake more and pass them on.",
+      "caps": "asking the *next | watchman to *bake more | and *pass them on."
+    },
+    {
+      "text": "Some reportedly covered two hundred miles in a night,",
+      "caps": "Some *reportedly covered | *200 miles | in a *night,",
+      "image": {
+        "wiki": "Grand Trunk Road"
+      }
+    },
+    {
+      "text": "far faster than the British mail.",
+      "caps": "far *faster than | the British *mail.",
+      "image": {
+        "search": "dak runner mail India"
+      }
+    },
+    {
+      "text": "Was it a secret signal, or a charm against cholera?",
+      "caps": "Was it a *secret signal, | or a *charm | against *cholera?",
+      "image": {
+        "wiki": "Cholera"
+      }
+    },
+    {
+      "text": "Then, that May, northern India exploded into rebellion,",
+      "caps": "Then, that *May, | northern *India | exploded into *rebellion,",
+      "image": {
+        "wiki": "Indian Rebellion of 1857"
+      }
+    },
+    {
+      "text": "and the chapati mystery was never solved.",
+      "caps": "and the *chapati mystery | was never *solved.",
+      "image": {
+        "wiki": "Chapati"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Before the great rebellion of 1857, a strange relay of chapatis swept from village to village.\nSecret signal, cholera charm, or something else? What do you think?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (KittyKaht from Hong Kong, Hong Kong, CC BY-SA 2.0; Umang108, CC BY-SA 4.0; Lucas(CA2), CC BY-SA 4.0; CDC, public domain; Unknown author Unknown author Cambridge University Press; Stanford's Geogl. Esta, public domain)",
+    "hashtags": [
+      "#untoldfiles",
+      "#indianhistory",
+      "#history",
+      "#mystery",
+      "#truestory",
+      "#1857"
+    ],
+    "youtubeTitle": "Thousands of chapatis raced across India and nobody knew why #shorts",
+    "xText": "In 1857, chapatis raced from village to village across India. The British had no idea why."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Chapati",
+      "title": "File:2 Chapati warm and ready to be eaten.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2_Chapati_warm_and_ready_to_be_eaten.jpg/1280px-2_Chapati_warm_and_ready_to_be_eaten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2_Chapati_warm_and_ready_to_be_eaten.jpg",
+      "width": 1280,
+      "height": 857,
+      "licence": "CC BY-SA 2.0",
+      "artist": "KittyKaht from Hong Kong, Hong Kong",
+      "description": "Chapati roti bread India"
+    },
+    {
+      "ask": "wiki:Mathura",
+      "title": "File:Vishram Ghat.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Vishram_Ghat.jpg/1280px-Vishram_Ghat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Vishram_Ghat.jpg",
+      "width": 1280,
+      "height": 853,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Umang108",
+      "description": "this picture is taken at vishram ghta of Mathura in the evening just before Evening Yamuna arati"
+    },
+    null,
+    null,
+    {
+      "ask": "wiki:Grand Trunk Road",
+      "title": "File:Grand Trunk Road Route.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Grand_Trunk_Road_Route.png/1280px-Grand_Trunk_Road_Route.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Trunk_Road_Route.png",
+      "width": 1280,
+      "height": 1367,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Lucas(CA2)",
+      "description": "Route of the Grand Trunk Road rendered with Open Street Maps. Course of the road is constructed from historical data on the waypoints of the path as found in the article."
+    },
+    null,
+    {
+      "ask": "wiki:Cholera",
+      "title": "File:Adult cholera patient.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Adult_cholera_patient.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Adult_cholera_patient.jpg",
+      "width": 1280,
+      "height": 847,
+      "licence": "Public domain",
+      "artist": "CDC",
+      "description": "Adult cholera patient with \"Washer Woman's Hand\" sign. Due to severe dehydration, cholera manifests itself in decreased skin turgor, which produces the so-called \"Washer Woman's Hand\" sign."
+    },
+    {
+      "ask": "wiki:Indian Rebellion of 1857",
+      "title": "File:Indian Rebellion of 1857.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Indian_Rebellion_of_1857.jpg/1280px-Indian_Rebellion_of_1857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Indian_Rebellion_of_1857.jpg",
+      "width": 1280,
+      "height": 1076,
+      "licence": "Public domain",
+      "artist": "Unknown author Unknown author Cambridge University Press; Stanford's Geogl. Esta",
+      "description": "Map, \"North India: The Mutiny 1857-9\" from \"The Cambridge Modern History Atlas\". Cambridge University Press; London. 1912. Editors were Sir Adolphus William Ward ( †1924 ), G.W. Prothero ( †1922 ), an"
+    },
+    {
+      "ask": "wiki:Chapati",
+      "title": "File:2 Chapati warm and ready to be eaten.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2_Chapati_warm_and_ready_to_be_eaten.jpg/1280px-2_Chapati_warm_and_ready_to_be_eaten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2_Chapati_warm_and_ready_to_be_eaten.jpg",
+      "width": 1280,
+      "height": 857,
+      "licence": "CC BY-SA 2.0",
+      "artist": "KittyKaht from Hong Kong, Hong Kong",
+      "description": "Chapati roti bread India"
+    }
+  ]
+}
