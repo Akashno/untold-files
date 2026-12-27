@@ -824,5 +824,12 @@
     "category": "mystery",
     "summary": "The airliner Star Dust vanished over the Andes in 1947 after signalling the unexplained word STENDEC, and its wreckage appeared on a glacier only 51 years later.",
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-27-1900",
+    "title": "The envoy whose failed thirteen-year mission helped open the Silk Road",
+    "category": "ancient",
+    "summary": "Zhang Qian, sent west by China's Emperor Wu to find allies, was captured twice and refused by the allies, yet his reports helped open the Silk Road.",
+    "status": "rendered"
   }
 ]

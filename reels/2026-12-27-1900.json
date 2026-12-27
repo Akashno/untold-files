@@ -1,0 +1,134 @@
+{
+  "title": "The envoy whose failed thirteen-year mission helped open the Silk Road",
+  "category": "ancient",
+  "hook": "A failed thirteen-year mission helped open the Silk Road",
+  "headline": {
+    "top": "HIS MISSION FAILED",
+    "bottom": "IT CHANGED ASIA"
+  },
+  "summary": "Zhang Qian, sent west by China's Emperor Wu to find allies, was captured twice and refused by the allies, yet his reports helped open the Silk Road.",
+  "music": "bed",
+  "sources": [
+    "Encyclopaedia Britannica, 'Zhang Qian': sent by Emperor Wu about 139/138 BC to seek the Yuezhi as allies; held by the Xiongnu about 10 years; married and had a son; returned about 126/125 BC",
+    "Sima Qian, Records of the Grand Historian, ch. 123: over 100 men set out, only Zhang Qian and Ganfu returned after 13 years; Yuezhi declined; captured again on the way home",
+    "Encyclopaedia Britannica, 'Silk Road': Zhang Qian's missions and reports of western kingdoms led to Chinese envoys and silk trade westward"
+  ],
+  "lines": [
+    {
+      "text": "A failed thirteen-year mission helped open the Silk Road.",
+      "caps": "A *failed | 13-year *mission | helped *open | the *Silk Road",
+      "image": {
+        "wiki": "Zhang Qian"
+      }
+    },
+    {
+      "text": "In China, around one thirty-nine BC, Zhang Qian rode west seeking allies.",
+      "caps": "In *China, | around *139 BC, | *Zhang Qian | rode *west | seeking *allies",
+      "image": {
+        "wiki": "Emperor Wu of Han"
+      }
+    },
+    {
+      "text": "But the Xiongnu, China's enemies, held him prisoner for over ten years.",
+      "caps": "But the *Xiongnu, | China's *enemies, | held him *prisoner | for over *10 years",
+      "image": {
+        "search": "Xiongnu gold belt plaque"
+      }
+    },
+    {
+      "text": "He married, had a son, and still escaped to finish the job.",
+      "caps": "He *married, | had a *son, | and still *escaped | to finish the *job"
+    },
+    {
+      "text": "When he finally found those allies, they said no.",
+      "caps": "When he *finally | found those *allies, | they said *no",
+      "image": {
+        "wiki": "Khalchayan"
+      }
+    },
+    {
+      "text": "Heading home, he was captured again.",
+      "caps": "Heading *home, | he was *captured again",
+      "image": {
+        "wiki": "Yumen Pass"
+      }
+    },
+    {
+      "text": "Of about a hundred men, only two ever made it home.",
+      "caps": "Of about *100 men, | only *two | ever made it *home",
+      "image": {
+        "wiki": "Zhang Qian"
+      }
+    },
+    {
+      "text": "But what he saw out there sent China's envoys and silk westward.",
+      "caps": "But what he *saw | out *there | sent China's *envoys | and *silk westward",
+      "image": {
+        "wiki": "Flying Horse of Gansu"
+      }
+    }
+  ],
+  "post": {
+    "caption": "He was captured twice, turned down by the allies he searched for, and still changed the map of trade.\nWould you have kept going after ten years as a prisoner?\nFollow @unt.oldfiles for a new untold story every day.\n\nImages: Wikimedia Commons (PHG, public domain; Unknown author, public domain; G41rn8, CC BY-SA 4.0)",
+    "hashtags": [
+      "#untoldfiles",
+      "#history",
+      "#ancienthistory",
+      "#silkroad",
+      "#china",
+      "#truestory"
+    ],
+    "youtubeTitle": "His 13-year mission failed, then came the Silk Road #shorts",
+    "xText": "Captured twice and told no by the allies he sought. His failed mission still helped open the Silk Road."
+  },
+  "photos": [
+    {
+      "ask": "wiki:Zhang Qian",
+      "title": "File:ZhangQianTravels.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/ZhangQianTravels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:ZhangQianTravels.jpg",
+      "width": 1280,
+      "height": 932,
+      "licence": "Public domain",
+      "artist": "PHG",
+      "description": "Zhang Qian leaving emperor Han Wudi around 130 BCE, for his expedition to Central Asia . Mural in Cave 323, Mogao Caves , high Tang Dynasty, circa 8th century CE. Rong Xinjiang (2013). Eighteen Lectur"
+    },
+    {
+      "ask": "search:Emperor Wu of Han",
+      "title": "File:Liu Che (Emperor Wu of Han).png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Liu_Che_%28Emperor_Wu_of_Han%29.png/1280px-Liu_Che_%28Emperor_Wu_of_Han%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Liu_Che_(Emperor_Wu_of_Han).png",
+      "width": 1280,
+      "height": 1721,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "​聖君賢臣全身像冊 漢武帝"
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "ask": "wiki:Zhang Qian",
+      "title": "File:ZhangQianTravels.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/ZhangQianTravels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:ZhangQianTravels.jpg",
+      "width": 1280,
+      "height": 932,
+      "licence": "Public domain",
+      "artist": "PHG",
+      "description": "Zhang Qian leaving emperor Han Wudi around 130 BCE, for his expedition to Central Asia . Mural in Cave 323, Mogao Caves , high Tang Dynasty, circa 8th century CE. Rong Xinjiang (2013). Eighteen Lectur"
+    },
+    {
+      "ask": "wiki:Flying Horse of Gansu",
+      "title": "File:Gansu Museum 2007 257.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gansu_Museum_2007_257.jpg/1280px-Gansu_Museum_2007_257.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Gansu_Museum_2007_257.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY-SA 4.0",
+      "artist": "G41rn8",
+      "description": "Flying Horse Of Gansu. Eastern Han dynasty, 25 - 220 AD. Gansu Provincial Museum This outstanding bronze horse has become an iconic emblem of China. Racing through the skies, it treads on a swallow (b"
+    }
+  ]
+}
